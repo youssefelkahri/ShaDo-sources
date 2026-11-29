@@ -317,5 +317,24 @@
     "apiVersion": 1,
     "fileHash": "sha256-7a9750be75240a0cb015532683229881e7298c026d92edeb1a21890076aa1977",
     "iconUrl": "https://github.com/iptv-org.png"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkYacineWeb.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "MkYacineWeb",
+    "internalName": "MkYacineWeb",
+    "authors": [
+      "Youssef"
+    ],
+    "description": "ياسين تيفي (الموقع): مباريات اليوم والغد مع القناة الناقلة، وقنوات beIN وأبوظبي وأون تايم بعدة سيرفرات",
+    "fileSize": 28489,
+    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+    "language": "ar",
+    "tvTypes": [
+      "Live"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-a82d9dfbec47d737b1d4d98b90c3a80fdefb2d8ed7edc92764de3c10d1df2cf5"
   }
 ]
