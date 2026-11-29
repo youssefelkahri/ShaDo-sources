@@ -149,14 +149,14 @@
   {
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkYacinTV.cs3",
     "status": 1,
-    "version": 14,
+    "version": 15,
     "name": "MkYacinTV",
     "internalName": "MkYacinTV",
     "authors": [
       "Abodabodd"
     ],
     "description": "",
-    "fileSize": 33509,
+    "fileSize": 32399,
     "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
     "language": "ar",
     "tvTypes": [
@@ -166,7 +166,7 @@
     ],
     "iconUrl": "https://yt3.googleusercontent.com/ulm35tweg3do5istps0TgCjMmJSVczGUL2NIrXMwI1DDRi5ty29BIzQSUHVgqZN5CSo1PHhiA6M=s900-c-k-c0x00ffffff-no-rj",
     "apiVersion": 1,
-    "fileHash": "sha256-c4a8e0d118a6f962e15b66bf8558aabc453f0c549c6728c13d6ec546f7b33730"
+    "fileHash": "sha256-9795b6354a363e21a2a4eea15e9e501b3a493305d7ee0995fd44fcd6c400292f"
   },
   {
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkAkwam.cs3",
