@@ -22,14 +22,14 @@
   {
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkAnime3rb.cs3",
     "status": 1,
-    "version": 2,
+    "version": 3,
     "name": "MkAnime3rb",
     "internalName": "MkAnime3rb",
     "authors": [
       "Youssef"
     ],
     "description": "Anime3rb (مصدر مكتبتي الخاص)",
-    "fileSize": 30779,
+    "fileSize": 39798,
     "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
     "language": "ar",
     "tvTypes": [
@@ -38,7 +38,7 @@
       "OVA"
     ],
     "apiVersion": 1,
-    "fileHash": "sha256-fa25ef39c8aa04663fadad83510ae75614a4714088081e72bc5aa6996d81528f"
+    "fileHash": "sha256-386e3835f369e0aee56dadb3769c92649f6ed0cfc99bb2f83c9edfedb9f1af93"
   },
   {
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkFasel.cs3",
