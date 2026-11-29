@@ -297,5 +297,25 @@
     ],
     "apiVersion": 1,
     "fileHash": "sha256-d962dae16d13d2ac06aa9a8707aa16d60eafdb590ec9adbd700cc98bdab93d40"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkArabicLiveTV.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "MkArabicLiveTV",
+    "internalName": "MkArabicLiveTV",
+    "authors": [
+      "Youssef"
+    ],
+    "description": "قنوات عربية مباشرة من قوائم iptv-org العامة، صف لكل دولة (إضافة ashtar300)",
+    "fileSize": 18991,
+    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+    "language": "ar",
+    "tvTypes": [
+      "Live"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-7a9750be75240a0cb015532683229881e7298c026d92edeb1a21890076aa1977",
+    "iconUrl": "https://github.com/iptv-org.png"
   }
 ]
