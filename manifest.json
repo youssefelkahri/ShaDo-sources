@@ -240,9 +240,9 @@
     {
       "id": "video",
       "name": "نواة الفيديو",
-      "version": 22,
+      "version": 23,
       "file": "kits/video/video-kit.js",
-      "sha256": "03a371e63aee75d5d30d5da7cb965b1c29c1f89c9fcd483f42f46754f28750b6"
+      "sha256": "69dcbdde249151bad95cf8ba69d8db423fc705c1202a7a6242c587e58d469d03"
     }
   ]
 }

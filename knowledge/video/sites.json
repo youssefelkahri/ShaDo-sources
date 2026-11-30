@@ -128,13 +128,17 @@
  },
  {
   "id": "Bristege",
-  "host": "https://amd.brstej.com",
+  "host": "https://hd1.brstej.com",
   "traits": [
    "iframe",
    "packed-js"
   ],
   "extractors": [],
-  "ref": "Abodabodd/re-3arabi"
+  "ref": "Abodabodd/re-3arabi",
+  "prev": [
+   "https://amd.brstej.com"
+  ],
+  "seen": "2026-11-30"
  },
  {
   "id": "Carateen",
@@ -194,14 +198,18 @@
  },
  {
   "id": "Egydead",
-  "host": "https://tv10.egydead.live/",
+  "host": "https://egydead.life",
   "traits": [
    "cloudflare",
    "webview",
    "packed-js"
   ],
   "extractors": [],
-  "ref": "Abodabodd/re-3arabi"
+  "ref": "Abodabodd/re-3arabi",
+  "prev": [
+   "https://tv10.egydead.live/"
+  ],
+  "seen": "2026-11-30"
  },
  {
   "id": "Elif",

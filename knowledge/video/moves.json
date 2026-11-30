@@ -2,6 +2,8 @@
  "_doc": "انتقال المواقع المكتشف من إضافات CloudStream: النطاق القديم ← الجديد. تُدمج في نواة الفيديو.",
  "moves": {
   "wecima.ac": "https://wecima.lifestyle",
-  "mycima.living": "https://mycima.recipes"
+  "mycima.living": "https://mycima.recipes",
+  "tv10.egydead.live": "https://egydead.life",
+  "amd.brstej.com": "https://hd1.brstej.com"
  }
 }

@@ -1,3 +1,17 @@
+# تقرير فحص الإضافات — 2026-11-30
+
+المستودعات المفحوصة: 7
+
+### مواقع انتقلت لنطاق جديد (طُبّقت تلقائياً في نواة الفيديو) (2)
+- ايجي ديد: https://tv10.egydead.live/ ← https://egydead.life (Abodabodd/re-3arabi)
+- bristege: https://amd.brstej.com ← https://hd1.brstej.com (Abodabodd/re-3arabi)
+### مواقع عربية جديدة لها إضافة (0)
+- لا شيء
+### مستخرجات فيديو جديدة (للمراجعة) (1)
+- ArabicMegaNzExtractor — mega.nz (Abodabodd/re-3arabi)
+
+---
+
 # تقرير فحص الإضافات — 2026-11-23
 
 المستودعات المفحوصة: 7
