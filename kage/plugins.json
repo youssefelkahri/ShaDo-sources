@@ -380,20 +380,20 @@
   {
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkXtream.cs3",
     "status": 1,
-    "version": 3,
+    "version": 4,
     "name": "MkXtream",
     "internalName": "MkXtream",
     "authors": [
       "Youssef"
     ],
     "description": "مشغّل اشتراكات IPTV (Xtream): ضع الخادم واسم المستخدم وكلمة السر من إعدادات الإضافة، فتظهر القنوات حسب الفئات. البيانات تبقى في جهازك.",
-    "fileSize": 21047,
+    "fileSize": 20920,
     "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
     "language": "ar",
     "tvTypes": [
       "Live"
     ],
     "apiVersion": 1,
-    "fileHash": "sha256-50f7da6f7021805ad046d6ebff9bbecfab7ce9c105525874a8d6adebffa2ca0c"
+    "fileHash": "sha256-d2e3166dff34072ecd6aed1217d8e5784032ba381208c20ac5de395acd347d2c"
   }
 ]
