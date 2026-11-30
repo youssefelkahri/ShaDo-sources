@@ -355,5 +355,26 @@
     ],
     "apiVersion": 1,
     "fileHash": "sha256-8460b3829eef0ec6a8e7f631214fb78b870a0210fca26aa1019511496012253c"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkStreamPlay.cs3",
+    "status": 1,
+    "version": 687,
+    "name": "MkStreamPlay",
+    "internalName": "MkStreamPlay",
+    "authors": [
+      "Youssef"
+    ],
+    "description": "StreamPlay (phisher98): أفلام ومسلسلات وأنمي أجنبية من مئات المصادر عبر TMDB، بجودات عالية وترجمات (إنجليزية)",
+    "fileSize": 1934389,
+    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-90e73fd8b8034de093e65c588a8d564cf0839f251db2d6b942c3807a8f194e41"
   }
 ]
