@@ -23,13 +23,13 @@
   {
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/test/KageNS.cs3",
     "status": 1,
-    "version": 18,
+    "version": 19,
     "name": "KageNS (test)",
     "internalName": "KageNS",
     "authors": [
       "Youssef"
     ],
-    "description": "KageNS اختبار — سيما كلاود + إيجيواتش + سينما بوكس",
+    "description": "KageNS اختبار — سيما كلاود + إيجيواتش + سينما بوكس (منظّف)",
     "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
     "language": "ar",
     "tvTypes": [
@@ -39,7 +39,7 @@
       "AnimeMovie"
     ],
     "apiVersion": 1,
-    "fileSize": 187099,
-    "fileHash": "sha256-64082df864fdc96d85e3c6bf0fd19dfb41f3c518efcd23bd57c417129f973b6f"
+    "fileSize": 184935,
+    "fileHash": "sha256-d7a6280148f12cc6af9678e1a43cbe1369e3d7268d77ec3cc7b4b2e49890b365"
   }
 ]
