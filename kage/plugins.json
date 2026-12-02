@@ -105,14 +105,14 @@
   {
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkEgyWatch.cs3",
     "status": 1,
-    "version": 15,
+    "version": 16,
     "name": "MkEgyWatch",
     "internalName": "MkEgyWatch",
     "authors": [
       "Abodabodd"
     ],
     "description": "",
-    "fileSize": 52916,
+    "fileSize": 75317,
     "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
     "language": "ar",
     "tvTypes": [
@@ -121,7 +121,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/refs/heads/main/Egy/icon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-b024f269e410bcf304397316900776ad4834503308c65cbc0d2e7f184e33bb37"
+    "fileHash": "sha256-3fa64ad0f80f48efdc43a34a3967d42e2d62fb3396651290cfa092f7024e0ea0"
   },
   {
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkLodyNet.cs3",
