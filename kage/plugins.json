@@ -327,14 +327,14 @@
   {
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkCimaCloud.cs3",
     "status": 1,
-    "version": 4,
+    "version": 5,
     "name": "MkCimaCloud",
     "internalName": "MkCimaCloud",
     "authors": [
       "Youssef"
     ],
     "description": "سيما كلاود: أفلام ومسلسلات وأنمي عربية",
-    "fileSize": 65205,
+    "fileSize": 67714,
     "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
     "language": "ar",
     "tvTypes": [
@@ -344,7 +344,7 @@
       "AnimeMovie"
     ],
     "apiVersion": 1,
-    "fileHash": "sha256-fd75967de8a00adfa52c1be4ac9dfbf051b315b5660324591522e2f208c5c6c8"
+    "fileHash": "sha256-6b8422c27c3a83e187bfc910ed902971c969f36e9c8f27a9b4d35f537c52a9af"
   },
   {
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkAnimeWitcher.cs3",
