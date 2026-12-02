@@ -1,1 +1,45 @@
-[{"url":"https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/test/MkVodu.cs3","status":1,"version":1,"name":"MkVodu","internalName":"MkVodu","authors":["Youssef"],"description":"Vodu اختبار بروكسي عراقي","repositoryUrl":"https://github.com/youssefelkahri/ShaDo-sources","language":"ar","tvTypes":["Movie","TvSeries","Anime"],"apiVersion":1,"fileSize":24210,"fileHash":"sha256-e98da5fd13a576ab285e83651342531d1f54770a207035c7332c9326dd006abb"}]
+[
+  {
+    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/test/MkVodu.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "MkVodu",
+    "internalName": "MkVodu",
+    "authors": [
+      "Youssef"
+    ],
+    "description": "Vodu اختبار بروكسي عراقي",
+    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+    "language": "ar",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "apiVersion": 1,
+    "fileSize": 24210,
+    "fileHash": "sha256-e98da5fd13a576ab285e83651342531d1f54770a207035c7332c9326dd006abb"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/test/KageNS.cs3",
+    "status": 1,
+    "version": 18,
+    "name": "KageNS (test)",
+    "internalName": "KageNS",
+    "authors": [
+      "Youssef"
+    ],
+    "description": "KageNS اختبار — سيما كلاود + إيجيواتش + سينما بوكس",
+    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+    "language": "ar",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "AnimeMovie"
+    ],
+    "apiVersion": 1,
+    "fileSize": 187099,
+    "fileHash": "sha256-64082df864fdc96d85e3c6bf0fd19dfb41f3c518efcd23bd57c417129f973b6f"
+  }
+]
