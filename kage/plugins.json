@@ -105,14 +105,14 @@
   {
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkEgyWatch.cs3",
     "status": 1,
-    "version": 16,
+    "version": 17,
     "name": "MkEgyWatch",
     "internalName": "MkEgyWatch",
     "authors": [
       "Abodabodd"
     ],
     "description": "",
-    "fileSize": 75317,
+    "fileSize": 77461,
     "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
     "language": "ar",
     "tvTypes": [
@@ -121,7 +121,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/refs/heads/main/Egy/icon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-3fa64ad0f80f48efdc43a34a3967d42e2d62fb3396651290cfa092f7024e0ea0"
+    "fileHash": "sha256-da3bbe245123f98f88a43f3e5381a4fc070b51c2676b134db0e228a92acb3ad0"
   },
   {
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkLodyNet.cs3",
@@ -391,14 +391,14 @@
   {
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/KageNS.cs3",
     "status": 1,
-    "version": 4,
+    "version": 5,
     "name": "KageNS",
     "internalName": "KageNS",
     "authors": [
       "Youssef"
     ],
-    "description": "KageNS — مصدر مُجمِّع (سيما كلاود + إيجيواتش + عربسيد): نتائج موحّدة وسيرفرات مجمّعة",
-    "fileSize": 170863,
+    "description": "KageNS — مصدر مُجمِّع (سيما كلاود + إيجيواتش + عربسيد + أكوام + موفي بوكس): نتائج موحّدة وسيرفرات مجمّعة",
+    "fileSize": 313026,
     "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
     "language": "ar",
     "tvTypes": [
@@ -408,6 +408,6 @@
       "AnimeMovie"
     ],
     "apiVersion": 1,
-    "fileHash": "sha256-33e6f25086cf2838e27da8a3229c394354411d084144e88e82493fc0e80e6d74"
+    "fileHash": "sha256-9b0b024e61159eacc724b01e0dcc460560d3ae9a2848a1aeb943a90bf4ce4c75"
   }
 ]
