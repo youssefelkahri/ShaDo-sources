@@ -323,5 +323,69 @@
     ],
     "apiVersion": 1,
     "fileHash": "sha256-d2e3166dff34072ecd6aed1217d8e5784032ba381208c20ac5de395acd347d2c"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkCimaCloud.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "MkCimaCloud",
+    "internalName": "MkCimaCloud",
+    "authors": [
+      "Youssef"
+    ],
+    "description": "سيما كلاود: أفلام ومسلسلات وأنمي عربية",
+    "fileSize": 45752,
+    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+    "language": "ar",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "AnimeMovie"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-6a717e49227973d4c7e2cde4ee1e54473b53696d2db1b4a306b41e150617cf0f"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkAnimeWitcher.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "MkAnimeWitcher",
+    "internalName": "MkAnimeWitcher",
+    "authors": [
+      "Youssef"
+    ],
+    "description": "أنمي ويتشر: أنمي مترجم ومدبلج",
+    "fileSize": 34847,
+    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+    "language": "ar",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-4185cdbce70adb0f7fff51f5525b96663b804c4ab40a26b330619cfcb1c5dac9"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkAnimePhoenix.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "MkAnimePhoenix",
+    "internalName": "MkAnimePhoenix",
+    "authors": [
+      "Youssef"
+    ],
+    "description": "أنمي فينيكس: أنمي مترجم",
+    "fileSize": 28918,
+    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+    "language": "ar",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-cbe4d4aeccb633e125158439039dd2957141c78ea6beae0e646646f1302ebff0"
   }
 ]
