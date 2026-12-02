@@ -391,14 +391,14 @@
   {
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/KageNS.cs3",
     "status": 1,
-    "version": 1,
+    "version": 2,
     "name": "KageNS",
     "internalName": "KageNS",
     "authors": [
       "Youssef"
     ],
     "description": "KageNS — مصدر مُجمِّع (سيما كلاود + إيجيواتش): نتائج موحّدة وسيرفرات مجمّعة",
-    "fileSize": 146248,
+    "fileSize": 146830,
     "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
     "language": "ar",
     "tvTypes": [
@@ -408,6 +408,6 @@
       "AnimeMovie"
     ],
     "apiVersion": 1,
-    "fileHash": "sha256-fc95f1e3186d0e055143f441d019f38ec06fe5df222c328fe48e84dba7003efb"
+    "fileHash": "sha256-3ae69c9f987698534f5b85df52681095982be2166160d70481e7824adcd3aa4e"
   }
 ]
