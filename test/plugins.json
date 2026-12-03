@@ -1,87 +1,109 @@
 [
-  {
-    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/test/MkVodu.cs3",
-    "status": 1,
-    "version": 1,
-    "name": "MkVodu",
-    "internalName": "MkVodu",
-    "authors": [
-      "Youssef"
-    ],
-    "description": "Vodu اختبار بروكسي عراقي",
-    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
-    "language": "ar",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime"
-    ],
-    "apiVersion": 1,
-    "fileSize": 24210,
-    "fileHash": "sha256-e98da5fd13a576ab285e83651342531d1f54770a207035c7332c9326dd006abb"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/test/KageNS.cs3",
-    "status": 1,
-    "version": 28,
-    "name": "KageNS (test)",
-    "internalName": "KageNS",
-    "authors": [
-      "Youssef"
-    ],
-    "description": "KageNS اختبار — رئيسية + فهرس GitHub (دمج فوري cima/cbox) + egy حيّ",
-    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
-    "language": "ar",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "AnimeMovie"
-    ],
-    "apiVersion": 1,
-    "fileSize": 188447,
-    "fileHash": "sha256-3e9dbaf219e6351799a90849d2a4d874501e6e670c50b5161ebf387f429e5a18"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/test/MkCoflix.cs3",
-    "status": 1,
-    "version": 23,
-    "name": "Coflix",
-    "internalName": "MkCoflix",
-    "authors": [
-      "Youssef"
-    ],
-    "description": "Coflix — أفلام ومسلسلات وأنمي بالفرنسية (coflix-player resolve، كود خاص)",
-    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
-    "language": "fr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime"
-    ],
-    "apiVersion": 1,
-    "fileSize": 35167,
-    "fileHash": "sha256-b72fde8f1570866eaf4525b19afc0cca0e4122dc11883d65d2f6fbfbab42174d"
-  },
-  {
-    "status": 1,
-    "version": 4,
-    "name": "سيما ليك",
-    "internalName": "MkCimaleek",
-    "authors": [
-      "Youssef"
-    ],
-    "description": "سيما ليك — أفلام ومسلسلات وأنمي مترجمة (cimalek.art)",
-    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
-    "language": "ar",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime"
-    ],
-    "apiVersion": 1,
-    "fileSize": 25433,
-    "fileHash": "sha256-d4671c068776bc99c187d92cd72f9d52318da3fa9b50a34f595e49b4e8049594",
-    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/test/MkCimaleek.cs3"
-  }
+ {
+  "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/test/MkVodu.cs3",
+  "status": 1,
+  "version": 1,
+  "name": "MkVodu",
+  "internalName": "MkVodu",
+  "authors": [
+   "Youssef"
+  ],
+  "description": "Vodu اختبار بروكسي عراقي",
+  "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+  "language": "ar",
+  "tvTypes": [
+   "Movie",
+   "TvSeries",
+   "Anime"
+  ],
+  "apiVersion": 1,
+  "fileSize": 24210,
+  "fileHash": "sha256-e98da5fd13a576ab285e83651342531d1f54770a207035c7332c9326dd006abb"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/test/KageNS.cs3",
+  "status": 1,
+  "version": 28,
+  "name": "KageNS (test)",
+  "internalName": "KageNS",
+  "authors": [
+   "Youssef"
+  ],
+  "description": "KageNS اختبار — رئيسية + فهرس GitHub (دمج فوري cima/cbox) + egy حيّ",
+  "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+  "language": "ar",
+  "tvTypes": [
+   "Movie",
+   "TvSeries",
+   "Anime",
+   "AnimeMovie"
+  ],
+  "apiVersion": 1,
+  "fileSize": 188447,
+  "fileHash": "sha256-3e9dbaf219e6351799a90849d2a4d874501e6e670c50b5161ebf387f429e5a18"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/test/MkCoflix.cs3",
+  "status": 1,
+  "version": 23,
+  "name": "Coflix",
+  "internalName": "MkCoflix",
+  "authors": [
+   "Youssef"
+  ],
+  "description": "Coflix — أفلام ومسلسلات وأنمي بالفرنسية (coflix-player resolve، كود خاص)",
+  "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+  "language": "fr",
+  "tvTypes": [
+   "Movie",
+   "TvSeries",
+   "Anime"
+  ],
+  "apiVersion": 1,
+  "fileSize": 35167,
+  "fileHash": "sha256-b72fde8f1570866eaf4525b19afc0cca0e4122dc11883d65d2f6fbfbab42174d"
+ },
+ {
+  "status": 1,
+  "version": 4,
+  "name": "سيما ليك",
+  "internalName": "MkCimaleek",
+  "authors": [
+   "Youssef"
+  ],
+  "description": "سيما ليك — أفلام ومسلسلات وأنمي مترجمة (cimalek.art)",
+  "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+  "language": "ar",
+  "tvTypes": [
+   "Movie",
+   "TvSeries",
+   "Anime"
+  ],
+  "apiVersion": 1,
+  "fileSize": 25433,
+  "fileHash": "sha256-d4671c068776bc99c187d92cd72f9d52318da3fa9b50a34f595e49b4e8049594",
+  "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/test/MkCimaleek.cs3"
+ },
+ {
+  "status": 1,
+  "version": 1,
+  "name": "Cimanow",
+  "internalName": "MkCimanow",
+  "authors": [
+   "Youssef"
+  ],
+  "description": "Cimanow — أفلام ومسلسلات وأنمي عربي (cimanow.cc)",
+  "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+  "language": "ar",
+  "tvTypes": [
+   "Movie",
+   "TvSeries",
+   "Anime"
+  ],
+  "apiVersion": 1,
+  "fileSize": 21993,
+  "fileHash": "sha256-39c8125cb033fe9484e6150a36b81a8c9a2d3637771859472590c3e3f4794d3e",
+  "iconUrl": "https://www.google.com/s2/favicons?domain=cimanow.cc&sz=%size%",
+  "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/test/MkCimanow.cs3"
+ }
 ]
