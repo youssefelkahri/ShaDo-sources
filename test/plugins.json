@@ -62,5 +62,26 @@
     "apiVersion": 1,
     "fileSize": 35167,
     "fileHash": "sha256-b72fde8f1570866eaf4525b19afc0cca0e4122dc11883d65d2f6fbfbab42174d"
+  },
+  {
+    "status": 1,
+    "version": 1,
+    "name": "سيما ليك",
+    "internalName": "MkCimaleek",
+    "authors": [
+      "Youssef"
+    ],
+    "description": "سيما ليك — أفلام ومسلسلات وأنمي مترجمة (cimalek.art)",
+    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+    "language": "ar",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "apiVersion": 1,
+    "fileSize": 18793,
+    "fileHash": "sha256-7b32bb6d29ed6d5e87688e2e9b12ba4d717e91b45fccb318df645627365b8cba",
+    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/test/MkCimaleek.cs3"
   }
 ]
