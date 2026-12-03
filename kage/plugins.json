@@ -391,14 +391,14 @@
   {
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/KageNS.cs3",
     "status": 1,
-    "version": 20,
+    "version": 23,
     "name": "KageNS",
     "internalName": "KageNS",
     "authors": [
       "Youssef"
     ],
-    "description": "KageNS — مصدر مُجمِّع (سيما كلاود + إيجيواتش + سينما بوكس): نتائج موحّدة وسيرفرات مجمّعة",
-    "fileSize": 184928,
+    "description": "KageNS — مُجمِّع (سيما كلاود + إيجيواتش + سينما بوكس): رئيسية موحّدة، دمج بمعرّف TMDB، سيرفرات مجمّعة",
+    "fileSize": 189570,
     "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
     "language": "ar",
     "tvTypes": [
@@ -408,6 +408,6 @@
       "AnimeMovie"
     ],
     "apiVersion": 1,
-    "fileHash": "sha256-9ea725157ab2dd6d2d126aef1198bf8d50d88669331894047fa7f34a2e020ae7"
+    "fileHash": "sha256-0760901aadaec643f310161184411ac94b26984411c59ab0bfc87ac2eb7a01f1"
   }
 ]
