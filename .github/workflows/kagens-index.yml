@@ -1,21 +1,50 @@
-name: KageNS index
+name: Build KageNS index
+
 on:
   workflow_dispatch:
+    inputs:
+      pages:
+        description: "Pages per category (0 = all)"
+        default: "0"
   schedule:
-    - cron: '0 3 1 * *'   # monthly refresh of art/ids
+    - cron: "0 4 * * 1"   # weekly, Monday 04:00 UTC
+
+concurrency:
+  group: kagens-index
+  cancel-in-progress: true
+
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-python@v5
-        with: { python-version: '3.12' }
-      - name: Build index
-        run: python3 tools/kagens-index/build.py
-      - name: Commit
+        with:
+          python-version: "3.12"
+
+      - name: Build index (CimaCloud + CinemaBox -> TMDB)
+        env:
+          PAGES: ${{ github.event.inputs.pages || '0' }}
+          OUT: kage/kagens-index.json
+          TMDB_KEY: ${{ secrets.TMDB_KEY }}
         run: |
-          git config user.name  'github-actions'
-          git config user.email 'actions@github.com'
-          git add kage/kagens-index.json
-          git commit -m 'KageNS index refresh' || echo 'no change'
-          git push
+          python3 -I tools/kagens-index2/index_build.py | tee index-stats.json
+
+      - name: Commit the gzipped index
+        run: |
+          git config user.name "kagens-index-bot"
+          git config user.email "bot@users.noreply.github.com"
+          # ship only the compressed file the app downloads; drop the large raw json
+          rm -f kage/kagens-index.json
+          git add kage/kagens-index.json.gz index-stats.json
+          if git diff --cached --quiet; then
+            echo "no change"
+          else
+            git commit -m "KageNS index: rebuild [skip ci]"
+            for i in 1 2 3; do
+              git pull --rebase --autostash origin main && git push origin HEAD:main && break
+              sleep 5
+            done
+          fi
