@@ -45,13 +45,13 @@
   {
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/test/MkCoflix.cs3",
     "status": 1,
-    "version": 21,
+    "version": 22,
     "name": "Coflix",
     "internalName": "MkCoflix",
     "authors": [
       "Youssef"
     ],
-    "description": "Coflix — أفلام ومسلسلات وأنمي بالفرنسية (coflix.esq، كود خاص)",
+    "description": "Coflix — أفلام ومسلسلات وأنمي بالفرنسية (coflix-player resolve، كود خاص)",
     "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
     "language": "fr",
     "tvTypes": [
@@ -60,7 +60,7 @@
       "Anime"
     ],
     "apiVersion": 1,
-    "fileSize": 30124,
-    "fileHash": "sha256-4ec39e69ed75b003ee8135210ad37973be17043337e69b3fd4020f2df5432b19"
+    "fileSize": 32880,
+    "fileHash": "sha256-627e38dae93233203481b4dce790d01a054690fcffdf0171ee51953d99017a1e"
   }
 ]
