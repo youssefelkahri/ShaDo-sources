@@ -45,7 +45,7 @@
   {
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/test/MkCoflix.cs3",
     "status": 1,
-    "version": 22,
+    "version": 23,
     "name": "Coflix",
     "internalName": "MkCoflix",
     "authors": [
@@ -60,7 +60,7 @@
       "Anime"
     ],
     "apiVersion": 1,
-    "fileSize": 32880,
-    "fileHash": "sha256-627e38dae93233203481b4dce790d01a054690fcffdf0171ee51953d99017a1e"
+    "fileSize": 35167,
+    "fileHash": "sha256-b72fde8f1570866eaf4525b19afc0cca0e4122dc11883d65d2f6fbfbab42174d"
   }
 ]
