@@ -65,7 +65,7 @@
   },
   {
     "status": 1,
-    "version": 3,
+    "version": 4,
     "name": "سيما ليك",
     "internalName": "MkCimaleek",
     "authors": [
@@ -80,8 +80,8 @@
       "Anime"
     ],
     "apiVersion": 1,
-    "fileSize": 24538,
-    "fileHash": "sha256-35771bd7f45eb6c4357e4462c3ff3ebab4e0a86de47b09e1c1ef05d49f40be93",
+    "fileSize": 25433,
+    "fileHash": "sha256-d4671c068776bc99c187d92cd72f9d52318da3fa9b50a34f595e49b4e8049594",
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/test/MkCimaleek.cs3"
   }
 ]
