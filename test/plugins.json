@@ -23,13 +23,13 @@
   {
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/test/KageNS.cs3",
     "status": 1,
-    "version": 21,
+    "version": 22,
     "name": "KageNS (test)",
     "internalName": "KageNS",
     "authors": [
       "Youssef"
     ],
-    "description": "KageNS اختبار — رئيسية موحّدة + cima+egy+cinemabox",
+    "description": "KageNS اختبار — رئيسية + فهرس GitHub (دمج فوري cima/cbox) + egy حيّ",
     "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
     "language": "ar",
     "tvTypes": [
@@ -39,7 +39,7 @@
       "AnimeMovie"
     ],
     "apiVersion": 1,
-    "fileSize": 187434,
-    "fileHash": "sha256-3bb093ad77e99d7128e3a9223f35d624c165f3bbbce9aa37f4b00f389388b627"
+    "fileSize": 189595,
+    "fileHash": "sha256-e4ba87da32262ae45ab1a239d390608b9ac22ce8d367094ae18b5f36b9e52bb5"
   }
 ]
