@@ -1,1 +1,24 @@
-[]
+[
+ {
+  "status": 1,
+  "version": 1,
+  "name": "FaselHD Deep",
+  "internalName": "MkFaselDeep",
+  "authors": [
+   "Youssef"
+  ],
+  "description": "FaselHD Deep — تجريبي: HTTP سريع (فكّ JS + loadExtractor + تجاوز Cloudflare) ثم WebView احتياطاً",
+  "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+  "language": "ar",
+  "tvTypes": [
+   "Movie",
+   "TvSeries",
+   "Anime"
+  ],
+  "apiVersion": 1,
+  "fileSize": 73139,
+  "fileHash": "sha256-3d8388b111516ae0f02f46dd564bb7660289456a77a13e3cdcffbfeba7802aec",
+  "iconUrl": "https://www.google.com/s2/favicons?domain=faselhd.care&sz=%size%",
+  "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/test/MkFaselDeep.cs3"
+ }
+]
