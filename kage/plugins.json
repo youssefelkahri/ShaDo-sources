@@ -391,14 +391,14 @@
   {
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/KageNS.cs3",
     "status": 1,
-    "version": 26,
+    "version": 28,
     "name": "KageNS",
     "internalName": "KageNS",
     "authors": [
       "Youssef"
     ],
     "description": "KageNS — مُجمِّع (سيما كلاود + إيجيواتش + سينما بوكس): رئيسية من الفهرس، دمج بمعرّف TMDB، سيرفرات مجمّعة",
-    "fileSize": 191487,
+    "fileSize": 188447,
     "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
     "language": "ar",
     "tvTypes": [
@@ -408,7 +408,7 @@
       "AnimeMovie"
     ],
     "apiVersion": 1,
-    "fileHash": "sha256-fca4ead38a54a2811a090d53fabb8c23a3684127a5f0daa54d485e42f061c371"
+    "fileHash": "sha256-3e9dbaf219e6351799a90849d2a4d874501e6e670c50b5161ebf387f429e5a18"
   },
   {
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkCoflix.cs3",
