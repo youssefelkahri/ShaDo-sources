@@ -86,7 +86,7 @@
  },
  {
   "status": 1,
-  "version": 1,
+  "version": 2,
   "name": "Cimanow",
   "internalName": "MkCimanow",
   "authors": [
@@ -101,8 +101,8 @@
    "Anime"
   ],
   "apiVersion": 1,
-  "fileSize": 21993,
-  "fileHash": "sha256-39c8125cb033fe9484e6150a36b81a8c9a2d3637771859472590c3e3f4794d3e",
+  "fileSize": 22868,
+  "fileHash": "sha256-2a1cc17e1b66b597418595fabfc753521a2d6d51d4f6b8dfdaa6cdd320f4aa30",
   "iconUrl": "https://www.google.com/s2/favicons?domain=cimanow.cc&sz=%size%",
   "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/test/MkCimanow.cs3"
  }
