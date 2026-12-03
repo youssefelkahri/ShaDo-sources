@@ -23,7 +23,7 @@
   {
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/test/KageNS.cs3",
     "status": 1,
-    "version": 24,
+    "version": 25,
     "name": "KageNS (test)",
     "internalName": "KageNS",
     "authors": [
@@ -39,8 +39,8 @@
       "AnimeMovie"
     ],
     "apiVersion": 1,
-    "fileSize": 191487,
-    "fileHash": "sha256-a126669ad06e3a839349feb12a354b49d753365207f9a8da2fb6a84fb44fa8bc"
+    "fileSize": 192384,
+    "fileHash": "sha256-39eccb84bc16ec30df1a9b50902bfaad541c4afa3e0104689e37b0cf1d655893"
   },
   {
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/test/MkCoflix.cs3",
