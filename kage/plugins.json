@@ -62,7 +62,7 @@
  {
   "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/Mk5TV.cs3",
   "status": 1,
-  "version": 14,
+  "version": 15,
   "name": "Mk5TV",
   "internalName": "Mk5TV",
   "authors": [
@@ -70,7 +70,7 @@
    "Youssef"
   ],
   "description": "5TV: أفلام ومسلسلات (عن مستودع عبود، مسرّعة)",
-  "fileSize": 30226,
+  "fileSize": 30563,
   "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
   "language": "ar",
   "tvTypes": [
@@ -79,7 +79,7 @@
   ],
   "iconUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/refs/heads/main/5TV/icon.png",
   "apiVersion": 1,
-  "fileHash": "e07eaf8029df05d4f1a32d9ff064c1c2716d449f17ba744aa5b5b197da96995a"
+  "fileHash": "sha256-a99fbb8c95ea4d77fc1ddcb4b208144e282066f0aa45f5afd53bbb70e685bd19"
  },
  {
   "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkAlooyTV.cs3",
