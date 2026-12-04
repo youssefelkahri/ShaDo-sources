@@ -23,13 +23,13 @@
  },
  {
   "status": 1,
-  "version": 11,
+  "version": 12,
   "name": "KageFlix",
   "internalName": "KageFlix",
   "authors": [
    "Youssef"
   ],
-  "description": "KageFlix (تجريبي) — واجهة TMDB + 16 مصدراً عاماً وأنمي (EgyDead/Shahid4u/MyCima/Movizland/TopCinema/Animerco/AnimeSlayer/AnimeWitcher/Phoenix + مصادرك)",
+  "description": "KageFlix (تجريبي) — واجهة TMDB + 18 مصدراً: عامة (EgyDead/Shahid4u/MyCima/Movizland/TopCinema…) وأنمي (Anime4Up/WitAnime/Animerco/AnimeSlayer/AnimeWitcher/Phoenix…)",
   "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
   "language": "ar",
   "tvTypes": [
@@ -39,8 +39,8 @@
    "AnimeMovie"
   ],
   "apiVersion": 1,
-  "fileSize": 703689,
-  "fileHash": "sha256-a91e03ad3a10e337304249f1cefcddaa656d3f86cc9d9ba52b7382242893b598",
+  "fileSize": 1048711,
+  "fileHash": "sha256-4bdf1b435e2a5d95f0100bece26a49ac8fb5949d67f859dff1fe55105dd45141",
   "iconUrl": "https://www.google.com/s2/favicons?domain=themoviedb.org&sz=%size%",
   "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/test/KageFlix.cs3"
  }
