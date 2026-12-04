@@ -43,5 +43,28 @@
   "fileHash": "sha256-3194e17d9e4bc96b46a167b41177aa182bd618c7546b49a566d87148fa4f5b27",
   "iconUrl": "https://www.google.com/s2/favicons?domain=themoviedb.org&sz=%size%",
   "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/test/KageFlix.cs3"
+ },
+ {
+  "status": 1,
+  "version": 1,
+  "name": "KageProbe (تجربة المصادر)",
+  "internalName": "KageProbe",
+  "authors": [
+   "Youssef"
+  ],
+  "description": "تجربة المصادر العربية الجديدة كلٌّ مستقلاً (EgyDead/Shahid4u/MyCima/Movizland/TopCinema/Anime4Up/WitAnime/Animerco/AnimeSlayer/AnimeWitcher/Phoenix) لمعرفة من يعمل",
+  "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+  "language": "ar",
+  "tvTypes": [
+   "Movie",
+   "TvSeries",
+   "Anime",
+   "AnimeMovie"
+  ],
+  "apiVersion": 1,
+  "fileSize": 678220,
+  "fileHash": "sha256-f6a08f1a0db5bb8cc52171c0d7fb5e3461b3228991a9be82e93f8d0f53660745",
+  "iconUrl": "https://www.google.com/s2/favicons?domain=themoviedb.org&sz=%size%",
+  "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/test/KageProbe.cs3"
  }
 ]
