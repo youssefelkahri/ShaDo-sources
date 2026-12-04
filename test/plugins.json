@@ -20,5 +20,28 @@
   "fileHash": "sha256-6ae2ea1b2081bff86586d9979fc5462e928059ca2f1791cc0c91f5e700acfcdb",
   "iconUrl": "https://www.google.com/s2/favicons?domain=faselhd.care&sz=%size%",
   "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/test/MkFaselDeep.cs3"
+ },
+ {
+  "status": 1,
+  "version": 1,
+  "name": "KageFlix",
+  "internalName": "KageFlix",
+  "authors": [
+   "Youssef"
+  ],
+  "description": "KageFlix (تجريبي) — واجهة TMDB شاملة + تشغيل يجمع مصادرك العربية (CimaCloud/EgyWatch/CinemaBox)",
+  "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+  "language": "ar",
+  "tvTypes": [
+   "Movie",
+   "TvSeries",
+   "Anime",
+   "AnimeMovie"
+  ],
+  "apiVersion": 1,
+  "fileSize": 193065,
+  "fileHash": "sha256-0332a5db76ead234654c7af2388268416db71e83212df26c55f6ae668d24a2a3",
+  "iconUrl": "https://www.google.com/s2/favicons?domain=themoviedb.org&sz=%size%",
+  "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/test/KageFlix.cs3"
  }
 ]
