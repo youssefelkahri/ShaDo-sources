@@ -1,434 +1,434 @@
 [
-  {
-    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkMovieBox.cs3",
-    "status": 1,
-    "version": 18,
-    "name": "MkMovieBox",
-    "internalName": "MkMovieBox",
-    "authors": [
-      "Youssef"
-    ],
-    "description": "MovieBox: أفلام ومسلسلات بترجمات متعددة (مصدر مكتبتي الخاص)",
-    "fileSize": 123451,
-    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
-    "language": "ar",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime"
-    ],
-    "apiVersion": 1,
-    "fileHash": "718f39bb7c664446bb618aa891343c2f9aa8f28ea50d10c713877cfc611cc626"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkAnime3rb.cs3",
-    "status": 1,
-    "version": 3,
-    "name": "MkAnime3rb",
-    "internalName": "MkAnime3rb",
-    "authors": [
-      "Youssef"
-    ],
-    "description": "Anime3rb (مصدر مكتبتي الخاص)",
-    "fileSize": 39798,
-    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
-    "language": "ar",
-    "tvTypes": [
-      "Anime"
-    ],
-    "apiVersion": 1,
-    "fileHash": "sha256-386e3835f369e0aee56dadb3769c92649f6ed0cfc99bb2f83c9edfedb9f1af93"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkFasel.cs3",
-    "status": 1,
-    "version": 5,
-    "name": "MkFasel",
-    "internalName": "MkFasel",
-    "authors": [
-      "Youssef"
-    ],
-    "description": "فاصل HD (مصدر مكتبتي الخاص)",
-    "fileSize": 68179,
-    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
-    "language": "ar",
-    "tvTypes": [
-      "TvSeries",
-      "Movie"
-    ],
-    "apiVersion": 1,
-    "fileHash": "sha256-b205e8fb9fd483c138cd1d78a0035388c6f924e320c1ffece347fba9dea4b01d"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/Mk5TV.cs3",
-    "status": 1,
-    "version": 14,
-    "name": "Mk5TV",
-    "internalName": "Mk5TV",
-    "authors": [
-      "Abodabodd",
-      "Youssef"
-    ],
-    "description": "5TV: أفلام ومسلسلات (عن مستودع عبود، مسرّعة)",
-    "fileSize": 30226,
-    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
-    "language": "ar",
-    "tvTypes": [
-      "TvSeries",
-      "Movie"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/refs/heads/main/5TV/icon.png",
-    "apiVersion": 1,
-    "fileHash": "e07eaf8029df05d4f1a32d9ff064c1c2716d449f17ba744aa5b5b197da96995a"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkAlooyTV.cs3",
-    "status": 1,
-    "version": 13,
-    "name": "MkAlooyTV",
-    "internalName": "MkAlooyTV",
-    "authors": [
-      "Youssef"
-    ],
-    "description": "AlooyTV: مسلسلات عربية وخليجية وتركية مدبلجة ورمضان (مصدرنا الخاص)",
-    "fileSize": 18206,
-    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
-    "language": "ar",
-    "tvTypes": [
-      "TvSeries",
-      "Movie"
-    ],
-    "iconUrl": "https://fitnur.com/uploads/avatars/c5ae8dadf88bcea9549657ec451a1563.jpg",
-    "apiVersion": 1,
-    "fileHash": "sha256-113047c4ad117f45c2ebe4eb9843deab8b38cb8ad992f6c1ede83c1b4c8b20de"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkEgyWatch.cs3",
-    "status": 1,
-    "version": 17,
-    "name": "MkEgyWatch",
-    "internalName": "MkEgyWatch",
-    "authors": [
-      "Abodabodd"
-    ],
-    "description": "",
-    "fileSize": 77461,
-    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
-    "language": "ar",
-    "tvTypes": [
-      "TvSeries",
-      "Movie"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/refs/heads/main/Egy/icon.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-da3bbe245123f98f88a43f3e5381a4fc070b51c2676b134db0e228a92acb3ad0"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkLodyNet.cs3",
-    "status": 1,
-    "version": 13,
-    "name": "MkLodyNet",
-    "internalName": "MkLodyNet",
-    "authors": [
-      "Abodabodd"
-    ],
-    "description": "",
-    "fileSize": 46298,
-    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
-    "language": "ar",
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "iconUrl": "https://lodynet.watch/wp-content/themes/Lodynet2020/Img/Logo.webp",
-    "apiVersion": 1,
-    "fileHash": "sha256-5cfce18e3eb57712cf7a329ec00277689059e53586e63c1bf0c23a176ce457bb"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkAkwam.cs3",
-    "status": 1,
-    "version": 5,
-    "name": "MkAkwam",
-    "internalName": "MkAkwam",
-    "authors": [
-      "Abodabodd",
-      "Youssef"
-    ],
-    "description": "أكوام: أفلام ومسلسلات (عن مستودع عبود، مسرّعة)",
-    "fileSize": 34901,
-    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
-    "language": "ar",
-    "tvTypes": [
-      "TvSeries",
-      "Movie"
-    ],
-    "apiVersion": 1,
-    "fileHash": "sha256-ccff52074a0a5d9249c1f312641fec4b782d3aa14e5c90bd43cdf6eb25a20ec2",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=akwam.ss&sz=%size%"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkCarateen.cs3",
-    "status": 1,
-    "version": 2,
-    "name": "MkCarateen",
-    "internalName": "MkCarateen",
-    "authors": [
-      "Abodabodd",
-      "Youssef"
-    ],
-    "description": "كراتين: كرتون الطفولة (عن مستودع عبود)",
-    "fileSize": 27498,
-    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
-    "language": "ar",
-    "tvTypes": [
-      "Cartoon"
-    ],
-    "apiVersion": 1,
-    "fileHash": "sha256-f5ff18924340b14a0a0b2a19038934ecf24254df11758dc632b84d876cf23f9b",
-    "iconUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/refs/heads/main/Carateen/icon.png"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkForja.cs3",
-    "status": 1,
-    "version": 5,
-    "name": "MkForja",
-    "internalName": "MkForja",
-    "authors": [
-      "Youssef"
-    ],
-    "description": "فرجة Forja: مسلسلات وأفلام ومسرحيات مغربية من SNRT",
-    "fileSize": 23902,
-    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
-    "language": "ar",
-    "tvTypes": [
-      "TvSeries",
-      "Movie"
-    ],
-    "apiVersion": 1,
-    "fileHash": "sha256-a3310a1a6eb4ca7970a202ee10444038d206e3cb01367fb4726cbbe279043015"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkArabSeed.cs3",
-    "status": 1,
-    "version": 2,
-    "name": "MkArabSeed",
-    "internalName": "MkArabSeed",
-    "authors": [
-      "Youssef"
-    ],
-    "description": "عرب سيد ArabSeed: أفلام ومسلسلات عربية وأجنبية وتركية ورمضان (مصدرنا الخاص)",
-    "fileSize": 32596,
-    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
-    "language": "ar",
-    "tvTypes": [
-      "TvSeries",
-      "Movie"
-    ],
-    "apiVersion": 1,
-    "fileHash": "sha256-c0a9039c2c67d539d091b65e5bb88b06545fd408a3513fa6f6bef84da244f51a"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkMarocLive.cs3",
-    "status": 1,
-    "version": 2,
-    "name": "MkMarocLive",
-    "internalName": "MkMarocLive",
-    "authors": [
-      "Youssef"
-    ],
-    "description": "قنوات مغربية مباشرة: 2M، الأولى، الرياضية، المغربية، تمازيغت، ميدي 1… (البث الرسمي)",
-    "fileSize": 18333,
-    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
-    "language": "ar",
-    "tvTypes": [
-      "Live"
-    ],
-    "apiVersion": 1,
-    "fileHash": "sha256-d962dae16d13d2ac06aa9a8707aa16d60eafdb590ec9adbd700cc98bdab93d40"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkArabicLiveTV.cs3",
-    "status": 1,
-    "version": 1,
-    "name": "MkArabicLiveTV",
-    "internalName": "MkArabicLiveTV",
-    "authors": [
-      "Youssef"
-    ],
-    "description": "قنوات عربية مباشرة من قوائم iptv-org العامة، صف لكل دولة (إضافة ashtar300)",
-    "fileSize": 18991,
-    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
-    "language": "ar",
-    "tvTypes": [
-      "Live"
-    ],
-    "apiVersion": 1,
-    "fileHash": "sha256-7a9750be75240a0cb015532683229881e7298c026d92edeb1a21890076aa1977",
-    "iconUrl": "https://github.com/iptv-org.png"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkOhLive.cs3",
-    "status": 1,
-    "version": 1,
-    "name": "MkOhLive",
-    "internalName": "MkOhLive",
-    "authors": [
-      "Youssef"
-    ],
-    "description": "بث مباشر للقنوات العربية والرياضية (beIN وغيرها) بعدة سيرفرات — Yacine TV Plus / أحمد أولايف (إضافة mo7AmMeD64)",
-    "fileSize": 27929,
-    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
-    "language": "ar",
-    "tvTypes": [
-      "Live"
-    ],
-    "apiVersion": 1,
-    "fileHash": "sha256-8460b3829eef0ec6a8e7f631214fb78b870a0210fca26aa1019511496012253c"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkStreamPlay.cs3",
-    "status": 1,
-    "version": 687,
-    "name": "MkStreamPlay",
-    "internalName": "MkStreamPlay",
-    "authors": [
-      "Youssef"
-    ],
-    "description": "StreamPlay (phisher98): أفلام ومسلسلات وأنمي أجنبية من مئات المصادر عبر TMDB، بجودات عالية وترجمات (إنجليزية)",
-    "fileSize": 1934389,
-    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
-    "language": "en",
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "apiVersion": 1,
-    "fileHash": "sha256-90e73fd8b8034de093e65c588a8d564cf0839f251db2d6b942c3807a8f194e41"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkXtream.cs3",
-    "status": 1,
-    "version": 6,
-    "name": "MkXtream",
-    "internalName": "MkXtream",
-    "authors": [
-      "Youssef"
-    ],
-    "description": "IPTV: قائمة قنوات M3U (قابلة للتغيير من إعدادات الإضافة)",
-    "fileSize": 18644,
-    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
-    "language": "ar",
-    "tvTypes": [
-      "Live"
-    ],
-    "apiVersion": 1,
-    "fileHash": "sha256-6a60a9caddfb60e8ed7f9a32129fae588021e854c187b612c12925731fcd28ff"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkCimaCloud.cs3",
-    "status": 1,
-    "version": 7,
-    "name": "MkCimaCloud",
-    "internalName": "MkCimaCloud",
-    "authors": [
-      "Youssef"
-    ],
-    "description": "سيما كلاود: أفلام ومسلسلات وأنمي عربية",
-    "fileSize": 71377,
-    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
-    "language": "ar",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "AnimeMovie"
-    ],
-    "apiVersion": 1,
-    "fileHash": "sha256-a03652648313d0af274957bbe9804ccaee3e1c1b572baf3245455586eebe2788"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkAnimeWitcher.cs3",
-    "status": 1,
-    "version": 1,
-    "name": "MkAnimeWitcher",
-    "internalName": "MkAnimeWitcher",
-    "authors": [
-      "Youssef"
-    ],
-    "description": "أنمي ويتشر: أنمي مترجم ومدبلج",
-    "fileSize": 34847,
-    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
-    "language": "ar",
-    "tvTypes": [
-      "Anime",
-      "AnimeMovie",
-      "OVA"
-    ],
-    "apiVersion": 1,
-    "fileHash": "sha256-4185cdbce70adb0f7fff51f5525b96663b804c4ab40a26b330619cfcb1c5dac9"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkAnimePhoenix.cs3",
-    "status": 1,
-    "version": 1,
-    "name": "MkAnimePhoenix",
-    "internalName": "MkAnimePhoenix",
-    "authors": [
-      "Youssef"
-    ],
-    "description": "أنمي فينيكس: أنمي مترجم",
-    "fileSize": 28918,
-    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
-    "language": "ar",
-    "tvTypes": [
-      "Anime",
-      "AnimeMovie",
-      "OVA"
-    ],
-    "apiVersion": 1,
-    "fileHash": "sha256-cbe4d4aeccb633e125158439039dd2957141c78ea6beae0e646646f1302ebff0"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/KageNS.cs3",
-    "status": 1,
-    "version": 28,
-    "name": "KageNS",
-    "internalName": "KageNS",
-    "authors": [
-      "Youssef"
-    ],
-    "description": "KageNS — مُجمِّع (سيما كلاود + إيجيواتش + سينما بوكس): رئيسية من الفهرس، دمج بمعرّف TMDB، سيرفرات مجمّعة",
-    "fileSize": 188447,
-    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
-    "language": "ar",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "AnimeMovie"
-    ],
-    "apiVersion": 1,
-    "fileHash": "sha256-3e9dbaf219e6351799a90849d2a4d874501e6e670c50b5161ebf387f429e5a18"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkCoflix.cs3",
-    "status": 1,
-    "version": 23,
-    "name": "Coflix",
-    "internalName": "MkCoflix",
-    "authors": [
-      "Youssef"
-    ],
-    "description": "Coflix — أفلام ومسلسلات وأنمي بالفرنسية (coflix-player)",
-    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
-    "language": "fr",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime"
-    ],
-    "apiVersion": 1,
-    "fileSize": 35167,
-    "fileHash": "sha256-b72fde8f1570866eaf4525b19afc0cca0e4122dc11883d65d2f6fbfbab42174d"
-  }
+ {
+  "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkMovieBox.cs3",
+  "status": 1,
+  "version": 18,
+  "name": "MkMovieBox",
+  "internalName": "MkMovieBox",
+  "authors": [
+   "Youssef"
+  ],
+  "description": "MovieBox: أفلام ومسلسلات بترجمات متعددة (مصدر مكتبتي الخاص)",
+  "fileSize": 123451,
+  "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+  "language": "ar",
+  "tvTypes": [
+   "Movie",
+   "TvSeries",
+   "Anime"
+  ],
+  "apiVersion": 1,
+  "fileHash": "718f39bb7c664446bb618aa891343c2f9aa8f28ea50d10c713877cfc611cc626"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkAnime3rb.cs3",
+  "status": 1,
+  "version": 3,
+  "name": "MkAnime3rb",
+  "internalName": "MkAnime3rb",
+  "authors": [
+   "Youssef"
+  ],
+  "description": "Anime3rb (مصدر مكتبتي الخاص)",
+  "fileSize": 39798,
+  "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+  "language": "ar",
+  "tvTypes": [
+   "Anime"
+  ],
+  "apiVersion": 1,
+  "fileHash": "sha256-386e3835f369e0aee56dadb3769c92649f6ed0cfc99bb2f83c9edfedb9f1af93"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkFasel.cs3",
+  "status": 1,
+  "version": 6,
+  "name": "MkFasel",
+  "internalName": "MkFasel",
+  "authors": [
+   "Youssef"
+  ],
+  "description": "فاصل HD (مصدر مكتبتي الخاص)",
+  "fileSize": 74555,
+  "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+  "language": "ar",
+  "tvTypes": [
+   "TvSeries",
+   "Movie"
+  ],
+  "apiVersion": 1,
+  "fileHash": "sha256-53056bddbdb4cdcf00517ec1eaf789a0e5a6c212a3d269f27c65c59f9d2c4e8e"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/Mk5TV.cs3",
+  "status": 1,
+  "version": 14,
+  "name": "Mk5TV",
+  "internalName": "Mk5TV",
+  "authors": [
+   "Abodabodd",
+   "Youssef"
+  ],
+  "description": "5TV: أفلام ومسلسلات (عن مستودع عبود، مسرّعة)",
+  "fileSize": 30226,
+  "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+  "language": "ar",
+  "tvTypes": [
+   "TvSeries",
+   "Movie"
+  ],
+  "iconUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/refs/heads/main/5TV/icon.png",
+  "apiVersion": 1,
+  "fileHash": "e07eaf8029df05d4f1a32d9ff064c1c2716d449f17ba744aa5b5b197da96995a"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkAlooyTV.cs3",
+  "status": 1,
+  "version": 13,
+  "name": "MkAlooyTV",
+  "internalName": "MkAlooyTV",
+  "authors": [
+   "Youssef"
+  ],
+  "description": "AlooyTV: مسلسلات عربية وخليجية وتركية مدبلجة ورمضان (مصدرنا الخاص)",
+  "fileSize": 18206,
+  "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+  "language": "ar",
+  "tvTypes": [
+   "TvSeries",
+   "Movie"
+  ],
+  "iconUrl": "https://fitnur.com/uploads/avatars/c5ae8dadf88bcea9549657ec451a1563.jpg",
+  "apiVersion": 1,
+  "fileHash": "sha256-113047c4ad117f45c2ebe4eb9843deab8b38cb8ad992f6c1ede83c1b4c8b20de"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkEgyWatch.cs3",
+  "status": 1,
+  "version": 17,
+  "name": "MkEgyWatch",
+  "internalName": "MkEgyWatch",
+  "authors": [
+   "Abodabodd"
+  ],
+  "description": "",
+  "fileSize": 77461,
+  "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+  "language": "ar",
+  "tvTypes": [
+   "TvSeries",
+   "Movie"
+  ],
+  "iconUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/refs/heads/main/Egy/icon.png",
+  "apiVersion": 1,
+  "fileHash": "sha256-da3bbe245123f98f88a43f3e5381a4fc070b51c2676b134db0e228a92acb3ad0"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkLodyNet.cs3",
+  "status": 1,
+  "version": 13,
+  "name": "MkLodyNet",
+  "internalName": "MkLodyNet",
+  "authors": [
+   "Abodabodd"
+  ],
+  "description": "",
+  "fileSize": 46298,
+  "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+  "language": "ar",
+  "tvTypes": [
+   "Movie",
+   "TvSeries"
+  ],
+  "iconUrl": "https://lodynet.watch/wp-content/themes/Lodynet2020/Img/Logo.webp",
+  "apiVersion": 1,
+  "fileHash": "sha256-5cfce18e3eb57712cf7a329ec00277689059e53586e63c1bf0c23a176ce457bb"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkAkwam.cs3",
+  "status": 1,
+  "version": 5,
+  "name": "MkAkwam",
+  "internalName": "MkAkwam",
+  "authors": [
+   "Abodabodd",
+   "Youssef"
+  ],
+  "description": "أكوام: أفلام ومسلسلات (عن مستودع عبود، مسرّعة)",
+  "fileSize": 34901,
+  "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+  "language": "ar",
+  "tvTypes": [
+   "TvSeries",
+   "Movie"
+  ],
+  "apiVersion": 1,
+  "fileHash": "sha256-ccff52074a0a5d9249c1f312641fec4b782d3aa14e5c90bd43cdf6eb25a20ec2",
+  "iconUrl": "https://www.google.com/s2/favicons?domain=akwam.ss&sz=%size%"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkCarateen.cs3",
+  "status": 1,
+  "version": 2,
+  "name": "MkCarateen",
+  "internalName": "MkCarateen",
+  "authors": [
+   "Abodabodd",
+   "Youssef"
+  ],
+  "description": "كراتين: كرتون الطفولة (عن مستودع عبود)",
+  "fileSize": 27498,
+  "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+  "language": "ar",
+  "tvTypes": [
+   "Cartoon"
+  ],
+  "apiVersion": 1,
+  "fileHash": "sha256-f5ff18924340b14a0a0b2a19038934ecf24254df11758dc632b84d876cf23f9b",
+  "iconUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/refs/heads/main/Carateen/icon.png"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkForja.cs3",
+  "status": 1,
+  "version": 5,
+  "name": "MkForja",
+  "internalName": "MkForja",
+  "authors": [
+   "Youssef"
+  ],
+  "description": "فرجة Forja: مسلسلات وأفلام ومسرحيات مغربية من SNRT",
+  "fileSize": 23902,
+  "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+  "language": "ar",
+  "tvTypes": [
+   "TvSeries",
+   "Movie"
+  ],
+  "apiVersion": 1,
+  "fileHash": "sha256-a3310a1a6eb4ca7970a202ee10444038d206e3cb01367fb4726cbbe279043015"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkArabSeed.cs3",
+  "status": 1,
+  "version": 2,
+  "name": "MkArabSeed",
+  "internalName": "MkArabSeed",
+  "authors": [
+   "Youssef"
+  ],
+  "description": "عرب سيد ArabSeed: أفلام ومسلسلات عربية وأجنبية وتركية ورمضان (مصدرنا الخاص)",
+  "fileSize": 32596,
+  "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+  "language": "ar",
+  "tvTypes": [
+   "TvSeries",
+   "Movie"
+  ],
+  "apiVersion": 1,
+  "fileHash": "sha256-c0a9039c2c67d539d091b65e5bb88b06545fd408a3513fa6f6bef84da244f51a"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkMarocLive.cs3",
+  "status": 1,
+  "version": 2,
+  "name": "MkMarocLive",
+  "internalName": "MkMarocLive",
+  "authors": [
+   "Youssef"
+  ],
+  "description": "قنوات مغربية مباشرة: 2M، الأولى، الرياضية، المغربية، تمازيغت، ميدي 1… (البث الرسمي)",
+  "fileSize": 18333,
+  "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+  "language": "ar",
+  "tvTypes": [
+   "Live"
+  ],
+  "apiVersion": 1,
+  "fileHash": "sha256-d962dae16d13d2ac06aa9a8707aa16d60eafdb590ec9adbd700cc98bdab93d40"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkArabicLiveTV.cs3",
+  "status": 1,
+  "version": 1,
+  "name": "MkArabicLiveTV",
+  "internalName": "MkArabicLiveTV",
+  "authors": [
+   "Youssef"
+  ],
+  "description": "قنوات عربية مباشرة من قوائم iptv-org العامة، صف لكل دولة (إضافة ashtar300)",
+  "fileSize": 18991,
+  "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+  "language": "ar",
+  "tvTypes": [
+   "Live"
+  ],
+  "apiVersion": 1,
+  "fileHash": "sha256-7a9750be75240a0cb015532683229881e7298c026d92edeb1a21890076aa1977",
+  "iconUrl": "https://github.com/iptv-org.png"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkOhLive.cs3",
+  "status": 1,
+  "version": 1,
+  "name": "MkOhLive",
+  "internalName": "MkOhLive",
+  "authors": [
+   "Youssef"
+  ],
+  "description": "بث مباشر للقنوات العربية والرياضية (beIN وغيرها) بعدة سيرفرات — Yacine TV Plus / أحمد أولايف (إضافة mo7AmMeD64)",
+  "fileSize": 27929,
+  "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+  "language": "ar",
+  "tvTypes": [
+   "Live"
+  ],
+  "apiVersion": 1,
+  "fileHash": "sha256-8460b3829eef0ec6a8e7f631214fb78b870a0210fca26aa1019511496012253c"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkStreamPlay.cs3",
+  "status": 1,
+  "version": 687,
+  "name": "MkStreamPlay",
+  "internalName": "MkStreamPlay",
+  "authors": [
+   "Youssef"
+  ],
+  "description": "StreamPlay (phisher98): أفلام ومسلسلات وأنمي أجنبية من مئات المصادر عبر TMDB، بجودات عالية وترجمات (إنجليزية)",
+  "fileSize": 1934389,
+  "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+  "language": "en",
+  "tvTypes": [
+   "Movie",
+   "TvSeries"
+  ],
+  "apiVersion": 1,
+  "fileHash": "sha256-90e73fd8b8034de093e65c588a8d564cf0839f251db2d6b942c3807a8f194e41"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkXtream.cs3",
+  "status": 1,
+  "version": 6,
+  "name": "MkXtream",
+  "internalName": "MkXtream",
+  "authors": [
+   "Youssef"
+  ],
+  "description": "IPTV: قائمة قنوات M3U (قابلة للتغيير من إعدادات الإضافة)",
+  "fileSize": 18644,
+  "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+  "language": "ar",
+  "tvTypes": [
+   "Live"
+  ],
+  "apiVersion": 1,
+  "fileHash": "sha256-6a60a9caddfb60e8ed7f9a32129fae588021e854c187b612c12925731fcd28ff"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkCimaCloud.cs3",
+  "status": 1,
+  "version": 7,
+  "name": "MkCimaCloud",
+  "internalName": "MkCimaCloud",
+  "authors": [
+   "Youssef"
+  ],
+  "description": "سيما كلاود: أفلام ومسلسلات وأنمي عربية",
+  "fileSize": 71377,
+  "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+  "language": "ar",
+  "tvTypes": [
+   "Movie",
+   "TvSeries",
+   "Anime",
+   "AnimeMovie"
+  ],
+  "apiVersion": 1,
+  "fileHash": "sha256-a03652648313d0af274957bbe9804ccaee3e1c1b572baf3245455586eebe2788"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkAnimeWitcher.cs3",
+  "status": 1,
+  "version": 1,
+  "name": "MkAnimeWitcher",
+  "internalName": "MkAnimeWitcher",
+  "authors": [
+   "Youssef"
+  ],
+  "description": "أنمي ويتشر: أنمي مترجم ومدبلج",
+  "fileSize": 34847,
+  "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+  "language": "ar",
+  "tvTypes": [
+   "Anime",
+   "AnimeMovie",
+   "OVA"
+  ],
+  "apiVersion": 1,
+  "fileHash": "sha256-4185cdbce70adb0f7fff51f5525b96663b804c4ab40a26b330619cfcb1c5dac9"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkAnimePhoenix.cs3",
+  "status": 1,
+  "version": 1,
+  "name": "MkAnimePhoenix",
+  "internalName": "MkAnimePhoenix",
+  "authors": [
+   "Youssef"
+  ],
+  "description": "أنمي فينيكس: أنمي مترجم",
+  "fileSize": 28918,
+  "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+  "language": "ar",
+  "tvTypes": [
+   "Anime",
+   "AnimeMovie",
+   "OVA"
+  ],
+  "apiVersion": 1,
+  "fileHash": "sha256-cbe4d4aeccb633e125158439039dd2957141c78ea6beae0e646646f1302ebff0"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/KageNS.cs3",
+  "status": 1,
+  "version": 28,
+  "name": "KageNS",
+  "internalName": "KageNS",
+  "authors": [
+   "Youssef"
+  ],
+  "description": "KageNS — مُجمِّع (سيما كلاود + إيجيواتش + سينما بوكس): رئيسية من الفهرس، دمج بمعرّف TMDB، سيرفرات مجمّعة",
+  "fileSize": 188447,
+  "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+  "language": "ar",
+  "tvTypes": [
+   "Movie",
+   "TvSeries",
+   "Anime",
+   "AnimeMovie"
+  ],
+  "apiVersion": 1,
+  "fileHash": "sha256-3e9dbaf219e6351799a90849d2a4d874501e6e670c50b5161ebf387f429e5a18"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkCoflix.cs3",
+  "status": 1,
+  "version": 23,
+  "name": "Coflix",
+  "internalName": "MkCoflix",
+  "authors": [
+   "Youssef"
+  ],
+  "description": "Coflix — أفلام ومسلسلات وأنمي بالفرنسية (coflix-player)",
+  "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+  "language": "fr",
+  "tvTypes": [
+   "Movie",
+   "TvSeries",
+   "Anime"
+  ],
+  "apiVersion": 1,
+  "fileSize": 35167,
+  "fileHash": "sha256-b72fde8f1570866eaf4525b19afc0cca0e4122dc11883d65d2f6fbfbab42174d"
+ }
 ]
