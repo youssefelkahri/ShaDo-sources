@@ -1,7 +1,7 @@
 [
  {
   "status": 1,
-  "version": 5,
+  "version": 6,
   "name": "FaselHD Deep",
   "internalName": "MkFaselDeep",
   "authors": [
@@ -16,8 +16,8 @@
    "Anime"
   ],
   "apiVersion": 1,
-  "fileSize": 75046,
-  "fileHash": "sha256-95de1232c11493b4631044a2112eb5769cc70272d2589719c8dcd81d63610c81",
+  "fileSize": 79280,
+  "fileHash": "sha256-34707c9d165ca3f6b79ea93c242f2d11a8a63ae9d01ed9f6f4be61614ad46d0c",
   "iconUrl": "https://www.google.com/s2/favicons?domain=faselhd.care&sz=%size%",
   "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/test/MkFaselDeep.cs3"
  }
