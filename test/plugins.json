@@ -23,7 +23,7 @@
  },
  {
   "status": 1,
-  "version": 15,
+  "version": 16,
   "name": "KageFlix",
   "internalName": "KageFlix",
   "authors": [
@@ -39,14 +39,14 @@
    "AnimeMovie"
   ],
   "apiVersion": 1,
-  "fileSize": 1845241,
-  "fileHash": "sha256-de6a058058555cb1790871a84ae38a76089f39c4d266418b5d89f3b8c39ae5fd",
+  "fileSize": 1845466,
+  "fileHash": "sha256-ba6a95390b020fb21c4fbbb334676aaac4e6848595169cd3a8569d80dbe133b4",
   "iconUrl": "https://www.google.com/s2/favicons?domain=themoviedb.org&sz=%size%",
   "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/test/KageFlix.cs3"
  },
  {
   "status": 1,
-  "version": 3,
+  "version": 4,
   "name": "KageProbe (تجربة المصادر)",
   "internalName": "KageProbe",
   "authors": [
@@ -62,8 +62,8 @@
    "AnimeMovie"
   ],
   "apiVersion": 1,
-  "fileSize": 1471341,
-  "fileHash": "sha256-ef2b8ac893a80584caf3e9341f2769723e36f9ea1af08a5e05b81ff396a92f21",
+  "fileSize": 1471744,
+  "fileHash": "sha256-ca54771e0a0dfa633cf4e5f2139893b981557b185e63bd32a5967890d6d1ce2a",
   "iconUrl": "https://www.google.com/s2/favicons?domain=themoviedb.org&sz=%size%",
   "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/test/KageProbe.cs3"
  }
