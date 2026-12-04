@@ -23,13 +23,13 @@
  },
  {
   "status": 1,
-  "version": 9,
+  "version": 10,
   "name": "KageFlix",
   "internalName": "KageFlix",
   "authors": [
    "Youssef"
   ],
-  "description": "KageFlix (تجريبي) — واجهة TMDB شاملة + تشغيل يجمع مصادرك: CimaCloud/EgyWatch/CinemaBox/ArabSeed/Akwam/MovieBox + أنمي عرب (Anime3rb)",
+  "description": "KageFlix (تجريبي) — واجهة TMDB شاملة + 12 مصدراً: CimaCloud/EgyWatch/CinemaBox/ArabSeed/Akwam/MovieBox/EgyDead/Shahid4u/MyCima/Movizland/TopCinema + أنمي عرب",
   "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
   "language": "ar",
   "tvTypes": [
@@ -39,8 +39,8 @@
    "AnimeMovie"
   ],
   "apiVersion": 1,
-  "fileSize": 388221,
-  "fileHash": "sha256-2fc1b7ba4aafb8532968e985c594615e534e7164c1920daa287cc61b926b405b",
+  "fileSize": 485033,
+  "fileHash": "sha256-4b6377fdf6de91722ee1df8fc880e51e4199b0e4624110094112c49b43956755",
   "iconUrl": "https://www.google.com/s2/favicons?domain=themoviedb.org&sz=%size%",
   "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/test/KageFlix.cs3"
  }
