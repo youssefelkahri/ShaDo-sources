@@ -66,5 +66,28 @@
   "fileHash": "sha256-ca54771e0a0dfa633cf4e5f2139893b981557b185e63bd32a5967890d6d1ce2a",
   "iconUrl": "https://www.google.com/s2/favicons?domain=themoviedb.org&sz=%size%",
   "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/test/KageProbe.cs3"
+ },
+ {
+  "status": 1,
+  "version": 1,
+  "name": "KageVerse",
+  "internalName": "KageVerse",
+  "authors": [
+   "Youssef",
+   "horis",
+   "CNCVerse"
+  ],
+  "description": "KageVerse (تجريبي) — Netflix / PrimeVideo / Disney+ Hotstar (مرايا CNCVerse) + MovieBox",
+  "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+  "language": "en",
+  "tvTypes": [
+   "Movie",
+   "TvSeries"
+  ],
+  "apiVersion": 1,
+  "fileSize": 171415,
+  "fileHash": "sha256-99828eddfa3893c27cb68bc27c5d2d46960042b83e2dce0062770981b55c5cf0",
+  "iconUrl": "https://www.google.com/s2/favicons?domain=netflix.com&sz=%size%",
+  "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/test/KageVerse.cs3"
  }
 ]
