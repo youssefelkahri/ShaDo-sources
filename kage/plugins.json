@@ -308,21 +308,21 @@
  {
   "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkXtream.cs3",
   "status": 1,
-  "version": 6,
+  "version": 7,
   "name": "MkXtream",
   "internalName": "MkXtream",
   "authors": [
    "Youssef"
   ],
   "description": "IPTV: قائمة قنوات M3U (قابلة للتغيير من إعدادات الإضافة)",
-  "fileSize": 18644,
+  "fileSize": 18672,
   "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
   "language": "ar",
   "tvTypes": [
    "Live"
   ],
   "apiVersion": 1,
-  "fileHash": "sha256-6a60a9caddfb60e8ed7f9a32129fae588021e854c187b612c12925731fcd28ff"
+  "fileHash": "sha256-9ed16a225860196d232d5a11d1c986ceb84a8ee7aa44856e36751ef7f9356e2d"
  },
  {
   "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkCimaCloud.cs3",
