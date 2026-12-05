@@ -23,7 +23,7 @@
  },
  {
   "status": 1,
-  "version": 18,
+  "version": 19,
   "name": "KageFlix",
   "internalName": "KageFlix",
   "authors": [
@@ -39,8 +39,8 @@
    "AnimeMovie"
   ],
   "apiVersion": 1,
-  "fileSize": 1846831,
-  "fileHash": "sha256-93d5695bdcf9e2e8e44d666d9807a754368b89860bf2fc6e8192e1d2d5c4927f",
+  "fileSize": 1846805,
+  "fileHash": "sha256-80bdba2659e71e634a16fdae9cd1986f300522bb8502c5e9c07431295062bbe4",
   "iconUrl": "https://www.google.com/s2/favicons?domain=themoviedb.org&sz=%size%",
   "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/test/KageFlix.cs3"
  },
