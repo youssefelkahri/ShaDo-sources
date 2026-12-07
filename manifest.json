@@ -234,6 +234,30 @@
         ],
         "filters": []
       }
+    },
+    {
+      "id": "rewayatclub",
+      "name": "نادي الروايات",
+      "version": 1,
+      "minNative": 0,
+      "data": {
+        "id": "rewayatclub",
+        "name": "نادي الروايات",
+        "home": "https://rewayat.club",
+        "tpl": "api",
+        "known": "rewayat.club",
+        "listings": [
+          [
+            "latest",
+            "الأحدث"
+          ],
+          [
+            "popular",
+            "الأكثر فصولًا"
+          ]
+        ],
+        "filters": []
+      }
     }
   ],
   "kits": [
