@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-30",
+  "checked": "2026-12-07",
   "sources": {
     "kolnovel": {
       "status": 200,
@@ -32,6 +32,12 @@
       "fails": 0
     },
     "cenele": {
+      "status": 200,
+      "ok": true,
+      "blocked": false,
+      "fails": 0
+    },
+    "rewayatclub": {
       "status": 200,
       "ok": true,
       "blocked": false,
