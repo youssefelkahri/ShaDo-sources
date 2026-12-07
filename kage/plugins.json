@@ -449,5 +449,30 @@
     ],
     "apiVersion": 1,
     "fileHash": "sha256-a82d9dfbec47d737b1d4d98b90c3a80fdefb2d8ed7edc92764de3c10d1df2cf5"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkTimeMovies.cs3",
+    "status": 1,
+    "version": 8,
+    "name": "تايم موفيز (TimeMovies)",
+    "internalName": "MkTimeMovies",
+    "authors": [
+      "Youssef"
+    ],
+    "description": "تايم موفيز: أحدث الأفلام والمسلسلات والأنمي بجودات متعددة وترجمات مدمجة",
+    "fileSize": 372347,
+    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+    "iconUrl": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/img/MkTimeMovies.png",
+    "language": "ar",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "AnimeMovie",
+      "AsianDrama",
+      "Cartoon"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-759c6d86e8f1740a8a2a37eb74ccbab4dd11ff8533540f505d9f0530513a4410"
   }
 ]
