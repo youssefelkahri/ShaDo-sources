@@ -494,5 +494,49 @@
     ],
     "apiVersion": 1,
     "fileHash": "sha256-ffa35e2d8417ebe1b1bf0b34f540007b2caecbaeef7b1fdee0c4c71f13b601b8"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkTopCinema.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "Top Cinema",
+    "internalName": "MkTopCinema",
+    "authors": [
+      "Youssef"
+    ],
+    "description": "توب سينما: أفلام ومسلسلات أجنبية وآسيوية وأنمي",
+    "fileSize": 58063,
+    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+    "language": "ar",
+    "tvTypes": [
+      "TvSeries",
+      "Movie",
+      "Anime"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-7823b60af95222ee8c8c5aa25b01949d9201f7c74a930234f952a779c6c5cff4",
+    "iconUrl": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/img/MkTopCinema.png"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkTukTuk.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "توك توك سينما",
+    "internalName": "MkTukTuk",
+    "authors": [
+      "Youssef"
+    ],
+    "description": "توك توك سينما: أفلام ومسلسلات وأنمي",
+    "fileSize": 138506,
+    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+    "language": "ar",
+    "tvTypes": [
+      "TvSeries",
+      "Movie",
+      "Anime",
+      "AnimeMovie"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-61fd39a251b78bb0d40c791827e2a3c1fd79a03f2e789480835c3664b694820d"
   }
 ]
