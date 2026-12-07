@@ -430,5 +430,24 @@
     "apiVersion": 1,
     "fileSize": 35167,
     "fileHash": "sha256-b72fde8f1570866eaf4525b19afc0cca0e4122dc11883d65d2f6fbfbab42174d"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkYacineWeb.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "ياسين تيفي ويب",
+    "internalName": "MkYacineWeb",
+    "authors": [
+      "Youssef"
+    ],
+    "description": "ياسين تيفي (الموقع): مباريات اليوم مع القناة الناقلة، وقنوات beIN وأبوظبي وأون تايم",
+    "fileSize": 28489,
+    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+    "language": "ar",
+    "tvTypes": [
+      "Live"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-a82d9dfbec47d737b1d4d98b90c3a80fdefb2d8ed7edc92764de3c10d1df2cf5"
   }
 ]
