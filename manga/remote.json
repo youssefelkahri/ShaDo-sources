@@ -1,5 +1,5 @@
 {
-  "v": 64,
+  "v": 65,
   "homes": {
     "mangaswat": "https://appswat.com"
   },
@@ -20,7 +20,11 @@
     "yokai",
     "xsanomanga",
     "manhatok",
-    "kawaiimanga"
+    "kawaiimanga",
+    "azora",
+    "lonertranslations",
+    "oduto",
+    "orcamanga"
   ],
   "default": "mangalek"
 }
