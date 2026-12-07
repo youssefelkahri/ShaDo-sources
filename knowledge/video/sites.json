@@ -12,13 +12,17 @@
  },
  {
   "id": "5TV",
-  "host": "https://new61.5tv.lol",
+  "host": "https://5tv.rest",
   "traits": [
    "iframe",
    "packed-js"
   ],
   "extractors": [],
-  "ref": "Abodabodd/re-3arabi"
+  "ref": "Abodabodd/re-3arabi",
+  "prev": [
+   "https://new61.5tv.lol"
+  ],
+  "seen": "2026-12-07"
  },
  {
   "id": "Aflaam",
@@ -89,13 +93,17 @@
  },
  {
   "id": "AnimeRift",
-  "host": "https://gateway.embrassme.top/api/v4",
+  "host": "https://gateway.kindlewick.xyz",
   "traits": [
    "base64",
    "json-api"
   ],
   "extractors": [],
-  "ref": "Abodabodd/re-3arabi"
+  "ref": "Abodabodd/re-3arabi",
+  "prev": [
+   "https://gateway.embrassme.top/api/v4"
+  ],
+  "seen": "2026-12-07"
  },
  {
   "id": "Animerco",
@@ -292,7 +300,7 @@
  },
  {
   "id": "Shahid4u",
-  "host": "https://shahed4u.im",
+  "host": "https://shahheed4u.co",
   "traits": [
    "cloudflare",
    "base64",
@@ -306,9 +314,10 @@
   ],
   "ref": "Abodabodd/re-3arabi",
   "prev": [
-   "https://fastvid.cam"
+   "https://fastvid.cam",
+   "https://shahed4u.im"
   ],
-  "seen": "2026-11-12"
+  "seen": "2026-12-07"
  },
  {
   "id": "Shahidwbas",
@@ -321,13 +330,17 @@
  },
  {
   "id": "Syria-live",
-  "host": "https://www.syrlive.com",
+  "host": "https://getkoora.quest",
   "traits": [
    "base64",
    "iframe"
   ],
   "extractors": [],
-  "ref": "Abodabodd/re-3arabi"
+  "ref": "Abodabodd/re-3arabi",
+  "prev": [
+   "https://www.syrlive.com"
+  ],
+  "seen": "2026-12-07"
  },
  {
   "id": "TVgarden",
@@ -488,5 +501,14 @@
   "extractors": [],
   "ref": "Abodabodd/re-3arabi",
   "added": "2026-11-23"
+ },
+ {
+  "id": "LarozaTv",
+  "name": "LarozaTv",
+  "host": "https://laroza1.skin",
+  "traits": [],
+  "extractors": [],
+  "ref": "Abodabodd/re-3arabi",
+  "added": "2026-12-07"
  }
 ]

@@ -1,3 +1,20 @@
+# تقرير فحص الإضافات — 2026-12-07
+
+المستودعات المفحوصة: 7
+
+### مواقع انتقلت لنطاق جديد (طُبّقت تلقائياً في نواة الفيديو) (2)
+- Shahid4u: https://shahed4u.im ← https://shahheed4u.co (Abodabodd/re-3arabi)
+- 5TV: https://new61.5tv.lol ← https://5tv.rest (Abodabodd/re-3arabi)
+### مواقع عربية جديدة لها إضافة (1)
+- LarozaTv — https://laroza1.skin (Abodabodd/re-3arabi/LarozaTv/src/main/kotlin/com/larozatv/LarozaTvProvider.kt)
+### نطاقات صُحّحت (اسم مختلف، لم تُعدّ انتقالاً) (2)
+- AnimeRift: https://gateway.embrassme.top/api/v4 ← https://gateway.kindlewick.xyz
+- SyriaLive: https://www.syrlive.com ← https://getkoora.quest
+### مستخرجات فيديو جديدة (للمراجعة) (0)
+- لا شيء
+
+---
+
 # تقرير فحص الإضافات — 2026-11-30
 
 المستودعات المفحوصة: 7
