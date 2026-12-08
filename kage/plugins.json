@@ -432,25 +432,6 @@
     "fileHash": "sha256-b72fde8f1570866eaf4525b19afc0cca0e4122dc11883d65d2f6fbfbab42174d"
   },
   {
-    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkYacineWeb.cs3",
-    "status": 1,
-    "version": 1,
-    "name": "ياسين تيفي ويب",
-    "internalName": "MkYacineWeb",
-    "authors": [
-      "Youssef"
-    ],
-    "description": "ياسين تيفي (الموقع): مباريات اليوم مع القناة الناقلة، وقنوات beIN وأبوظبي وأون تايم",
-    "fileSize": 28489,
-    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
-    "language": "ar",
-    "tvTypes": [
-      "Live"
-    ],
-    "apiVersion": 1,
-    "fileHash": "sha256-a82d9dfbec47d737b1d4d98b90c3a80fdefb2d8ed7edc92764de3c10d1df2cf5"
-  },
-  {
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkTimeMovies.cs3",
     "status": 1,
     "version": 8,
@@ -538,5 +519,27 @@
     ],
     "apiVersion": 1,
     "fileHash": "sha256-61fd39a251b78bb0d40c791827e2a3c1fd79a03f2e789480835c3664b694820d"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkYacineTV.cs3",
+    "status": 1,
+    "version": 5,
+    "name": "ياسين تيفي",
+    "internalName": "MkYacineTV",
+    "authors": [
+      "Youssef"
+    ],
+    "description": "ياسين تيفي: البث المباشر للمباريات والقنوات (من عبود)",
+    "fileSize": 33508,
+    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+    "iconUrl": "https://yt3.googleusercontent.com/ulm35tweg3do5istps0TgCjMmJSVczGUL2NIrXMwI1DDRi5ty29BIzQSUHVgqZN5CSo1PHhiA6M=s900-c-k-c0x00ffffff-no-rj",
+    "language": "ar",
+    "tvTypes": [
+      "TvSeries",
+      "Live",
+      "Movie"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-a8e38b01b264ea7ed102c219709d2367c30108c6843c276ef02975835c4f5419"
   }
 ]
