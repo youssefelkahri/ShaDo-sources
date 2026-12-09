@@ -190,14 +190,14 @@
   {
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkForja.cs3",
     "status": 1,
-    "version": 5,
+    "version": 6,
     "name": "MkForja",
     "internalName": "MkForja",
     "authors": [
       "Youssef"
     ],
     "description": "فرجة Forja: مسلسلات وأفلام ومسرحيات مغربية من SNRT",
-    "fileSize": 23902,
+    "fileSize": 24285,
     "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
     "language": "ar",
     "tvTypes": [
@@ -205,7 +205,7 @@
       "Movie"
     ],
     "apiVersion": 1,
-    "fileHash": "sha256-a3310a1a6eb4ca7970a202ee10444038d206e3cb01367fb4726cbbe279043015"
+    "fileHash": "sha256-3ce8fc6dc5e9a9d2d9ca1cd5f76f4bae9d93366cc42218cd438caa803efd8543"
   },
   {
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkArabSeed.cs3",
