@@ -582,5 +582,24 @@
     "language": "ar",
     "apiVersion": 1,
     "status": 1
+  },
+  {
+    "name": "شوف ماكس",
+    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkShoofMax.cs3",
+    "internalName": "MkShoofMax",
+    "version": 1,
+    "fileSize": 18078,
+    "fileHash": "sha256-4eb866626b4baad9539bf54663fd02b5d1fe2c65b343950aeb4c19517fa7ad2a",
+    "authors": [
+      "Youssef"
+    ],
+    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "language": "ar",
+    "apiVersion": 1,
+    "status": 1
   }
 ]
