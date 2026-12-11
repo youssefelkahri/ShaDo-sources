@@ -621,5 +621,26 @@
     "language": "ar",
     "apiVersion": 1,
     "status": 1
+  },
+  {
+    "name": "انمي فور اب",
+    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkAnime4up.cs3",
+    "internalName": "MkAnime4up",
+    "version": 1,
+    "fileSize": 14596,
+    "fileHash": "sha256-04b6d5c475553379c8d29ca14e6aa9cb770b60e0bb0273a44e7b19c4fc61c243",
+    "authors": [
+      "Youssef"
+    ],
+    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie"
+    ],
+    "language": "ar",
+    "apiVersion": 1,
+    "status": 1,
+    "description": "انمي فور اب: أنمي وأفلام أنمي مترجمة",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=anime4up.xyz&sz=128"
   }
 ]
