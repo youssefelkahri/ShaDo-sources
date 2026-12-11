@@ -606,9 +606,9 @@
     "name": "أني عرب",
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkAniArab.cs3",
     "internalName": "MkAniArab",
-    "version": 1,
-    "fileSize": 30135,
-    "fileHash": "sha256-17325d39a65538fbaef91f6edfcaef0de22bbb5789a27557f4916144ad0e4222",
+    "version": 2,
+    "fileSize": 30736,
+    "fileHash": "sha256-ed0db7912013e70d72263c0d40f772c39b65588d6866516d465c48ed3ce195dc",
     "authors": [
       "Youssef"
     ],
