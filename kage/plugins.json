@@ -566,9 +566,9 @@
     "name": "كايدن TV",
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkKayden.cs3",
     "internalName": "MkKayden",
-    "version": 2,
-    "fileSize": 24316,
-    "fileHash": "sha256-ffe4e0b871a527677e0442021f3b494fe29917c3e4c079761e16a7cb489d296b",
+    "version": 3,
+    "fileSize": 24375,
+    "fileHash": "sha256-6f2e1beab70131033b42fafe878c00f8cace8653f203b6acfe240d61b1a0a62e",
     "authors": [
       "Youssef"
     ],
