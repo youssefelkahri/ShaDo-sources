@@ -642,26 +642,5 @@
     "status": 1,
     "description": "انمي فور اب: أنمي وأفلام أنمي مترجمة",
     "iconUrl": "https://www.google.com/s2/favicons?domain=anime4up.xyz&sz=128"
-  },
-  {
-    "name": "نينجا فليكس",
-    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkNinjaFlix.cs3",
-    "internalName": "MkNinjaFlix",
-    "version": 1,
-    "fileSize": 18563,
-    "fileHash": "sha256-235df367aa65cd06193006980d3e2af4e0f89efa5a7cfd5517eea978af4b73e0",
-    "authors": [
-      "Youssef"
-    ],
-    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "language": "ar",
-    "apiVersion": 1,
-    "status": 1,
-    "description": "نينجا فليكس: أفلام ومسلسلات عالمية (تجريبي، سيرفرات تضمين)",
-    "iconUrl": "https://ninja-flix.ninjaflix.workers.dev/icons/icon-512.png"
   }
 ]
