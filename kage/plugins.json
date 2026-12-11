@@ -561,5 +561,26 @@
     "language": "ar",
     "apiVersion": 1,
     "status": 1
+  },
+  {
+    "name": "كايدن TV",
+    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkKayden.cs3",
+    "internalName": "MkKayden",
+    "version": 1,
+    "fileSize": 24028,
+    "fileHash": "sha256-dacceb92fdad6396188e2e9d95b8eabccfd8028c77de589de193d10d0f828248",
+    "authors": [
+      "Youssef"
+    ],
+    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+    "tvTypes": [
+      "TvSeries",
+      "Movie",
+      "AsianDrama",
+      "Anime"
+    ],
+    "language": "ar",
+    "apiVersion": 1,
+    "status": 1
   }
 ]
