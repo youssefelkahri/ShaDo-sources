@@ -601,5 +601,25 @@
     "language": "ar",
     "apiVersion": 1,
     "status": 1
+  },
+  {
+    "name": "أني عرب",
+    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkAniArab.cs3",
+    "internalName": "MkAniArab",
+    "version": 1,
+    "fileSize": 30135,
+    "fileHash": "sha256-17325d39a65538fbaef91f6edfcaef0de22bbb5789a27557f4916144ad0e4222",
+    "authors": [
+      "Youssef"
+    ],
+    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "Cartoon"
+    ],
+    "language": "ar",
+    "apiVersion": 1,
+    "status": 1
   }
 ]
