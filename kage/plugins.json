@@ -642,5 +642,27 @@
     "status": 1,
     "description": "انمي فور اب: أنمي وأفلام أنمي مترجمة",
     "iconUrl": "https://www.google.com/s2/favicons?domain=anime4up.xyz&sz=128"
+  },
+  {
+    "name": "سينما بلس",
+    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkCinemaPlus.cs3",
+    "internalName": "MkCinemaPlus",
+    "version": 1,
+    "fileSize": 37921,
+    "fileHash": "sha256-9fd261b0023a0bfe3e853a6872c9926e0252599beb59b679891bc5ff582c2ee7",
+    "authors": [
+      "Youssef",
+      "mo7AmMeD64"
+    ],
+    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "language": "ar",
+    "apiVersion": 1,
+    "status": 1,
+    "description": "سينما بلس: أفلام ومسلسلات (مبني على إضافة mo7AmMeD64)",
+    "iconUrl": "https://j.top4top.io/p_3472gwtpo1.jpg"
   }
 ]
