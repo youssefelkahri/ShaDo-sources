@@ -368,27 +368,6 @@
     "fileHash": "sha256-4185cdbce70adb0f7fff51f5525b96663b804c4ab40a26b330619cfcb1c5dac9"
   },
   {
-    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkAnimePhoenix.cs3",
-    "status": 1,
-    "version": 1,
-    "name": "MkAnimePhoenix",
-    "internalName": "MkAnimePhoenix",
-    "authors": [
-      "Youssef"
-    ],
-    "description": "أنمي فينيكس: أنمي مترجم",
-    "fileSize": 28918,
-    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
-    "language": "ar",
-    "tvTypes": [
-      "Anime",
-      "AnimeMovie",
-      "OVA"
-    ],
-    "apiVersion": 1,
-    "fileHash": "sha256-cbe4d4aeccb633e125158439039dd2957141c78ea6beae0e646646f1302ebff0"
-  },
-  {
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/KageNS.cs3",
     "status": 1,
     "version": 28,
