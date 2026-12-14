@@ -599,5 +599,27 @@
     "status": 1,
     "description": "انمي فور اب: أنمي مترجم (عن مستودع عبود) — مع تشخيص سيرفرات VnxPlayer",
     "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkVDfHjqUpRyrWJjW8wUHH87BhSO6B9uxI-B80sAy_AQ&s=10"
+  },
+  {
+    "name": "شاهد فور يو",
+    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkSh4u.cs3",
+    "internalName": "MkSh4u",
+    "version": 1,
+    "fileSize": 16695,
+    "fileHash": "sha256-91d8dc8b308f7a793bf9746b60c0f26d9f6d6ffef2f5f31fe382f9b69b7e38c5",
+    "authors": [
+      "Youssef"
+    ],
+    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "language": "ar",
+    "apiVersion": 1,
+    "status": 1,
+    "description": "شاهد فور يو (sh4u.shop): أفلام ومسلسلات عربية وأجنبية وتركية وأنمي",
+    "iconUrl": "https://sh4u.shop/templates/echo/img/favicon.png"
   }
 ]
