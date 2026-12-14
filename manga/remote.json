@@ -1,5 +1,5 @@
 {
-  "v": 65,
+  "v": 66,
   "homes": {
     "mangaswat": "https://appswat.com"
   },
@@ -13,18 +13,13 @@
     "procomic",
     "detectiveconanar",
     "anyonemanga",
-    "comicverse",
     "eshadow",
-    "mangaailand",
     "murim",
     "yokai",
     "xsanomanga",
     "manhatok",
     "kawaiimanga",
-    "azora",
-    "lonertranslations",
-    "oduto",
-    "orcamanga"
+    "oduto"
   ],
   "default": "mangalek"
 }
