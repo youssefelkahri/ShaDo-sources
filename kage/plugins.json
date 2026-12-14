@@ -479,14 +479,14 @@
   {
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkTopCinema.cs3",
     "status": 1,
-    "version": 2,
+    "version": 3,
     "name": "Top Cinema",
     "internalName": "MkTopCinema",
     "authors": [
       "Youssef"
     ],
     "description": "توب سينما: أفلام ومسلسلات أجنبية وآسيوية وأنمي",
-    "fileSize": 58063,
+    "fileSize": 29914,
     "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
     "language": "ar",
     "tvTypes": [
@@ -495,7 +495,7 @@
       "Anime"
     ],
     "apiVersion": 1,
-    "fileHash": "sha256-f36444ae4faee4865228d66990603b5b417beca029585e3a077d83e4e404d2f0",
+    "fileHash": "sha256-14b81ba7f377e261713a9636cb6314714c9589ca24cd1401faaec5d7dfe05732",
     "iconUrl": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/img/MkTopCinema.png"
   },
   {
