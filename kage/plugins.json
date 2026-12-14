@@ -42,14 +42,14 @@
   {
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkFasel.cs3",
     "status": 1,
-    "version": 6,
+    "version": 7,
     "name": "MkFasel",
     "internalName": "MkFasel",
     "authors": [
       "Youssef"
     ],
     "description": "فاصل HD (مصدر مكتبتي الخاص)",
-    "fileSize": 74555,
+    "fileSize": 68360,
     "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
     "language": "ar",
     "tvTypes": [
@@ -57,7 +57,7 @@
       "Movie"
     ],
     "apiVersion": 1,
-    "fileHash": "sha256-53056bddbdb4cdcf00517ec1eaf789a0e5a6c212a3d269f27c65c59f9d2c4e8e"
+    "fileHash": "sha256-b0b1d27b543e428c0a1417f9a776e93490f9f6a24ed4fbddffcd9a1072705f1d"
   },
   {
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/Mk5TV.cs3",
