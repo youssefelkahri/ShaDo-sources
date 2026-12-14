@@ -581,9 +581,9 @@
     "name": "انمي فور اب",
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkAnime4up.cs3",
     "internalName": "MkAnime4up",
-    "version": 2,
-    "fileSize": 190100,
-    "fileHash": "sha256-cd546f6214b3c11ab551f5e22195390f973435875bfd3b991a868bea76f1c875",
+    "version": 3,
+    "fileSize": 200344,
+    "fileHash": "sha256-d3c8ee9729e23521e8288a4359bb78b20347552d51d638a135378636c275cafa",
     "authors": [
       "Youssef",
       "Abodabodd"
@@ -597,7 +597,7 @@
     "language": "ar",
     "apiVersion": 1,
     "status": 1,
-    "description": "انمي فور اب: أنمي مترجم (عن مستودع عبود)",
+    "description": "انمي فور اب: أنمي مترجم (عن مستودع عبود) — مع تشخيص سيرفرات VnxPlayer",
     "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkVDfHjqUpRyrWJjW8wUHH87BhSO6B9uxI-B80sAy_AQ&s=10"
   }
 ]
