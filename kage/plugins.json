@@ -642,5 +642,26 @@
     "status": 1,
     "description": "أهواك (wyn.ahwaktv.net): أفلام ومسلسلات عربية وأجنبية وتركية",
     "iconUrl": "https://wyn.ahwaktv.net/templates/ahwak/img/favicon-32x32.png"
+  },
+  {
+    "name": "أفلام",
+    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkAflaam.cs3",
+    "internalName": "MkAflaam",
+    "version": 1,
+    "fileSize": 18197,
+    "fileHash": "sha256-912cd104b3df232d6a4864d9b2e61d66fd3b1959014a0365df5c4d623d91c52c",
+    "authors": [
+      "Youssef"
+    ],
+    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "language": "ar",
+    "apiVersion": 1,
+    "status": 1,
+    "description": "أفلام (aflaam.com): أفلام ومسلسلات",
+    "iconUrl": "https://aflaam.com/favicon.png"
   }
 ]
