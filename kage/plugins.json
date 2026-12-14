@@ -621,5 +621,26 @@
     "status": 1,
     "description": "شاهد فور يو (sh4u.shop): أفلام ومسلسلات عربية وأجنبية وتركية وأنمي",
     "iconUrl": "https://sh4u.shop/templates/echo/img/favicon.png"
+  },
+  {
+    "name": "أهواك",
+    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkWyn.cs3",
+    "internalName": "MkWyn",
+    "version": 1,
+    "fileSize": 17918,
+    "fileHash": "sha256-a8176872431b78d00041f3678f07c90425b8c725ae1b93c04cfebe6a45fb47f8",
+    "authors": [
+      "Youssef"
+    ],
+    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "language": "ar",
+    "apiVersion": 1,
+    "status": 1,
+    "description": "أهواك (wyn.ahwaktv.net): أفلام ومسلسلات عربية وأجنبية وتركية",
+    "iconUrl": "https://wyn.ahwaktv.net/templates/ahwak/img/favicon-32x32.png"
   }
 ]
