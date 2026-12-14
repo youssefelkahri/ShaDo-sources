@@ -432,31 +432,6 @@
     "fileHash": "sha256-b72fde8f1570866eaf4525b19afc0cca0e4122dc11883d65d2f6fbfbab42174d"
   },
   {
-    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkTimeMovies.cs3",
-    "status": 1,
-    "version": 8,
-    "name": "تايم موفيز (TimeMovies)",
-    "internalName": "MkTimeMovies",
-    "authors": [
-      "Youssef"
-    ],
-    "description": "تايم موفيز: أحدث الأفلام والمسلسلات والأنمي بجودات متعددة وترجمات مدمجة",
-    "fileSize": 372347,
-    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
-    "iconUrl": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/img/MkTimeMovies.png",
-    "language": "ar",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "AnimeMovie",
-      "AsianDrama",
-      "Cartoon"
-    ],
-    "apiVersion": 1,
-    "fileHash": "sha256-759c6d86e8f1740a8a2a37eb74ccbab4dd11ff8533540f505d9f0530513a4410"
-  },
-  {
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkEgyDead.cs3",
     "status": 1,
     "version": 1,
@@ -563,27 +538,6 @@
     "status": 1
   },
   {
-    "name": "كايدن TV",
-    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkKayden.cs3",
-    "internalName": "MkKayden",
-    "version": 6,
-    "fileSize": 26374,
-    "fileHash": "sha256-62bdb5ec18882ae9891613102c30592c18ac187324f97eb7a674cf18ee810132",
-    "authors": [
-      "Youssef"
-    ],
-    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
-    "tvTypes": [
-      "TvSeries",
-      "Movie",
-      "AsianDrama",
-      "Anime"
-    ],
-    "language": "ar",
-    "apiVersion": 1,
-    "status": 1
-  },
-  {
     "name": "شوف ماكس",
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkShoofMax.cs3",
     "internalName": "MkShoofMax",
@@ -621,27 +575,6 @@
     "language": "ar",
     "apiVersion": 1,
     "status": 1
-  },
-  {
-    "name": "انمي فور اب",
-    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkAnime4up.cs3",
-    "internalName": "MkAnime4up",
-    "version": 1,
-    "fileSize": 14596,
-    "fileHash": "sha256-04b6d5c475553379c8d29ca14e6aa9cb770b60e0bb0273a44e7b19c4fc61c243",
-    "authors": [
-      "Youssef"
-    ],
-    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
-    "tvTypes": [
-      "Anime",
-      "AnimeMovie"
-    ],
-    "language": "ar",
-    "apiVersion": 1,
-    "status": 1,
-    "description": "انمي فور اب: أنمي وأفلام أنمي مترجمة",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=anime4up.xyz&sz=128"
   },
   {
     "name": "سينما بلس",
