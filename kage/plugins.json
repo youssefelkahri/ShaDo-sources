@@ -576,5 +576,28 @@
     "status": 1,
     "description": "سينما بلس: أفلام ومسلسلات (مبني على إضافة mo7AmMeD64)",
     "iconUrl": "https://j.top4top.io/p_3472gwtpo1.jpg"
+  },
+  {
+    "name": "انمي فور اب",
+    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkAnime4up.cs3",
+    "internalName": "MkAnime4up",
+    "version": 2,
+    "fileSize": 190100,
+    "fileHash": "sha256-cd546f6214b3c11ab551f5e22195390f973435875bfd3b991a868bea76f1c875",
+    "authors": [
+      "Youssef",
+      "Abodabodd"
+    ],
+    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "language": "ar",
+    "apiVersion": 1,
+    "status": 1,
+    "description": "انمي فور اب: أنمي مترجم (عن مستودع عبود)",
+    "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkVDfHjqUpRyrWJjW8wUHH87BhSO6B9uxI-B80sAy_AQ&s=10"
   }
 ]
