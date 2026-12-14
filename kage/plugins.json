@@ -308,21 +308,21 @@
   {
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkXtream.cs3",
     "status": 1,
-    "version": 10,
+    "version": 11,
     "name": "MkXtream",
     "internalName": "MkXtream",
     "authors": [
       "Youssef"
     ],
     "description": "IPTV / Xtream: حساب Xtream أو قائمة M3U (من إعدادات الإضافة)",
-    "fileSize": 22279,
+    "fileSize": 23736,
     "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
     "language": "ar",
     "tvTypes": [
       "Live"
     ],
     "apiVersion": 1,
-    "fileHash": "sha256-1b9e87fccf524a27fa7e1fea4ea890b6126935152f98f3d3f5c66aff4caee46b"
+    "fileHash": "sha256-1aec77f425d70321318fa3b3e3dade3cbc6a6ba9fa1abd50ca0df4409c831774"
   },
   {
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkCimaCloud.cs3",
