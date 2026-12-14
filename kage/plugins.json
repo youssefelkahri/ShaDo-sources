@@ -210,14 +210,14 @@
   {
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkArabSeed.cs3",
     "status": 1,
-    "version": 2,
+    "version": 3,
     "name": "MkArabSeed",
     "internalName": "MkArabSeed",
     "authors": [
       "Youssef"
     ],
     "description": "عرب سيد ArabSeed: أفلام ومسلسلات عربية وأجنبية وتركية ورمضان (مصدرنا الخاص)",
-    "fileSize": 32596,
+    "fileSize": 32599,
     "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
     "language": "ar",
     "tvTypes": [
@@ -225,7 +225,7 @@
       "Movie"
     ],
     "apiVersion": 1,
-    "fileHash": "sha256-c0a9039c2c67d539d091b65e5bb88b06545fd408a3513fa6f6bef84da244f51a"
+    "fileHash": "sha256-ab5c6a40b602f31bbd3f6c0515610a6e8589d0086849ed3a21de58315ecb2c7a"
   },
   {
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkMarocLive.cs3",
@@ -606,9 +606,9 @@
     "name": "أني عرب",
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkAniArab.cs3",
     "internalName": "MkAniArab",
-    "version": 4,
-    "fileSize": 31733,
-    "fileHash": "sha256-a33d3d1b977e4e1b89a33d97a0b116801abf903fc1e39fcd680c1141f993b2e5",
+    "version": 5,
+    "fileSize": 31762,
+    "fileHash": "sha256-e6252838f1a6f38bfe152a0e154fe7aa5fee200301806fe78b9a1f0dcb61f587",
     "authors": [
       "Youssef"
     ],
