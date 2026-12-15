@@ -684,5 +684,26 @@
     "status": 1,
     "description": "المصطبة TV (almstba.tv): أفلام ومسلسلات وأنمي وبرامج",
     "iconUrl": "https://www.almstba.tv/favicon.ico"
+  },
+  {
+    "name": "دراما كافيه",
+    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkDrama.cs3",
+    "internalName": "MkDrama",
+    "version": 1,
+    "fileSize": 27902,
+    "fileHash": "sha256-a26309c5ba4763140668abc0fb688ccaa7005951481aaa822c4a95b748b84316",
+    "authors": [
+      "Youssef"
+    ],
+    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "language": "ar",
+    "apiVersion": 1,
+    "status": 1,
+    "description": "دراما كافيه (ddramacafe-tv.rest): أفلام ومسلسلات وأنمي",
+    "iconUrl": "https://ddramacafe-tv.rest/favicon.ico"
   }
 ]
