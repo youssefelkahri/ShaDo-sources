@@ -21,45 +21,6 @@
     "fileHash": "f7b3fb5cccf7764dc134333c6e220e60462df5122ba2caea7d50b509fd6817af"
   },
   {
-    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkAnime3rb.cs3",
-    "status": 1,
-    "version": 3,
-    "name": "MkAnime3rb",
-    "internalName": "MkAnime3rb",
-    "authors": [
-      "Youssef"
-    ],
-    "description": "Anime3rb (مصدر مكتبتي الخاص)",
-    "fileSize": 39798,
-    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
-    "language": "ar",
-    "tvTypes": [
-      "Anime"
-    ],
-    "apiVersion": 1,
-    "fileHash": "sha256-386e3835f369e0aee56dadb3769c92649f6ed0cfc99bb2f83c9edfedb9f1af93"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkFasel.cs3",
-    "status": 1,
-    "version": 8,
-    "name": "MkFasel",
-    "internalName": "MkFasel",
-    "authors": [
-      "Youssef"
-    ],
-    "description": "فاصل HD (مصدر مكتبتي الخاص)",
-    "fileSize": 68376,
-    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
-    "language": "ar",
-    "tvTypes": [
-      "TvSeries",
-      "Movie"
-    ],
-    "apiVersion": 1,
-    "fileHash": "sha256-1363d5fab9676d6d1daf37ec4fa5a2f04c36946e1c33d720d4ff7a3b83c4305f"
-  },
-  {
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/Mk5TV.cs3",
     "status": 1,
     "version": 15,
@@ -286,26 +247,6 @@
     "fileHash": "sha256-8460b3829eef0ec6a8e7f631214fb78b870a0210fca26aa1019511496012253c"
   },
   {
-    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkStreamPlay.cs3",
-    "status": 1,
-    "version": 687,
-    "name": "MkStreamPlay",
-    "internalName": "MkStreamPlay",
-    "authors": [
-      "Youssef"
-    ],
-    "description": "StreamPlay (phisher98): أفلام ومسلسلات وأنمي أجنبية من مئات المصادر عبر TMDB، بجودات عالية وترجمات (إنجليزية)",
-    "fileSize": 1934389,
-    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
-    "language": "en",
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "apiVersion": 1,
-    "fileHash": "sha256-90e73fd8b8034de093e65c588a8d564cf0839f251db2d6b942c3807a8f194e41"
-  },
-  {
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkXtream.cs3",
     "status": 1,
     "version": 11,
@@ -431,72 +372,6 @@
     "fileHash": "sha256-ffa35e2d8417ebe1b1bf0b34f540007b2caecbaeef7b1fdee0c4c71f13b601b8"
   },
   {
-    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkTopCinema.cs3",
-    "status": 1,
-    "version": 3,
-    "name": "Top Cinema",
-    "internalName": "MkTopCinema",
-    "authors": [
-      "Youssef"
-    ],
-    "description": "توب سينما: أفلام ومسلسلات أجنبية وآسيوية وأنمي",
-    "fileSize": 29914,
-    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
-    "language": "ar",
-    "tvTypes": [
-      "TvSeries",
-      "Movie",
-      "Anime"
-    ],
-    "apiVersion": 1,
-    "fileHash": "sha256-14b81ba7f377e261713a9636cb6314714c9589ca24cd1401faaec5d7dfe05732",
-    "iconUrl": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/img/MkTopCinema.png"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkTukTuk.cs3",
-    "status": 1,
-    "version": 1,
-    "name": "توك توك سينما",
-    "internalName": "MkTukTuk",
-    "authors": [
-      "Youssef"
-    ],
-    "description": "توك توك سينما: أفلام ومسلسلات وأنمي",
-    "fileSize": 138506,
-    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
-    "language": "ar",
-    "tvTypes": [
-      "TvSeries",
-      "Movie",
-      "Anime",
-      "AnimeMovie"
-    ],
-    "apiVersion": 1,
-    "fileHash": "sha256-61fd39a251b78bb0d40c791827e2a3c1fd79a03f2e789480835c3664b694820d"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkYacineTV.cs3",
-    "status": 1,
-    "version": 5,
-    "name": "ياسين تيفي",
-    "internalName": "MkYacineTV",
-    "authors": [
-      "Youssef"
-    ],
-    "description": "ياسين تيفي: البث المباشر للمباريات والقنوات (من عبود)",
-    "fileSize": 33508,
-    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
-    "iconUrl": "https://yt3.googleusercontent.com/ulm35tweg3do5istps0TgCjMmJSVczGUL2NIrXMwI1DDRi5ty29BIzQSUHVgqZN5CSo1PHhiA6M=s900-c-k-c0x00ffffff-no-rj",
-    "language": "ar",
-    "tvTypes": [
-      "TvSeries",
-      "Live",
-      "Movie"
-    ],
-    "apiVersion": 1,
-    "fileHash": "sha256-a8e38b01b264ea7ed102c219709d2367c30108c6843c276ef02975835c4f5419"
-  },
-  {
     "name": "موفيزلاند",
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkMovizland.cs3",
     "internalName": "MkMovizland",
@@ -556,29 +431,6 @@
     "status": 1,
     "description": "سينما بلس: أفلام ومسلسلات (مبني على إضافة mo7AmMeD64)",
     "iconUrl": "https://j.top4top.io/p_3472gwtpo1.jpg"
-  },
-  {
-    "name": "انمي فور اب",
-    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkAnime4up.cs3",
-    "internalName": "MkAnime4up",
-    "version": 3,
-    "fileSize": 200344,
-    "fileHash": "sha256-d3c8ee9729e23521e8288a4359bb78b20347552d51d638a135378636c275cafa",
-    "authors": [
-      "Youssef",
-      "Abodabodd"
-    ],
-    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
-    "tvTypes": [
-      "Anime",
-      "AnimeMovie",
-      "OVA"
-    ],
-    "language": "ar",
-    "apiVersion": 1,
-    "status": 1,
-    "description": "انمي فور اب: أنمي مترجم (عن مستودع عبود) — مع تشخيص سيرفرات VnxPlayer",
-    "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkVDfHjqUpRyrWJjW8wUHH87BhSO6B9uxI-B80sAy_AQ&s=10"
   },
   {
     "name": "شاهد فور يو",
