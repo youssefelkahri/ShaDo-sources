@@ -28,7 +28,7 @@ jobs:
           mkdir _site
           cp site/index.html _site/index.html
           cp kage/link/*.json _site/
-          python3 -c "import glob,json,os;print(json.dumps(sorted(os.path.basename(f)[:-5] for f in glob.glob('kage/link/*.json'))))" > _site/sources.json
+          python3 scripts/merge-all.py _site/all.json
       - uses: actions/configure-pages@v5
         with:
           enablement: true
