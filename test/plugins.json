@@ -93,7 +93,7 @@
   {
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/test/KageHub.cs3",
     "status": 1,
-    "version": 1,
+    "version": 2,
     "name": "Kage Hub",
     "internalName": "KageHub",
     "authors": [
@@ -107,6 +107,6 @@
       "TvSeries",
       "Anime"
     ],
-    "fileSize": 18025
+    "fileSize": 19568
   }
 ]
