@@ -85,27 +85,6 @@
     "fileHash": "sha256-da3bbe245123f98f88a43f3e5381a4fc070b51c2676b134db0e228a92acb3ad0"
   },
   {
-    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkLodyNet.cs3",
-    "status": 1,
-    "version": 13,
-    "name": "MkLodyNet",
-    "internalName": "MkLodyNet",
-    "authors": [
-      "Abodabodd"
-    ],
-    "description": "",
-    "fileSize": 46298,
-    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
-    "language": "ar",
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "iconUrl": "https://lodynet.watch/wp-content/themes/Lodynet2020/Img/Logo.webp",
-    "apiVersion": 1,
-    "fileHash": "sha256-5cfce18e3eb57712cf7a329ec00277689059e53586e63c1bf0c23a176ce457bb"
-  },
-  {
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkAkwam.cs3",
     "status": 1,
     "version": 5,
