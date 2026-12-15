@@ -1,0 +1,31 @@
+name: Link sites to TMDB (PHPMelody)
+
+# كل يوم (03:47) + يدوياً: سيما فري والمصطبة -> kage/link/<site>.json
+on:
+  schedule:
+    - cron: '47 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: link-sites
+  cancel-in-progress: false
+
+jobs:
+  link:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Link
+        env:
+          TMDB_KEY: ${{ secrets.TMDB_KEY }}
+          PAGES: '5'
+        run: python3 scripts/link-phpmelody.py
+      - name: Commit
+        run: |
+          git config user.name "kage-bot"; git config user.email "bot@kage.local"
+          git add kage/link
+          git diff --cached --quiet || (git commit -m "link: sites -> TMDB" && git pull --rebase -q origin main && git push -q)
