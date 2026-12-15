@@ -128,27 +128,6 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=akwam.ss&sz=%size%"
   },
   {
-    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkCarateen.cs3",
-    "status": 1,
-    "version": 2,
-    "name": "MkCarateen",
-    "internalName": "MkCarateen",
-    "authors": [
-      "Abodabodd",
-      "Youssef"
-    ],
-    "description": "كراتين: كرتون الطفولة (عن مستودع عبود)",
-    "fileSize": 27498,
-    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
-    "language": "ar",
-    "tvTypes": [
-      "Cartoon"
-    ],
-    "apiVersion": 1,
-    "fileHash": "sha256-f5ff18924340b14a0a0b2a19038934ecf24254df11758dc632b84d876cf23f9b",
-    "iconUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/refs/heads/main/Carateen/icon.png"
-  },
-  {
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkForja.cs3",
     "status": 1,
     "version": 7,
