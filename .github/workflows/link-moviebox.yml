@@ -1,0 +1,30 @@
+name: Link MovieBox to TMDB
+
+# كل يوم (03:17) + يدوياً: يربط أعمال MovieBox بـ TMDB ويكتب kage/link/moviebox.json
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: link-moviebox
+  cancel-in-progress: false
+
+jobs:
+  link:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Link
+        env:
+          TMDB_KEY: ${{ secrets.TMDB_KEY }}
+        run: python3 scripts/link-moviebox.py
+      - name: Commit
+        run: |
+          git config user.name "kage-bot"; git config user.email "bot@kage.local"
+          git add kage/link/moviebox.json
+          git diff --cached --quiet || (git commit -m "link: MovieBox -> TMDB" && git pull --rebase -q origin main && git push -q)
