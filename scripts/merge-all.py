@@ -7,7 +7,7 @@ for f in sorted(glob.glob("kage/link/*.json")):
     except Exception: continue
     items=d.get("items",[]);srcs[site]=len(items)
     for o in items:
-        s={"s":site,"u":o.get("srcUrl"),"i":o.get("srcId")}
+        s={"s":site,"u":o.get("srcUrl"),"i":o.get("srcId"),"n":o.get("title")}
         if o.get("tmdbId"):
             k=(o.get("type"),o["tmdbId"])
             w=works.setdefault(k,{"id":o["tmdbId"],"ty":o.get("type"),"t":o.get("title"),"y":o.get("year"),"p":o.get("poster"),"r":o.get("rating"),"src":[]})

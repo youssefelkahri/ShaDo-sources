@@ -54,7 +54,7 @@ function draw(){
 }
 g.onclick=e=>{const c=e.target.closest(".c");if(!c)return;const o=cur[c.dataset.i];
   mb.innerHTML=`${o.p?`<img src="${img(o.p)}">`:""}<h3 style="margin:10px 0">${esc(o.t)} ${o.y?"("+o.y+")":""}</h3>
-  ${o.src.map(s=>`<a href="${esc(s.u)}" target="_blank">${esc(NAMES[s.s]||s.s)}</a>`).join("")}
+  ${o.src.map(s=>`<a href="${esc(s.u)}" target="_blank">${esc(NAMES[s.s]||s.s)}: ${esc(s.n||"")}</a>`).join("")}
   ${o.id?`<a class="g" href="https://www.themoviedb.org/${o.ty}/${o.id}" target="_blank">صفحة TMDB</a>`:`<div class="n">غير مربوط بـ TMDB</div>`}`;
   m.style.display="flex"};
 m.onclick=e=>{if(e.target==m)m.style.display="none"};
