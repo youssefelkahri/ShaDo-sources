@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kage — الفهرس</title>
+<style>
+:root{--bg:#0e0f13;--card:#181a21;--tx:#eceef3;--mu:#8b90a0;--ac:#e5484d}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+body{background:var(--bg);color:var(--tx);font-family:system-ui,sans-serif;padding:12px;max-width:1100px;margin:auto}
+h1{font-size:20px;margin:6px 0 10px}
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;position:sticky;top:0;background:var(--bg);padding:6px 0;z-index:2}
+input{flex:1;min-width:150px;padding:10px 12px;border-radius:10px;border:1px solid #2a2d38;background:var(--card);color:var(--tx);font-size:15px}
+button{padding:9px 14px;border-radius:10px;border:1px solid #2a2d38;background:var(--card);color:var(--tx);font-size:14px}
+button.on{background:var(--ac);border-color:var(--ac)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:10px}
+.c{background:var(--card);border-radius:10px;overflow:hidden;cursor:pointer;position:relative}
+.c img{width:100%;aspect-ratio:2/3;object-fit:cover;display:block;background:#222}
+.c .t{font-size:12px;padding:6px;line-height:1.3;height:44px;overflow:hidden}
+.c .r{position:absolute;top:5px;left:5px;background:#000b;border-radius:6px;padding:1px 6px;font-size:11px}
+.n{color:var(--mu);font-size:13px;margin:6px 0}
+#m{display:none;position:fixed;inset:0;background:#000c;align-items:center;justify-content:center;z-index:5;padding:16px}
+#m .b{background:var(--card);border-radius:14px;padding:16px;max-width:420px;width:100%;text-align:center}
+#m img{width:140px;border-radius:8px}
+#m a{display:block;margin:8px 0;padding:11px;border-radius:10px;background:var(--ac);color:#fff;text-decoration:none}
+#m a.g{background:#2a2d38}
+</style>
+</head>
+<body>
+<h1>Kage — فهرس الأعمال</h1>
+<div class="bar">
+  <input id="q" placeholder="ابحث…" autocomplete="off">
+  <button data-f="all" class="on">الكل</button>
+  <button data-f="movie">أفلام</button>
+  <button data-f="tv">مسلسلات</button>
+</div>
+<div class="n" id="n"></div>
+<div class="grid" id="g"></div>
+<div id="m"><div class="b" id="mb"></div></div>
+<script>
+const SRC="../kage/link/moviebox.json";
+let all=[],f="all",q="";
+const g=document.getElementById("g"),n=document.getElementById("n"),m=document.getElementById("m"),mb=document.getElementById("mb");
+const img=p=>p?"https://image.tmdb.org/t/p/w342"+p:"";
+function draw(){
+  const l=all.filter(o=>o.tmdbId&&(f=="all"||o.type==f)&&(!q||o.title.toLowerCase().includes(q)));
+  n.textContent=l.length+" عمل";
+  g.innerHTML=l.slice(0,300).map((o,i)=>`<div class="c" data-i="${all.indexOf(o)}"><img loading="lazy" src="${img(o.poster)}" alt=""><span class="r">★ ${o.rating||"-"}</span><div class="t">${o.title}</div></div>`).join("");
+}
+g.onclick=e=>{const c=e.target.closest(".c");if(!c)return;const o=all[c.dataset.i];
+  mb.innerHTML=`<img src="${img(o.poster)}"><h3 style="margin:10px 0">${o.title} ${o.year?"("+o.year+")":""}</h3>
+  <a href="${o.srcUrl}" target="_blank">افتح في MovieBox</a>
+  <a class="g" href="https://www.themoviedb.org/${o.type}/${o.tmdbId}" target="_blank">صفحة TMDB</a>`;
+  m.style.display="flex"};
+m.onclick=e=>{if(e.target==m)m.style.display="none"};
+document.getElementById("q").oninput=e=>{q=e.target.value.trim().toLowerCase();draw()};
+document.querySelectorAll("button[data-f]").forEach(b=>b.onclick=()=>{f=b.dataset.f;document.querySelectorAll("button[data-f]").forEach(x=>x.classList.toggle("on",x==b));draw()});
+fetch(SRC).then(r=>r.json()).then(d=>{all=d.items;draw()}).catch(()=>n.textContent="تعذّر تحميل الفهرس");
+</script>
+</body>
+</html>

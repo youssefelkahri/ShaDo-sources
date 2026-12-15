@@ -71,7 +71,7 @@ def main():
     out, new = [], 0
     for x in items:
         sid = x["subjectId"]
-        if sid in old and (old[sid].get("tmdbId") or old[sid].get("tried", 0) >= 3):
+        if sid in old and "poster" in old[sid] and (old[sid].get("tmdbId") or old[sid].get("tried", 0) >= 3):
             out.append(old[sid]); continue
         tv = x["subjectType"] == "2"
         title, yr = clean(x["title"]), (x.get("releaseDate") or "")[:4]
@@ -84,7 +84,7 @@ def main():
         new += 1
         out.append({"srcId": sid, "srcUrl": f"https://officialmoviebox.com/detail/{x['detailPath']}?id={sid}",
                     "title": title, "year": yr, "type": kind, "tmdbId": m["id"] if m else None,
-                    "tried": 0 if m else old.get(sid, {}).get("tried", 0) + 1})
+                    "poster": (m or {}).get("poster_path"), "rating": round((m or {}).get("vote_average") or 0, 1), "tried": 0 if m else old.get(sid, {}).get("tried", 0) + 1})
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     linked = sum(1 for o in out if o["tmdbId"])
     json.dump({"source": "MovieBox", "total": len(out), "linked": linked, "items": out},
