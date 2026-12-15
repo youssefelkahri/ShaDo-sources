@@ -228,25 +228,6 @@
     "iconUrl": "https://github.com/iptv-org.png"
   },
   {
-    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkOhLive.cs3",
-    "status": 1,
-    "version": 1,
-    "name": "MkOhLive",
-    "internalName": "MkOhLive",
-    "authors": [
-      "Youssef"
-    ],
-    "description": "بث مباشر للقنوات العربية والرياضية (beIN وغيرها) بعدة سيرفرات — Yacine TV Plus / أحمد أولايف (إضافة mo7AmMeD64)",
-    "fileSize": 27929,
-    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
-    "language": "ar",
-    "tvTypes": [
-      "Live"
-    ],
-    "apiVersion": 1,
-    "fileHash": "sha256-8460b3829eef0ec6a8e7f631214fb78b870a0210fca26aa1019511496012253c"
-  },
-  {
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkXtream.cs3",
     "status": 1,
     "version": 11,
