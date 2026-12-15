@@ -229,26 +229,6 @@
     "fileHash": "sha256-b72fde8f1570866eaf4525b19afc0cca0e4122dc11883d65d2f6fbfbab42174d"
   },
   {
-    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkEgyDead.cs3",
-    "status": 1,
-    "version": 1,
-    "name": "ايجي ديد",
-    "internalName": "MkEgyDead",
-    "authors": [
-      "Youssef"
-    ],
-    "description": "ايجي ديد (EgyDead): أفلام ومسلسلات — مع تجاوز Cloudflare",
-    "fileSize": 199431,
-    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
-    "language": "ar",
-    "tvTypes": [
-      "TvSeries",
-      "Movie"
-    ],
-    "apiVersion": 1,
-    "fileHash": "sha256-ffa35e2d8417ebe1b1bf0b34f540007b2caecbaeef7b1fdee0c4c71f13b601b8"
-  },
-  {
     "name": "موفيزلاند",
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkMovizland.cs3",
     "internalName": "MkMovizland",
