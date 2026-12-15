@@ -1,93 +1,112 @@
 [
- {
-  "status": 1,
-  "version": 7,
-  "name": "FaselHD Deep",
-  "internalName": "MkFaselDeep",
-  "authors": [
-   "Youssef"
-  ],
-  "description": "FaselHD Deep — تجريبي: HTTP سريع (فكّ JS + loadExtractor + تجاوز Cloudflare) ثم WebView احتياطاً",
-  "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
-  "language": "ar",
-  "tvTypes": [
-   "Movie",
-   "TvSeries",
-   "Anime"
-  ],
-  "apiVersion": 1,
-  "fileSize": 74637,
-  "fileHash": "sha256-6ae2ea1b2081bff86586d9979fc5462e928059ca2f1791cc0c91f5e700acfcdb",
-  "iconUrl": "https://www.google.com/s2/favicons?domain=faselhd.care&sz=%size%",
-  "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/test/MkFaselDeep.cs3"
- },
- {
-  "status": 1,
-  "version": 22,
-  "name": "KageFlix",
-  "internalName": "KageFlix",
-  "authors": [
-   "Youssef"
-  ],
-  "description": "KageFlix (تجريبي) — واجهة TMDB + المصادر العاملة (EgyDead/Shahid4u/MyCima/WeCima/TopCinema/Cimalight/Laroza/ShahidWBas/TukTuk/Viu/ShoofLive/DramaWorld + أنمي Anime4Up/WitAnime/AnimeWitcher + مصادرك)",
-  "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
-  "language": "ar",
-  "tvTypes": [
-   "Movie",
-   "TvSeries",
-   "Anime",
-   "AnimeMovie"
-  ],
-  "apiVersion": 1,
-  "fileSize": 1900007,
-  "fileHash": "sha256-c06305f06e8d39cfdcf7f1db7d0c2e26b03a89b2e8d7f615aba9f4d45b349491",
-  "iconUrl": "https://www.google.com/s2/favicons?domain=themoviedb.org&sz=%size%",
-  "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/test/KageFlix.cs3"
- },
- {
-  "status": 1,
-  "version": 4,
-  "name": "KageProbe (تجربة المصادر)",
-  "internalName": "KageProbe",
-  "authors": [
-   "Youssef"
-  ],
-  "description": "تجربة المصادر العاملة كلٌّ مستقلاً (EgyDead/Shahid4u/MyCima/WeCima/TopCinema/Cimalight/Laroza/ShahidWBas/TukTuk/Viu/ShoofLive/DramaWorld/Anime4Up/AnimeWitcher/WitAnime)",
-  "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
-  "language": "ar",
-  "tvTypes": [
-   "Movie",
-   "TvSeries",
-   "Anime",
-   "AnimeMovie"
-  ],
-  "apiVersion": 1,
-  "fileSize": 1471744,
-  "fileHash": "sha256-ca54771e0a0dfa633cf4e5f2139893b981557b185e63bd32a5967890d6d1ce2a",
-  "iconUrl": "https://www.google.com/s2/favicons?domain=themoviedb.org&sz=%size%",
-  "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/test/KageProbe.cs3"
- },
- {
-  "status": 1,
-  "version": 1,
-  "name": "KageVerse",
-  "internalName": "KageVerse",
-  "authors": [
-   "Youssef",
-   "horis",
-   "CNCVerse"
-  ],
-  "description": "KageVerse (تجريبي) — Netflix / PrimeVideo / Disney+ Hotstar (مرايا CNCVerse) + MovieBox",
-  "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
-  "language": "en",
-  "tvTypes": [
-   "Movie",
-   "TvSeries"
-  ],
-  "apiVersion": 1,
-  "fileSize": 171415,
-  "fileHash": "sha256-99828eddfa3893c27cb68bc27c5d2d46960042b83e2dce0062770981b55c5cf0",
-  "iconUrl": "https://www.google.com/s2/favicons?domain=netflix.com&sz=%size%",
-  "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/test/KageVerse.cs3"
- }
+  {
+    "status": 1,
+    "version": 7,
+    "name": "FaselHD Deep",
+    "internalName": "MkFaselDeep",
+    "authors": [
+      "Youssef"
+    ],
+    "description": "FaselHD Deep — تجريبي: HTTP سريع (فكّ JS + loadExtractor + تجاوز Cloudflare) ثم WebView احتياطاً",
+    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+    "language": "ar",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "apiVersion": 1,
+    "fileSize": 74637,
+    "fileHash": "sha256-6ae2ea1b2081bff86586d9979fc5462e928059ca2f1791cc0c91f5e700acfcdb",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=faselhd.care&sz=%size%",
+    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/test/MkFaselDeep.cs3"
+  },
+  {
+    "status": 1,
+    "version": 22,
+    "name": "KageFlix",
+    "internalName": "KageFlix",
+    "authors": [
+      "Youssef"
+    ],
+    "description": "KageFlix (تجريبي) — واجهة TMDB + المصادر العاملة (EgyDead/Shahid4u/MyCima/WeCima/TopCinema/Cimalight/Laroza/ShahidWBas/TukTuk/Viu/ShoofLive/DramaWorld + أنمي Anime4Up/WitAnime/AnimeWitcher + مصادرك)",
+    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+    "language": "ar",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "AnimeMovie"
+    ],
+    "apiVersion": 1,
+    "fileSize": 1900007,
+    "fileHash": "sha256-c06305f06e8d39cfdcf7f1db7d0c2e26b03a89b2e8d7f615aba9f4d45b349491",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=themoviedb.org&sz=%size%",
+    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/test/KageFlix.cs3"
+  },
+  {
+    "status": 1,
+    "version": 4,
+    "name": "KageProbe (تجربة المصادر)",
+    "internalName": "KageProbe",
+    "authors": [
+      "Youssef"
+    ],
+    "description": "تجربة المصادر العاملة كلٌّ مستقلاً (EgyDead/Shahid4u/MyCima/WeCima/TopCinema/Cimalight/Laroza/ShahidWBas/TukTuk/Viu/ShoofLive/DramaWorld/Anime4Up/AnimeWitcher/WitAnime)",
+    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+    "language": "ar",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "AnimeMovie"
+    ],
+    "apiVersion": 1,
+    "fileSize": 1471744,
+    "fileHash": "sha256-ca54771e0a0dfa633cf4e5f2139893b981557b185e63bd32a5967890d6d1ce2a",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=themoviedb.org&sz=%size%",
+    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/test/KageProbe.cs3"
+  },
+  {
+    "status": 1,
+    "version": 1,
+    "name": "KageVerse",
+    "internalName": "KageVerse",
+    "authors": [
+      "Youssef",
+      "horis",
+      "CNCVerse"
+    ],
+    "description": "KageVerse (تجريبي) — Netflix / PrimeVideo / Disney+ Hotstar (مرايا CNCVerse) + MovieBox",
+    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "apiVersion": 1,
+    "fileSize": 171415,
+    "fileHash": "sha256-99828eddfa3893c27cb68bc27c5d2d46960042b83e2dce0062770981b55c5cf0",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=netflix.com&sz=%size%",
+    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/test/KageVerse.cs3"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/test/KageHub.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "Kage Hub",
+    "internalName": "KageHub",
+    "authors": [
+      "Youssef"
+    ],
+    "description": "مصدر واحد من الفهرس الموحد — يضم كل ما تفهرسه ويشغّله من مصادرك",
+    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+    "language": "ar",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "fileSize": 18025
+  }
 ]
