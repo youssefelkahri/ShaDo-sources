@@ -27,7 +27,8 @@ jobs:
         run: |
           mkdir _site
           cp site/index.html _site/index.html
-          cp kage/link/moviebox.json _site/moviebox.json
+          cp kage/link/*.json _site/
+          python3 -c "import glob,json,os;print(json.dumps(sorted(os.path.basename(f)[:-5] for f in glob.glob('kage/link/*.json'))))" > _site/sources.json
       - uses: actions/configure-pages@v5
         with:
           enablement: true
