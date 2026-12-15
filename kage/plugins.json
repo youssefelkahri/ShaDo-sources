@@ -647,9 +647,9 @@
     "name": "أفلام",
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkAflaam.cs3",
     "internalName": "MkAflaam",
-    "version": 3,
-    "fileSize": 20609,
-    "fileHash": "sha256-4f658d168017186d970a73d74316d28af7df388b13fd2c2dc327e4119f866df0",
+    "version": 4,
+    "fileSize": 21040,
+    "fileHash": "sha256-bc6b938a0e9ee3d2093481b1f831ebac2138aacc683a2658f497347402d6955f",
     "authors": [
       "Youssef"
     ],
