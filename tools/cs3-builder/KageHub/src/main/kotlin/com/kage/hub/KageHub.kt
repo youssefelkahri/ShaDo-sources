@@ -24,13 +24,13 @@ class KageHub : MainAPI() {
     private val labels = mapOf("moviebox" to "MovieBox", "cemafree" to "سيما فري", "almstba" to "المصطبة",
         "wyn" to "أهواك", "fasel" to "فاصل", "kageanime" to "كاجي أنمي")
 
-    init {
-        // Build the section list from the sources that are in the index right now (so new ones appear by themselves).
+    // Sections come from the sources that are in the index right now, so new ones appear by themselves.
+    override val mainPage: List<MainPageData> by lazy {
         runCatching {
             val t = Thread { runCatching { ensureLoaded() } }
             t.start(); t.join(4000)
         }
-        mainPage = mainPageOf(*sectionList().toTypedArray())
+        mainPageOf(*sectionList().toTypedArray())
     }
 
     private fun sectionList(): List<Pair<String, String>> {
