@@ -85,28 +85,6 @@
     "fileHash": "sha256-da3bbe245123f98f88a43f3e5381a4fc070b51c2676b134db0e228a92acb3ad0"
   },
   {
-    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkAkwam.cs3",
-    "status": 1,
-    "version": 5,
-    "name": "MkAkwam",
-    "internalName": "MkAkwam",
-    "authors": [
-      "Abodabodd",
-      "Youssef"
-    ],
-    "description": "أكوام: أفلام ومسلسلات (عن مستودع عبود، مسرّعة)",
-    "fileSize": 34901,
-    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
-    "language": "ar",
-    "tvTypes": [
-      "TvSeries",
-      "Movie"
-    ],
-    "apiVersion": 1,
-    "fileHash": "sha256-ccff52074a0a5d9249c1f312641fec4b782d3aa14e5c90bd43cdf6eb25a20ec2",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=akwam.ss&sz=%size%"
-  },
-  {
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkForja.cs3",
     "status": 1,
     "version": 7,
