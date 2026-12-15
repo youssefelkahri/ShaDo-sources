@@ -726,5 +726,26 @@
     "status": 1,
     "description": "Kage anime (witanime.vip): أنمي مترجم ومدبلج",
     "iconUrl": "https://witanime.vip/favicon.ico"
+  },
+  {
+    "name": "سيما فري",
+    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkCemafree.cs3",
+    "internalName": "MkCemafree",
+    "version": 1,
+    "fileSize": 27937,
+    "fileHash": "sha256-123ab38792f4402dc1147d243680205e43efdaf449d52d3553a9326bce7cc89a",
+    "authors": [
+      "Youssef"
+    ],
+    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "language": "ar",
+    "apiVersion": 1,
+    "status": 1,
+    "description": "سيما فري (cemafree.info): أفلام ومسلسلات وأنمي",
+    "iconUrl": "https://cemafree.info/favicon.ico"
   }
 ]
