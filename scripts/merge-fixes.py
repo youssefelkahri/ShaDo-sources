@@ -21,8 +21,10 @@ for f, d in files.items():
         h = urlparse(o.get("srcUrl") or "").netloc.lower().removeprefix("www.")
         if h: host_site.setdefault(h, f)
 changed, missing, added = set(), 0, 0
+OWNER = ("2602EPTC0G",)   # the owner's phone: his correction is taken at once; anybody else's needs a second device with the same answer
 for x in fixes:
     art = x["art"]
+    if x.get("votes", 1) < 2 and not str(x.get("device", "")).startswith(OWNER): continue
     if not art.startswith("tmdb:"): continue          # AniList / elCinema are not recorded in the index (TMDB only)
     _, kind, tid = art.split(":")
     hit = index.get(x["url"])

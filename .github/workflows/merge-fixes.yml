@@ -16,7 +16,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Merge the corrections
         env:
-          SUPABASE_ANON: ${{ secrets.SUPABASE_ANON }}
+          SUPABASE_ANON: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImF4dWd0d2lkbnp3bGZpa2p4eWR0Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU0Mzg0ODQsImV4cCI6MjExMTAxNDQ4NH0.81g5-z9vNla17tMFUAK5zkBqBaB5RCTpWV7IvFjYSk0
         run: python3 scripts/merge-fixes.py
       - name: Commit
         run: |
