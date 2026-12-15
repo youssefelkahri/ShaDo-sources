@@ -1,0 +1,26 @@
+name: link-raw
+# links the indexes collected by the «فهرس» app (kage/raw/<site>.json) to TMDB -> kage/link/<site>.json
+on:
+  push:
+    paths: ['kage/raw/**', 'scripts/link-raw.py']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: link-raw
+  cancel-in-progress: false
+jobs:
+  link:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Link every raw index
+        env:
+          TMDB_KEY: ${{ secrets.TMDB_KEY }}
+        run: |
+          for f in kage/raw/*.json; do python3 scripts/link-raw.py "$(basename "$f" .json)"; done
+      - name: Commit
+        run: |
+          git config user.name kage-bot; git config user.email kage-bot@users.noreply.github.com
+          git add kage/link
+          git diff --cached --quiet || (git commit -m "link-raw: update kage/link" && git pull --rebase -q && git push)
