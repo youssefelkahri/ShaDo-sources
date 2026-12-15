@@ -663,5 +663,26 @@
     "status": 1,
     "description": "أفلام (aflaam.com): أفلام ومسلسلات",
     "iconUrl": "https://aflaam.com/favicon.png"
+  },
+  {
+    "name": "المصطبة",
+    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkAlmstba.cs3",
+    "internalName": "MkAlmstba",
+    "version": 1,
+    "fileSize": 26078,
+    "fileHash": "sha256-050e6350cbcccddd2b8204af5034dbe18697db99e5ccca11930d44e1ea1031b9",
+    "authors": [
+      "Youssef"
+    ],
+    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "language": "ar",
+    "apiVersion": 1,
+    "status": 1,
+    "description": "المصطبة TV (almstba.tv): أفلام ومسلسلات وأنمي وبرامج",
+    "iconUrl": "https://www.almstba.tv/favicon.ico"
   }
 ]
