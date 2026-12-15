@@ -224,7 +224,8 @@
     ],
     "language": "ar",
     "apiVersion": 1,
-    "status": 1
+    "status": 1,
+    "description": "موفيزلاند (MovizLand): مسلسلات وأفلام — ✦ لنا (مكتوب عندنا)"
   },
   {
     "name": "شوف ماكس",
@@ -243,7 +244,8 @@
     ],
     "language": "ar",
     "apiVersion": 1,
-    "status": 1
+    "status": 1,
+    "description": "شوف ماكس: مسلسلات وأفلام عربية مجانية — ✦ لنا (مكتوب عندنا)"
   },
   {
     "name": "سينما بلس",
@@ -264,9 +266,7 @@
     "language": "ar",
     "apiVersion": 1,
     "status": 1,
-    "description": "✦ لنا (مكتوب عندنا) — ◐ معدّل عن mo7AmMeD64",
-    "description": "✦ لنا (مكتوب عندنا)",
-    "description": "سينما بلس: أفلام ومسلسلات (مبني على إضافة mo7AmMeD64)",
+    "description": "سينما بلس: أفلام ومسلسلات (مبني على إضافة mo7AmMeD64) — ◐ معدّل عن mo7AmMeD64",
     "iconUrl": "https://j.top4top.io/p_3472gwtpo1.jpg"
   },
   {
