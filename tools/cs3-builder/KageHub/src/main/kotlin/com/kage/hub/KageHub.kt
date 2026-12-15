@@ -85,20 +85,30 @@ class KageHub : MainAPI() {
         return data().filter { it.t.lowercase().contains(q) }.take(60).map(::card)
     }
 
+    // sources are matched like Kage's index key: the provider's name without "Mk", its plugin file, or its site's first label
     private fun findApi(site: String): MainAPI? = APIHolder.allProviders.firstOrNull { a ->
-        a !== this && (a.name.lowercase().removePrefix("mk") == site ||
-            runCatching { java.net.URI(a.mainUrl).host.removePrefix("www.").substringBefore('.') }.getOrNull() == site)
+        a !== this && (
+            a.name.lowercase().replace(Regex("[^a-z0-9]"), "").removePrefix("mk") == site ||
+            (a.sourcePlugin ?: "").substringAfterLast('/').lowercase().removeSuffix(".cs3").removePrefix("mk") == site ||
+            runCatching { java.net.URI(a.mainUrl).host.removePrefix("www.").substringBefore('.').lowercase() }.getOrNull() == site)
     }
 
     private fun pack(site: String, d: String) = "hub|$site|$d"
 
+    private fun note(w: Work, url: String, why: String): LoadResponse =
+        if (w.ty == "movie") newMovieLoadResponse(w.t, url, TvType.Movie, "") { posterUrl = poster(w.p); plot = why }
+        else newTvSeriesLoadResponse(w.t, url, TvType.TvSeries, emptyList<Episode>()) { posterUrl = poster(w.p); plot = why }
+
     override suspend fun load(url: String): LoadResponse? {
-        val parts = url.split(":")
-        if (parts.size < 3) return null
-        val w = data().firstOrNull { it.ty == parts[1] && it.id.toString() == parts[2] } ?: return null
+        // the app puts the site's address in front of a relative url, so the id is read from the end
+        val m = Regex("""hub:(movie|tv):(\d+)""").find(url) ?: return null
+        val w = data().firstOrNull { it.ty == m.groupValues[1] && it.id.toString() == m.groupValues[2] } ?: return null
+        val why = StringBuilder()
         for (s in w.src) {
-            val api = findApi(s.s) ?: continue
-            val r = runCatching { api.load(s.u) }.getOrNull() ?: continue
+            val api = findApi(s.s)
+            if (api == null) { why.append("المصدر ${labels[s.s] ?: s.s}: الإضافة غير مثبتة\n"); continue }
+            val r = try { api.load(s.u) } catch (e: Throwable) { why.append("${api.name}: ${e.message ?: e.javaClass.simpleName}\n"); null }
+            if (r == null) { if (!why.endsWith("\n")) why.append("\n"); continue }
             val nm = w.t
             val pst = poster(w.p) ?: r.posterUrl
             when (r) {
@@ -117,16 +127,18 @@ class KageHub : MainAPI() {
                             name = e.name; season = e.season; episode = e.episode; posterUrl = e.posterUrl; description = e.description } })
                     }
                 }
-                else -> continue
+                else -> why.append("${api.name}: نوع صفحة غير مدعوم\n")
             }
         }
-        return null
+        return note(w, url, "تعذّر الفتح من كل المصادر:\n$why")
     }
 
     override suspend fun loadLinks(data: String, isCasting: Boolean, subtitleCallback: (SubtitleFile) -> Unit,
                                    callback: (ExtractorLink) -> Unit): Boolean {
-        val p = data.split("|", limit = 3)
-        if (p.size < 3 || p[0] != "hub") return false
+        val i = data.indexOf("hub|")
+        if (i < 0) return false
+        val p = data.substring(i).split("|", limit = 3)
+        if (p.size < 3) return false
         val api = findApi(p[1]) ?: return false
         return api.loadLinks(p[2], isCasting, subtitleCallback, callback)
     }

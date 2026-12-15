@@ -37,7 +37,7 @@ jobs:
           import json,os
           p="test/plugins.json"; l=json.load(open(p,encoding="utf-8"))
           l=[x for x in l if x.get("internalName")!="KageHub"]
-          l.append({"url":"https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/test/KageHub.cs3","status":1,"version":1,
+          l.append({"url":"https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/test/KageHub.cs3","status":1,"version":2,
             "name":"Kage Hub","internalName":"KageHub","authors":["Youssef"],
             "description":"مصدر واحد من الفهرس الموحد — يضم كل ما تفهرسه ويشغّله من مصادرك",
             "repositoryUrl":"https://github.com/youssefelkahri/ShaDo-sources","language":"ar",
