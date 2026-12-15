@@ -143,7 +143,7 @@ def run(site):
                     items.append(prev); continue
                 m = match(kind, name, "")
                 new += 1
-                items.append({"srcId": sid, "srcUrl": src, "title": tidy(name), "year": (m.get("first_air_date") or m.get("release_date") or "")[:4] if m else "",
+                items.append({"srcId": sid, "srcUrl": src, "page": src, "title": tidy(name), "year": (m.get("first_air_date") or m.get("release_date") or "")[:4] if m else "",
                               "type": kind, "tmdbId": m["id"] if m else None, "poster": m.get("poster_path") if m else None,
                               "rating": round(m.get("vote_average") or 0, 1) if m else 0, "tried": 0 if m else (prev or {}).get("tried", 0) + 1})
             if fresh == 0: break
