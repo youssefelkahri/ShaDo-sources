@@ -104,6 +104,8 @@ class KageHub : MainAPI() {
         val m = Regex("""hub:(movie|tv):(\d+)""").find(url) ?: return null
         val w = data().firstOrNull { it.ty == m.groupValues[1] && it.id.toString() == m.groupValues[2] } ?: return null
         val why = StringBuilder()
+        // a series whose first source shows it as one film (no episodes parsed) is kept as a last resort; the next source is tried first
+        var spare: Pair<String, MovieLoadResponse>? = null
         for (s in w.src) {
             val api = findApi(s.s)
             if (api == null) { why.append("المصدر ${labels[s.s] ?: s.s}: الإضافة غير مثبتة\n"); continue }
@@ -112,7 +114,7 @@ class KageHub : MainAPI() {
             val nm = w.t
             val pst = poster(w.p) ?: r.posterUrl
             when (r) {
-                is MovieLoadResponse -> return newMovieLoadResponse(nm, url, TvType.Movie, pack(s.s, r.dataUrl)) {
+                is MovieLoadResponse -> if (w.ty != "movie") { if (spare == null) spare = s.s to r; why.append("${api.name}: عُرض كفيلم\n") } else return newMovieLoadResponse(nm, url, TvType.Movie, pack(s.s, r.dataUrl)) {
                     posterUrl = pst; plot = r.plot; year = w.y?.toIntOrNull() ?: r.year; tags = r.tags
                 }
                 is TvSeriesLoadResponse -> return newTvSeriesLoadResponse(nm, url, TvType.TvSeries,
@@ -130,6 +132,8 @@ class KageHub : MainAPI() {
                 else -> why.append("${api.name}: نوع صفحة غير مدعوم\n")
             }
         }
+        spare?.let { (site, r) -> return newMovieLoadResponse(w.t, url, TvType.Movie, pack(site, r.dataUrl)) {
+            posterUrl = poster(w.p) ?: r.posterUrl; plot = r.plot; year = w.y?.toIntOrNull() ?: r.year; tags = r.tags } }
         return note(w, url, "تعذّر الفتح من كل المصادر:\n$why")
     }
 
