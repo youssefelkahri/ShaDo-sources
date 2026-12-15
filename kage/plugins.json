@@ -705,5 +705,26 @@
     "status": 1,
     "description": "دراما كافيه (ddramacafe-tv.rest): أفلام ومسلسلات وأنمي",
     "iconUrl": "https://ddramacafe-tv.rest/favicon.ico"
+  },
+  {
+    "name": "Kage anime",
+    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkKageAnime.cs3",
+    "internalName": "MkKageAnime",
+    "version": 1,
+    "fileSize": 24695,
+    "fileHash": "sha256-05beb8a1814962f4741221a972a2fb6f48cdeb256f2df6ad4752d8bca6b44094",
+    "authors": [
+      "Youssef"
+    ],
+    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie"
+    ],
+    "language": "ar",
+    "apiVersion": 1,
+    "status": 1,
+    "description": "Kage anime (witanime.vip): أنمي مترجم ومدبلج",
+    "iconUrl": "https://witanime.vip/favicon.ico"
   }
 ]
