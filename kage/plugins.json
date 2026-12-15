@@ -8,7 +8,7 @@
     "authors": [
       "Youssef"
     ],
-    "description": "MovieBox: أفلام ومسلسلات بترجمات متعددة (مصدر مكتبتي الخاص)",
+    "description": "MovieBox: أفلام ومسلسلات بترجمات متعددة (مصدر مكتبتي الخاص) — ◐ معدّل عن MovieBox (markinton)",
     "fileSize": 123450,
     "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
     "language": "ar",
@@ -30,7 +30,7 @@
       "Abodabodd",
       "Youssef"
     ],
-    "description": "5TV: أفلام ومسلسلات (عن مستودع عبود، مسرّعة)",
+    "description": "5TV: أفلام ومسلسلات (عن مستودع عبود، مسرّعة) — ◐ معدّل عن عبود",
     "fileSize": 30563,
     "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
     "language": "ar",
@@ -51,7 +51,7 @@
     "authors": [
       "Youssef"
     ],
-    "description": "AlooyTV: مسلسلات عربية وخليجية وتركية مدبلجة ورمضان (مصدرنا الخاص)",
+    "description": "AlooyTV: مسلسلات عربية وخليجية وتركية مدبلجة ورمضان (مصدرنا الخاص) — ✦ لنا (مكتوب عندنا)",
     "fileSize": 19932,
     "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
     "language": "ar",
@@ -72,7 +72,7 @@
     "authors": [
       "Abodabodd"
     ],
-    "description": "",
+    "description": "◐ معدّل عن عبود",
     "fileSize": 77461,
     "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
     "language": "ar",
@@ -93,7 +93,7 @@
     "authors": [
       "Youssef"
     ],
-    "description": "فرجة Forja: مسلسلات وأفلام ومسرحيات مغربية من SNRT",
+    "description": "فرجة Forja: مسلسلات وأفلام ومسرحيات مغربية من SNRT — ✦ لنا (مكتوب عندنا)",
     "fileSize": 26746,
     "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
     "language": "ar",
@@ -113,7 +113,7 @@
     "authors": [
       "Youssef"
     ],
-    "description": "عرب سيد ArabSeed: أفلام ومسلسلات عربية وأجنبية وتركية ورمضان (مصدرنا الخاص)",
+    "description": "عرب سيد ArabSeed: أفلام ومسلسلات عربية وأجنبية وتركية ورمضان (مصدرنا الخاص) — ✦ لنا (مكتوب عندنا)",
     "fileSize": 32599,
     "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
     "language": "ar",
@@ -133,7 +133,7 @@
     "authors": [
       "Youssef"
     ],
-    "description": "قنوات عربية مباشرة من قوائم iptv-org العامة، صف لكل دولة (إضافة ashtar300)",
+    "description": "قنوات عربية مباشرة من قوائم iptv-org العامة، صف لكل دولة (إضافة ashtar300) — ◇ ليس لنا (ashtar300)",
     "fileSize": 18991,
     "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
     "language": "ar",
@@ -153,7 +153,7 @@
     "authors": [
       "Youssef"
     ],
-    "description": "IPTV / Xtream: حساب Xtream أو قائمة M3U (من إعدادات الإضافة)",
+    "description": "IPTV / Xtream: حساب Xtream أو قائمة M3U (من إعدادات الإضافة) — ✦ لنا (مكتوب عندنا)",
     "fileSize": 23736,
     "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
     "language": "ar",
@@ -172,7 +172,7 @@
     "authors": [
       "Youssef"
     ],
-    "description": "سيما كلاود: أفلام ومسلسلات وأنمي عربية",
+    "description": "سيما كلاود: أفلام ومسلسلات وأنمي عربية — ✦ لنا (مكتوب عندنا)",
     "fileSize": 71377,
     "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
     "language": "ar",
@@ -194,7 +194,7 @@
     "authors": [
       "Youssef"
     ],
-    "description": "Coflix — أفلام ومسلسلات وأنمي بالفرنسية (coflix-player)",
+    "description": "Coflix — أفلام ومسلسلات وأنمي بالفرنسية (coflix-player) — ◇ ليس لنا (خارجي)",
     "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
     "language": "fr",
     "tvTypes": [
@@ -264,6 +264,8 @@
     "language": "ar",
     "apiVersion": 1,
     "status": 1,
+    "description": "✦ لنا (مكتوب عندنا) — ◐ معدّل عن mo7AmMeD64",
+    "description": "✦ لنا (مكتوب عندنا)",
     "description": "سينما بلس: أفلام ومسلسلات (مبني على إضافة mo7AmMeD64)",
     "iconUrl": "https://j.top4top.io/p_3472gwtpo1.jpg"
   },
@@ -286,7 +288,7 @@
     "language": "ar",
     "apiVersion": 1,
     "status": 1,
-    "description": "شاهد فور يو (sh4u.shop): أفلام ومسلسلات عربية وأجنبية وتركية وأنمي",
+    "description": "شاهد فور يو (sh4u.shop): أفلام ومسلسلات عربية وأجنبية وتركية وأنمي — ✦ لنا (مكتوب عندنا)",
     "iconUrl": "https://sh4u.shop/templates/echo/img/favicon.png"
   },
   {
@@ -307,7 +309,7 @@
     "language": "ar",
     "apiVersion": 1,
     "status": 1,
-    "description": "أهواك (wyn.ahwaktv.net): أفلام ومسلسلات عربية وأجنبية وتركية",
+    "description": "أهواك (wyn.ahwaktv.net): أفلام ومسلسلات عربية وأجنبية وتركية — ✦ لنا (مكتوب عندنا)",
     "iconUrl": "https://wyn.ahwaktv.net/templates/ahwak/img/favicon-32x32.png"
   },
   {
@@ -328,7 +330,7 @@
     "language": "ar",
     "apiVersion": 1,
     "status": 1,
-    "description": "أفلام (aflaam.com): أفلام ومسلسلات",
+    "description": "أفلام (aflaam.com): أفلام ومسلسلات — ✦ لنا (مكتوب عندنا)",
     "iconUrl": "https://aflaam.com/favicon.png"
   },
   {
@@ -349,7 +351,7 @@
     "language": "ar",
     "apiVersion": 1,
     "status": 1,
-    "description": "المصطبة TV (almstba.tv): أفلام ومسلسلات وأنمي وبرامج",
+    "description": "المصطبة TV (almstba.tv): أفلام ومسلسلات وأنمي وبرامج — ✦ لنا (مكتوب عندنا)",
     "iconUrl": "https://www.almstba.tv/favicon.ico"
   },
   {
@@ -370,7 +372,7 @@
     "language": "ar",
     "apiVersion": 1,
     "status": 1,
-    "description": "دراما كافيه (ddramacafe-tv.rest): أفلام ومسلسلات وأنمي",
+    "description": "دراما كافيه (ddramacafe-tv.rest): أفلام ومسلسلات وأنمي — ✦ لنا (مكتوب عندنا)",
     "iconUrl": "https://ddramacafe-tv.rest/favicon.ico"
   },
   {
@@ -391,7 +393,7 @@
     "language": "ar",
     "apiVersion": 1,
     "status": 1,
-    "description": "Kage anime (witanime.vip): أنمي مترجم ومدبلج",
+    "description": "Kage anime (witanime.vip): أنمي مترجم ومدبلج — ✦ لنا (مكتوب عندنا)",
     "iconUrl": "https://witanime.vip/favicon.ico"
   },
   {
@@ -412,7 +414,7 @@
     "language": "ar",
     "apiVersion": 1,
     "status": 1,
-    "description": "سيما فري (cemafree.info): أفلام ومسلسلات وأنمي",
+    "description": "سيما فري (cemafree.info): أفلام ومسلسلات وأنمي — ✦ لنا (مكتوب عندنا)",
     "iconUrl": "https://cemafree.info/favicon.ico"
   }
 ]
