@@ -89,6 +89,7 @@ class KageHub : MainAPI() {
     private fun findApi(site: String): MainAPI? = APIHolder.allProviders.firstOrNull { a ->
         a !== this && (
             a.name.lowercase().replace(Regex("[^a-z0-9]"), "").removePrefix("mk") == site ||
+            a.name == labels[site] ||
             (a.sourcePlugin ?: "").substringAfterLast('/').lowercase().removeSuffix(".cs3").removePrefix("mk") == site ||
             runCatching { java.net.URI(a.mainUrl).host.removePrefix("www.").substringBefore('.').lowercase() }.getOrNull() == site)
     }
@@ -134,7 +135,8 @@ class KageHub : MainAPI() {
         }
         spare?.let { (site, r) -> return newMovieLoadResponse(w.t, url, TvType.Movie, pack(site, r.dataUrl)) {
             posterUrl = poster(w.p) ?: r.posterUrl; plot = r.plot; year = w.y?.toIntOrNull() ?: r.year; tags = r.tags } }
-        return note(w, url, "تعذّر الفتح من كل المصادر:\n$why")
+        val have = APIHolder.allProviders.filter { it !== this }.joinToString("، ") { it.name }
+        return note(w, url, "تعذّر الفتح من كل المصادر:\n$why\nالإضافات الظاهرة للهب: $have")
     }
 
     override suspend fun loadLinks(data: String, isCasting: Boolean, subtitleCallback: (SubtitleFile) -> Unit,

@@ -28,7 +28,8 @@ jobs:
         working-directory: tools/cs3-builder
         run: |
           chmod +x gradlew
-          ./gradlew :KageHub:make --no-daemon -q
+          for i in 1 2 3 4; do ./gradlew :KageHub:make --no-daemon -q && break; echo "retry $i"; sleep 60; done
+          test -f KageHub/build/KageHub.cs3
           cp KageHub/build/KageHub.cs3 "$GITHUB_WORKSPACE/test/KageHub.cs3"
           python3 rename.py "$GITHUB_WORKSPACE/test/KageHub.cs3" "Kage Hub"
       - name: List in the test repo
@@ -37,7 +38,7 @@ jobs:
           import json,os
           p="test/plugins.json"; l=json.load(open(p,encoding="utf-8"))
           l=[x for x in l if x.get("internalName")!="KageHub"]
-          l.append({"url":"https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/test/KageHub.cs3","status":1,"version":3,
+          l.append({"url":"https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/test/KageHub.cs3","status":1,"version":4,
             "name":"Kage Hub","internalName":"KageHub","authors":["Youssef"],
             "description":"مصدر واحد من الفهرس الموحد — يضم كل ما تفهرسه ويشغّله من مصادرك",
             "repositoryUrl":"https://github.com/youssefelkahri/ShaDo-sources","language":"ar",
