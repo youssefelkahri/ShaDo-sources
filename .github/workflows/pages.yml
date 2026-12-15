@@ -1,0 +1,38 @@
+name: Deploy catalog page
+
+on:
+  push:
+    branches: [main]
+    paths: ['site/**', 'kage/link/**', '.github/workflows/pages.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.dep.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Stage
+        run: |
+          mkdir _site
+          cp site/index.html _site/index.html
+          cp kage/link/moviebox.json _site/moviebox.json
+      - uses: actions/configure-pages@v5
+        with:
+          enablement: true
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: dep
+        uses: actions/deploy-pages@v4
