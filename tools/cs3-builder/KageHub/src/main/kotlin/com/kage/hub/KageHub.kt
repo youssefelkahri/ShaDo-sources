@@ -95,7 +95,7 @@ class KageHub : MainAPI() {
 
     private fun pack(site: String, d: String) = "hub|$site|$d"
 
-    private fun note(w: Work, url: String, why: String): LoadResponse =
+    private suspend fun note(w: Work, url: String, why: String): LoadResponse =
         if (w.ty == "movie") newMovieLoadResponse(w.t, url, TvType.Movie, "") { posterUrl = poster(w.p); plot = why }
         else newTvSeriesLoadResponse(w.t, url, TvType.TvSeries, emptyList<Episode>()) { posterUrl = poster(w.p); plot = why }
 
