@@ -1,4 +1,4 @@
-version = 4
+version = 5
 
 cloudstream {
     description = "هب: مصدر واحد يقرأ الفهرس الموحد ويشغّل من مصادرك المثبتة"

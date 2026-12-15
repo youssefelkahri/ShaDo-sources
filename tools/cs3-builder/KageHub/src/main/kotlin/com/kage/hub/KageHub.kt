@@ -16,7 +16,7 @@ class KageHub : MainAPI() {
     override val hasQuickSearch = false
     override val supportedTypes = setOf(TvType.Movie, TvType.TvSeries, TvType.Anime)
 
-    private class Src(val s: String, val u: String)
+    private class Src(val s: String, val u: String, val se: Int?)
     private class Work(val id: Long, val ty: String, val t: String, val y: String?, val p: String?, val src: List<Src>)
 
     @Volatile private var works: List<Work> = emptyList()
@@ -50,7 +50,7 @@ class KageHub : MainAPI() {
             val sa = w.getJSONArray("src")
             Work(w.getLong("id"), w.optString("ty"), w.optString("t"), w.optString("y").ifBlank { null },
                 w.optString("p").ifBlank { null },
-                (0 until sa.length()).map { j -> sa.getJSONObject(j).let { Src(it.optString("s"), it.optString("u")) } })
+                (0 until sa.length()).map { j -> sa.getJSONObject(j).let { Src(it.optString("s"), it.optString("u"), if (it.has("se") && !it.isNull("se")) it.optInt("se") else null) } })
         }
     }
 
@@ -105,6 +105,23 @@ class KageHub : MainAPI() {
         val m = Regex("""hub:(movie|tv):(\d+)""").find(url) ?: return null
         val w = data().firstOrNull { it.ty == m.groupValues[1] && it.id.toString() == m.groupValues[2] } ?: return null
         val why = StringBuilder()
+        // a series split into one page per season by its source: every season is loaded and the episodes are joined, season by season
+        if (w.ty != "movie" && w.src.count { it.se != null } > 1) {
+            val eps = mutableListOf<Episode>(); val seen = mutableSetOf<Int>(); var info: LoadResponse? = null
+            for (s in w.src.filter { it.se != null }.sortedBy { it.se }) {
+                if (s.se in seen) continue
+                val api = findApi(s.s) ?: continue
+                val r = runCatching { api.load(s.u) }.getOrNull() as? TvSeriesLoadResponse ?: continue
+                if (info == null) info = r
+                seen += s.se!!
+                r.episodes.forEach { e -> eps += newEpisode(pack(s.s, e.data)) {
+                    name = e.name; season = s.se; episode = e.episode; posterUrl = e.posterUrl; description = e.description } }
+            }
+            val i = info
+            if (i != null && eps.isNotEmpty()) return newTvSeriesLoadResponse(w.t, url, TvType.TvSeries, eps) {
+                posterUrl = poster(w.p) ?: i.posterUrl; plot = i.plot; year = w.y?.toIntOrNull() ?: i.year; tags = i.tags
+            }
+        }
         // a series whose first source shows it as one film (no episodes parsed) is kept as a last resort; the next source is tried first
         var spare: Pair<String, MovieLoadResponse>? = null
         for (s in w.src) {
