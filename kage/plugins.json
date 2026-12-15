@@ -710,9 +710,9 @@
     "name": "Kage anime",
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkKageAnime.cs3",
     "internalName": "MkKageAnime",
-    "version": 1,
-    "fileSize": 24695,
-    "fileHash": "sha256-05beb8a1814962f4741221a972a2fb6f48cdeb256f2df6ad4752d8bca6b44094",
+    "version": 2,
+    "fileSize": 26234,
+    "fileHash": "sha256-4f480e11144ac600feaca92fa2be62227fa78d9bed9d477dc1fe5bdd4266d58e",
     "authors": [
       "Youssef"
     ],
