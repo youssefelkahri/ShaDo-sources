@@ -37,7 +37,7 @@ class KageBinge : MainAPI() {
         val title = o.optString("title").ifBlank { o.optString("name") }.ifBlank { return null }
         val poster = o.optString("poster_path").takeIf { it.startsWith("/") }?.let { img + "w342" + it }
         val year = (o.optString("release_date").ifBlank { o.optString("first_air_date") }).take(4).toIntOrNull()
-        val url = "$mainUrl/w/$kind/$id"
+        val url = if (kind == "movie") "$mainUrl/embed/movie/$id" else "$mainUrl/embed/tv/$id/1/1" // a real page of the site, so opening it in a browser shows the player
         return if (kind == "movie") newMovieSearchResponse(title, url, TvType.Movie) { posterUrl = poster; this.year = year }
         else newTvSeriesSearchResponse(title, url, TvType.TvSeries) { posterUrl = poster; this.year = year }
     }
@@ -59,7 +59,7 @@ class KageBinge : MainAPI() {
 
     override suspend fun load(url: String): LoadResponse? {
         // every address is a full https one: the app puts the site's name in front of anything that does not start with http
-        val m = Regex("""/w/(movie|tv)/(\d+)""").find(url) ?: return null
+        val m = Regex("""/embed/(movie|tv)/(\d+)""").find(url) ?: return null
         val kind = m.groupValues[1]; val id = m.groupValues[2]
         val o = get("$kind/$id")
         val title = o.optString("title").ifBlank { o.optString("name") }
