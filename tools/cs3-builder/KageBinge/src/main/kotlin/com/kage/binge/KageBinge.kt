@@ -90,21 +90,53 @@ class KageBinge : MainAPI() {
         }
     }
 
+    private val ua = "Mozilla/5.0 (Linux; Android 14; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36"
+
+    // some servers of the site hide the playlist and the pieces behind names ending in .html?t=… on a strange host,
+    // so besides .m3u8 we also accept such an address, then open it ourselves and keep it only if it really is a playlist
+    private val hidden = Regex("""^https?://(?!bingeapi\.st|[^/]*(histats|dtscout|dtscdn|mrktmtrcs|onaudience|cloudflare|tmdb|google)[^/]*/)[^/]+/[A-Za-z0-9_\-]{40,}\.html\?t=""")
+
+    private suspend fun isPlaylist(u: String): Boolean = runCatching {
+        app.get(u, referer = "$mainUrl/", headers = mapOf("Origin" to mainUrl, "User-Agent" to ua)).text.trimStart().startsWith("#EXTM3U")
+    }.getOrDefault(false)
+
+    // subtitles from OpenSubtitles (Stremio's open endpoint, no key): needs the IMDb number, which TMDB gives
+    private suspend fun subs(kind: String, id: String, season: String?, ep: String?, cb: (SubtitleFile) -> Unit) {
+        runCatching {
+            val imdb = JSONObject(app.get("$tmdb/$kind/$id/external_ids?api_key=$key").text).optString("imdb_id").ifBlank { return }
+            val path = if (kind == "movie") "movie/$imdb" else "series/$imdb:$season:$ep"
+            val arr = JSONObject(app.get("https://opensubtitles-v3.strem.io/subtitles/$path.json").text).optJSONArray("subtitles") ?: return
+            val names = mapOf("ara" to "العربية", "eng" to "English", "fre" to "Français")
+            val seen = HashSet<String>()
+            for (i in 0 until arr.length()) {
+                val o = arr.getJSONObject(i); val lang = o.optString("lang"); val url = o.optString("url")
+                if (lang !in names || url.isBlank()) continue
+                if (!seen.add(lang + (if (lang == "ara") i.toString() else ""))) continue // one for each language, but several Arabic ones to choose from
+                if (lang == "ara" && seen.count { it.startsWith("ara") } > 3) continue
+                cb(SubtitleFile(names[lang] ?: lang, url))
+            }
+        }
+    }
+
     override suspend fun loadLinks(data: String, isCasting: Boolean, subtitleCallback: (SubtitleFile) -> Unit,
                                    callback: (ExtractorLink) -> Unit): Boolean {
         val embed = data.takeIf { it.contains("/embed/") } ?: return false
+        Regex("""/embed/(movie|tv)/(\d+)(?:/(\d+)/(\d+))?""").find(embed)?.let { m ->
+            subs(m.groupValues[1], m.groupValues[2], m.groupValues[3].ifBlank { null }, m.groupValues[4].ifBlank { null }, subtitleCallback)
+        }
         // a hidden page does not start a video by itself: autoplay is asked in the address, and a small script presses play (muted)
-        // until the page asks for its playlist; the WebView hands back the first .m3u8 address it sees
+        // until the page asks for its playlist; the WebView hands back the first matching address it sees
         val play = """(function(){var n=0;var t=setInterval(function(){n++;if(n>40){clearInterval(t);return;}
             var v=document.querySelector('video');if(v){v.muted=true;var p=v.play();if(p&&p.catch)p.catch(function(){});}
             var b=document.querySelector('.vjs-big-play-button,.plyr__control--overlaid,[class*="big-play"],[class*="start"] button,button[aria-label*="lay"]');
             if(b)b.click();},700);})();"""
+        val both = Regex("""\.m3u8|""" + hidden.pattern)
         val found = runCatching {
             app.get("$embed?autoplay=1", referer = "https://bingeapi.com/",
-                interceptor = WebViewResolver(Regex("""\.m3u8"""), useOkhttp = false, script = play, timeout = 40_000L)).url
+                interceptor = WebViewResolver(both, useOkhttp = false, script = play, timeout = 40_000L)).url
         }.getOrNull() ?: return false
-        if (!found.contains(".m3u8")) return false
-        M3u8Helper.generateM3u8(name, found, "$mainUrl/").forEach(callback)
+        if (!found.contains(".m3u8") && !isPlaylist(found)) return false
+        M3u8Helper.generateM3u8(name, found, "$mainUrl/", headers = mapOf("User-Agent" to ua)).forEach(callback)
         return true
     }
 }
