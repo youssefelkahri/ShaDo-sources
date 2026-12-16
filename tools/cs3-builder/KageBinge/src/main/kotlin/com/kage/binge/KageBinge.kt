@@ -98,9 +98,16 @@ class KageBinge : MainAPI() {
             p.size >= 4 && p[0] == "tv" -> "$mainUrl/embed/tv/${p[1]}/${p[2]}/${p[3]}"
             else -> return false
         }
-        // the page starts playing by itself; the WebView waits for the first playlist the page asks for
-        val found = app.get(embed, referer = "https://bingeapi.com/",
-            interceptor = WebViewResolver(Regex("""\.m3u8"""), timeout = 30_000L)).url
+        // a hidden page does not start a video by itself: autoplay is asked in the address, and a small script presses play (muted)
+        // until the page asks for its playlist; the WebView hands back the first .m3u8 address it sees
+        val play = """(function(){var n=0;var t=setInterval(function(){n++;if(n>40){clearInterval(t);return;}
+            var v=document.querySelector('video');if(v){v.muted=true;var p=v.play();if(p&&p.catch)p.catch(function(){});}
+            var b=document.querySelector('.vjs-big-play-button,.plyr__control--overlaid,[class*="big-play"],[class*="start"] button,button[aria-label*="lay"]');
+            if(b)b.click();},700);})();"""
+        val found = runCatching {
+            app.get("$embed?autoplay=1", referer = "https://bingeapi.com/",
+                interceptor = WebViewResolver(Regex("""\.m3u8"""), useOkhttp = false, script = play, timeout = 40_000L)).url
+        }.getOrNull() ?: return false
         if (!found.contains(".m3u8")) return false
         M3u8Helper.generateM3u8(name, found, "$mainUrl/").forEach(callback)
         return true
