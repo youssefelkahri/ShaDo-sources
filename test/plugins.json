@@ -108,5 +108,23 @@
       "Anime"
     ],
     "fileSize": 23835
+  },
+  {
+    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/test/KageBinge.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "Kage Binge",
+    "internalName": "KageBinge",
+    "authors": [
+      "Youssef"
+    ],
+    "description": "بينج (تجريبي): يعمل برقم TMDB مباشرة — بلا فهرسة",
+    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+    "language": "multi",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "fileSize": 15344
   }
 ]
