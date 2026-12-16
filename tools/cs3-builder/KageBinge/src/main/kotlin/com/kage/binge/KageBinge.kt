@@ -1,0 +1,108 @@
+package com.kage.binge
+
+import com.lagradost.cloudstream3.*
+import com.lagradost.cloudstream3.network.WebViewResolver
+import com.lagradost.cloudstream3.utils.ExtractorLink
+import com.lagradost.cloudstream3.utils.M3u8Helper
+import org.json.JSONObject
+
+/**
+ * Binge (test): a source that needs NO index and NO matching — the work is a TMDB number, and bingeapi.st plays any TMDB number.
+ * The list, search and pages come from TMDB; the link is taken by loading bingeapi's embed page in a hidden WebView (the phone
+ * acts as the browser, like the site expects) and catching the .m3u8 the page asks for.
+ */
+class KageBinge : MainAPI() {
+    override var name = "Binge"
+    override var mainUrl = "https://bingeapi.st"
+    override var lang = "multi"
+    override val hasMainPage = true
+    override val supportedTypes = setOf(TvType.Movie, TvType.TvSeries)
+
+    private val tmdb = "https://api.themoviedb.org/3"
+    private val key = "c6b6599c1d9420b75e1843d2af15cf1b"
+    private val img = "https://image.tmdb.org/t/p/"
+
+    override val mainPage = mainPageOf(
+        "trending/movie/week" to "أفلام رائجة",
+        "trending/tv/week" to "مسلسلات رائجة",
+        "movie/top_rated" to "أفلام الأعلى تقييمًا",
+        "tv/top_rated" to "مسلسلات الأعلى تقييمًا",
+    )
+
+    private suspend fun get(path: String, extra: String = ""): JSONObject =
+        JSONObject(app.get("$tmdb/$path?api_key=$key&language=ar$extra").text)
+
+    private fun card(o: JSONObject, kind: String): SearchResponse? {
+        val id = o.optInt("id").takeIf { it > 0 } ?: return null
+        val title = o.optString("title").ifBlank { o.optString("name") }.ifBlank { return null }
+        val poster = o.optString("poster_path").takeIf { it.startsWith("/") }?.let { img + "w342" + it }
+        val year = (o.optString("release_date").ifBlank { o.optString("first_air_date") }).take(4).toIntOrNull()
+        val url = "binge:$kind:$id"
+        return if (kind == "movie") newMovieSearchResponse(title, url, TvType.Movie) { posterUrl = poster; this.year = year }
+        else newTvSeriesSearchResponse(title, url, TvType.TvSeries) { posterUrl = poster; this.year = year }
+    }
+
+    override suspend fun getMainPage(page: Int, request: MainPageRequest): HomePageResponse {
+        val kind = if (request.data.contains("tv")) "tv" else "movie"
+        val arr = get(request.data, "&page=$page").optJSONArray("results")
+        val list = (0 until (arr?.length() ?: 0)).mapNotNull { card(arr!!.getJSONObject(it), kind) }
+        return newHomePageResponse(request.name, list, hasNext = list.isNotEmpty())
+    }
+
+    override suspend fun search(query: String): List<SearchResponse> {
+        val arr = get("search/multi", "&query=" + java.net.URLEncoder.encode(query, "UTF-8")).optJSONArray("results")
+        return (0 until (arr?.length() ?: 0)).mapNotNull { i ->
+            val o = arr!!.getJSONObject(i)
+            when (o.optString("media_type")) { "movie" -> card(o, "movie"); "tv" -> card(o, "tv"); else -> null }
+        }
+    }
+
+    override suspend fun load(url: String): LoadResponse? {
+        val p = url.substringAfter("binge:").split(":")
+        if (p.size < 2) return null
+        val kind = p[0]; val id = p[1]
+        val o = get("$kind/$id")
+        val title = o.optString("title").ifBlank { o.optString("name") }
+        val poster = o.optString("poster_path").takeIf { it.startsWith("/") }?.let { img + "w500" + it }
+        val back = o.optString("backdrop_path").takeIf { it.startsWith("/") }?.let { img + "w1280" + it }
+        val plot = o.optString("overview")
+        val year = (o.optString("release_date").ifBlank { o.optString("first_air_date") }).take(4).toIntOrNull()
+        if (kind == "movie") return newMovieLoadResponse(title, url, TvType.Movie, "movie:$id") {
+            posterUrl = poster; backgroundPosterUrl = back; this.plot = plot; this.year = year
+        }
+        val seasons = o.optJSONArray("seasons")
+        val eps = mutableListOf<Episode>()
+        for (i in 0 until (seasons?.length() ?: 0)) {
+            val n = seasons!!.getJSONObject(i).optInt("season_number")
+            if (n < 1) continue // the player has no season 0
+            val s = runCatching { get("tv/$id/season/$n") }.getOrNull()?.optJSONArray("episodes") ?: continue
+            for (j in 0 until s.length()) {
+                val e = s.getJSONObject(j); val num = e.optInt("episode_number")
+                eps += newEpisode("tv:$id:$n:$num") {
+                    name = e.optString("name"); season = n; episode = num
+                    this.posterUrl = e.optString("still_path").takeIf { it.startsWith("/") }?.let { img + "w300" + it }
+                    description = e.optString("overview").ifBlank { null }
+                }
+            }
+        }
+        return newTvSeriesLoadResponse(title, url, TvType.TvSeries, eps) {
+            posterUrl = poster; backgroundPosterUrl = back; this.plot = plot; this.year = year
+        }
+    }
+
+    override suspend fun loadLinks(data: String, isCasting: Boolean, subtitleCallback: (SubtitleFile) -> Unit,
+                                   callback: (ExtractorLink) -> Unit): Boolean {
+        val p = data.split(":")
+        val embed = when {
+            p.size >= 2 && p[0] == "movie" -> "$mainUrl/embed/movie/${p[1]}"
+            p.size >= 4 && p[0] == "tv" -> "$mainUrl/embed/tv/${p[1]}/${p[2]}/${p[3]}"
+            else -> return false
+        }
+        // the page starts playing by itself; the WebView waits for the first playlist the page asks for
+        val found = app.get(embed, referer = "https://bingeapi.com/",
+            interceptor = WebViewResolver(Regex("""\.m3u8"""), timeout = 30_000L)).url
+        if (!found.contains(".m3u8")) return false
+        M3u8Helper.generateM3u8(name, found, "$mainUrl/").forEach(callback)
+        return true
+    }
+}

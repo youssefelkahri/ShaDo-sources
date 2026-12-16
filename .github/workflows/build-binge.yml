@@ -1,0 +1,56 @@
+name: Build Kage Binge (test)
+
+on:
+  push:
+    paths: [ 'tools/cs3-builder/KageBinge/**', '.github/workflows/build-binge.yml' ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-binge
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - name: Accept Android SDK licenses
+        run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses >/dev/null 2>&1 || true
+      - name: Build KageBinge
+        working-directory: tools/cs3-builder
+        run: |
+          chmod +x gradlew
+          for i in 1 2 3 4; do ./gradlew :KageBinge:make --no-daemon -q && break; echo "retry $i"; sleep 60; done
+          test -f KageBinge/build/KageBinge.cs3
+          cp KageBinge/build/KageBinge.cs3 "$GITHUB_WORKSPACE/test/KageBinge.cs3"
+          python3 rename.py "$GITHUB_WORKSPACE/test/KageBinge.cs3" "Kage Binge"
+      - name: List in the test repo
+        run: |
+          python3 - <<'PY'
+          import json,os
+          p="test/plugins.json"; l=json.load(open(p,encoding="utf-8"))
+          l=[x for x in l if x.get("internalName")!="KageBinge"]
+          l.append({"url":"https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/test/KageBinge.cs3","status":1,"version":1,
+            "name":"Kage Binge","internalName":"KageBinge","authors":["Youssef"],
+            "description":"بينج (تجريبي): يعمل برقم TMDB مباشرة — بلا فهرسة",
+            "repositoryUrl":"https://github.com/youssefelkahri/ShaDo-sources","language":"multi",
+            "tvTypes":["Movie","TvSeries"],"fileSize":os.path.getsize("test/KageBinge.cs3")})
+          json.dump(l,open(p,"w",encoding="utf-8"),ensure_ascii=False,indent=2)
+          PY
+      - name: Commit
+        run: |
+          git config user.name "kage-bot"
+          git config user.email "kage-bot@users.noreply.github.com"
+          git add test
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -q -m "build Kage Hub (test)"
+          git pull --rebase -q
+          git push
