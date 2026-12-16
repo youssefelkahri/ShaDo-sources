@@ -37,7 +37,7 @@ class KageBinge : MainAPI() {
         val title = o.optString("title").ifBlank { o.optString("name") }.ifBlank { return null }
         val poster = o.optString("poster_path").takeIf { it.startsWith("/") }?.let { img + "w342" + it }
         val year = (o.optString("release_date").ifBlank { o.optString("first_air_date") }).take(4).toIntOrNull()
-        val url = "binge:$kind:$id"
+        val url = "$mainUrl/w/$kind/$id"
         return if (kind == "movie") newMovieSearchResponse(title, url, TvType.Movie) { posterUrl = poster; this.year = year }
         else newTvSeriesSearchResponse(title, url, TvType.TvSeries) { posterUrl = poster; this.year = year }
     }
@@ -58,16 +58,16 @@ class KageBinge : MainAPI() {
     }
 
     override suspend fun load(url: String): LoadResponse? {
-        val p = url.substringAfter("binge:").split(":")
-        if (p.size < 2) return null
-        val kind = p[0]; val id = p[1]
+        // every address is a full https one: the app puts the site's name in front of anything that does not start with http
+        val m = Regex("""/w/(movie|tv)/(\d+)""").find(url) ?: return null
+        val kind = m.groupValues[1]; val id = m.groupValues[2]
         val o = get("$kind/$id")
         val title = o.optString("title").ifBlank { o.optString("name") }
         val poster = o.optString("poster_path").takeIf { it.startsWith("/") }?.let { img + "w500" + it }
         val back = o.optString("backdrop_path").takeIf { it.startsWith("/") }?.let { img + "w1280" + it }
         val plot = o.optString("overview")
         val year = (o.optString("release_date").ifBlank { o.optString("first_air_date") }).take(4).toIntOrNull()
-        if (kind == "movie") return newMovieLoadResponse(title, url, TvType.Movie, "movie:$id") {
+        if (kind == "movie") return newMovieLoadResponse(title, url, TvType.Movie, "$mainUrl/embed/movie/$id") {
             posterUrl = poster; backgroundPosterUrl = back; this.plot = plot; this.year = year
         }
         val seasons = o.optJSONArray("seasons")
@@ -78,7 +78,7 @@ class KageBinge : MainAPI() {
             val s = runCatching { get("tv/$id/season/$n") }.getOrNull()?.optJSONArray("episodes") ?: continue
             for (j in 0 until s.length()) {
                 val e = s.getJSONObject(j); val num = e.optInt("episode_number")
-                eps += newEpisode("tv:$id:$n:$num") {
+                eps += newEpisode("$mainUrl/embed/tv/$id/$n/$num") {
                     name = e.optString("name"); season = n; episode = num
                     this.posterUrl = e.optString("still_path").takeIf { it.startsWith("/") }?.let { img + "w300" + it }
                     description = e.optString("overview").ifBlank { null }
@@ -92,12 +92,7 @@ class KageBinge : MainAPI() {
 
     override suspend fun loadLinks(data: String, isCasting: Boolean, subtitleCallback: (SubtitleFile) -> Unit,
                                    callback: (ExtractorLink) -> Unit): Boolean {
-        val p = data.split(":")
-        val embed = when {
-            p.size >= 2 && p[0] == "movie" -> "$mainUrl/embed/movie/${p[1]}"
-            p.size >= 4 && p[0] == "tv" -> "$mainUrl/embed/tv/${p[1]}/${p[2]}/${p[3]}"
-            else -> return false
-        }
+        val embed = data.takeIf { it.contains("/embed/") } ?: return false
         // a hidden page does not start a video by itself: autoplay is asked in the address, and a small script presses play (muted)
         // until the page asks for its playlist; the WebView hands back the first .m3u8 address it sees
         val play = """(function(){var n=0;var t=setInterval(function(){n++;if(n>40){clearInterval(t);return;}

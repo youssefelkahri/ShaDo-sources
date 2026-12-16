@@ -38,7 +38,7 @@ jobs:
           import json,os
           p="test/plugins.json"; l=json.load(open(p,encoding="utf-8"))
           l=[x for x in l if x.get("internalName")!="KageBinge"]
-          l.append({"url":"https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/test/KageBinge.cs3","status":1,"version":2,
+          l.append({"url":"https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/test/KageBinge.cs3","status":1,"version":3,
             "name":"Kage Binge","internalName":"KageBinge","authors":["Youssef"],
             "description":"بينج (تجريبي): يعمل برقم TMDB مباشرة — بلا فهرسة",
             "repositoryUrl":"https://github.com/youssefelkahri/ShaDo-sources","language":"multi",
