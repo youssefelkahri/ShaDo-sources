@@ -112,7 +112,7 @@
   {
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/test/KageBinge.cs3",
     "status": 1,
-    "version": 4,
+    "version": 5,
     "name": "Kage Binge",
     "internalName": "KageBinge",
     "authors": [
@@ -125,6 +125,6 @@
       "Movie",
       "TvSeries"
     ],
-    "fileSize": 15737
+    "fileSize": 20364
   }
 ]
