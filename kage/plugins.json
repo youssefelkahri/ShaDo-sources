@@ -87,14 +87,14 @@
   {
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkForja.cs3",
     "status": 1,
-    "version": 10,
+    "version": 11,
     "name": "MkForja",
     "internalName": "MkForja",
     "authors": [
       "Youssef"
     ],
     "description": "فرجة Forja: مسلسلات وأفلام ومسرحيات مغربية من SNRT — ✦ لنا (مكتوب عندنا)",
-    "fileSize": 27105,
+    "fileSize": 27583,
     "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
     "language": "ar",
     "tvTypes": [
@@ -102,7 +102,7 @@
       "Movie"
     ],
     "apiVersion": 1,
-    "fileHash": "sha256-57cb5e5af0fa931533a757ba235079d7b5bd9a534f41d7306e6386f7d2714a52"
+    "fileHash": "sha256-1401bec026314e8ef1d656cf4829cdf1c9bc5e43b4534818233a456a279d09cb"
   },
   {
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkArabSeed.cs3",
