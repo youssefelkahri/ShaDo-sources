@@ -9,7 +9,7 @@ on:
     inputs:
       sites:
         description: 'المصادر (مفصولة بفاصلة)'
-        default: '5TV,Egy,Lodynet,Alooytv'
+        default: 'Egy,Lodynet,Alooytv'
 
 permissions:
   contents: write
@@ -34,11 +34,11 @@ jobs:
           java-version: 17
       - name: Build the indexer
         working-directory: tools/kage-indexer
-        run: chmod +x gradlew && ./gradlew installDist --no-daemon -q -Psites="${{ github.event.inputs.sites || '5TV,Egy,Lodynet,Alooytv' }}" -PsourceRoot="$GITHUB_WORKSPACE/re-3arabi"
+        run: chmod +x gradlew && ./gradlew installDist --no-daemon -q -Psites="${{ github.event.inputs.sites || 'Egy,Lodynet,Alooytv' }}" -PsourceRoot="$GITHUB_WORKSPACE/re-3arabi"
       - name: Index
         env:
           KAGE_MINUTES: 300
-        run: tools/kage-indexer/build/install/kage-indexer/bin/kage-indexer . "${{ github.event.inputs.sites || '5TV,Egy,Lodynet,Alooytv' }}" | grep -v '^[DIV]/'
+        run: tools/kage-indexer/build/install/kage-indexer/bin/kage-indexer . "${{ github.event.inputs.sites || 'Egy,Lodynet,Alooytv' }}" | grep -v '^[DIV]/'
       - name: Commit the index
         run: |
           rm -rf re-3arabi
