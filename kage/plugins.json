@@ -439,23 +439,22 @@
     "iconUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/refs/heads/main/Carateen/icon.png"
   },
   {
-    "name": "أني عرب",
-    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkAniArab.cs3",
-    "internalName": "MkAniArab",
-    "version": 5,
-    "fileSize": 31762,
-    "fileHash": "sha256-e6252838f1a6f38bfe152a0e154fe7aa5fee200301806fe78b9a1f0dcb61f587",
+    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkAnime3rb.cs3",
+    "status": 1,
+    "version": 3,
+    "name": "MkAnime3rb",
+    "internalName": "MkAnime3rb",
     "authors": [
       "Youssef"
     ],
+    "description": "Anime3rb (مصدر مكتبتي الخاص)",
+    "fileSize": 39798,
     "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
-    "tvTypes": [
-      "Anime",
-      "AnimeMovie",
-      "Cartoon"
-    ],
     "language": "ar",
+    "tvTypes": [
+      "Anime"
+    ],
     "apiVersion": 1,
-    "status": 1
+    "fileHash": "sha256-386e3835f369e0aee56dadb3769c92649f6ed0cfc99bb2f83c9edfedb9f1af93"
   }
 ]
