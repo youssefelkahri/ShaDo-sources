@@ -99,6 +99,17 @@
           "note": "redirects elsewhere"
         }
       ]
+    },
+    "arabseed": {
+      "ok": true,
+      "best": "myseed.sbs",
+      "domains": [
+        {
+          "domain": "myseed.sbs",
+          "ok": true,
+          "note": "set by owner"
+        }
+      ]
     }
   }
 }
