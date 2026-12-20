@@ -481,14 +481,14 @@
   {
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkKageArabic.cs3",
     "status": 1,
-    "version": 1,
+    "version": 2,
     "name": "Kage Arabic",
     "internalName": "MkKageArabic",
     "authors": [
       "Youssef"
     ],
     "description": "Kage Arabic (alooy.skin): مسلسلات عربية وتركية ومدبلجة وأجنبية وأفلام — ✦ لنا (مكتوب عندنا)",
-    "fileSize": 22812,
+    "fileSize": 22823,
     "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
     "language": "ar",
     "tvTypes": [
@@ -496,7 +496,7 @@
       "Movie"
     ],
     "apiVersion": 1,
-    "fileHash": "sha256-6edbd0799be0cbbec4a9757d45c943a78820bdbce844cfc4c23b428cbe18ddc0",
+    "fileHash": "sha256-4634629f169162aed1e616491748cab73974244eb684cb51b98caafa56b740fe",
     "iconUrl": "https://alooy.skin/favicon.ico"
   }
 ]
