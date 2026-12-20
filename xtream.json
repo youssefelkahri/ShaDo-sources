@@ -1,5 +1,5 @@
 {
-  "server": "http:\/\/falcon-sa.xyz\/get.php",
+  "server": "http:\/\/falcon-sa.xyz:80",
   "username": "8518189808",
   "password": "4124267911"
 }
