@@ -477,5 +477,26 @@
     "apiVersion": 1,
     "fileHash": "sha256-5c7c74da665e8979fed1b61c3f4e861f2321f2a500112959010449b50580e5da",
     "iconUrl": "https://shooflive.watch/wp-content/uploads/2026/10/shooflive_logo.png"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkKageArabic.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "Kage Arabic",
+    "internalName": "MkKageArabic",
+    "authors": [
+      "Youssef"
+    ],
+    "description": "Kage Arabic (alooy.skin): مسلسلات عربية وتركية ومدبلجة وأجنبية وأفلام — ✦ لنا (مكتوب عندنا)",
+    "fileSize": 22812,
+    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+    "language": "ar",
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-6edbd0799be0cbbec4a9757d45c943a78820bdbce844cfc4c23b428cbe18ddc0",
+    "iconUrl": "https://alooy.skin/favicon.ico"
   }
 ]
