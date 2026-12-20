@@ -456,5 +456,26 @@
     ],
     "apiVersion": 1,
     "fileHash": "sha256-386e3835f369e0aee56dadb3769c92649f6ed0cfc99bb2f83c9edfedb9f1af93"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkShoofLive.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "MkShoofLive",
+    "internalName": "MkShoofLive",
+    "authors": [
+      "Youssef"
+    ],
+    "description": "شوف لايف (shooflive.watch): مسلسلات تركية وعربية وأجنبية وأفلام — ✦ لنا (مكتوب عندنا)",
+    "fileSize": 22814,
+    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+    "language": "ar",
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-5c7c74da665e8979fed1b61c3f4e861f2321f2a500112959010449b50580e5da",
+    "iconUrl": "https://shooflive.watch/wp-content/uploads/2026/10/shooflive_logo.png"
   }
 ]
