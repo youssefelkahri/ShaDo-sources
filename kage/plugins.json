@@ -45,14 +45,14 @@
   {
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkAlooyTV.cs3",
     "status": 1,
-    "version": 21,
+    "version": 23,
     "name": "MkAlooyTV",
     "internalName": "MkAlooyTV",
     "authors": [
       "Youssef"
     ],
     "description": "AlooyTV: مسلسلات عربية وخليجية وتركية مدبلجة ورمضان (مصدرنا الخاص) — ✦ لنا (مكتوب عندنا)",
-    "fileSize": 21848,
+    "fileSize": 23361,
     "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
     "language": "ar",
     "tvTypes": [
@@ -61,7 +61,7 @@
     ],
     "iconUrl": "https://fitnur.com/uploads/avatars/c5ae8dadf88bcea9549657ec451a1563.jpg",
     "apiVersion": 1,
-    "fileHash": "sha256-d3f3b0e2fdc7dc4f1487cc51e8299d6319f812c13a35c7536f0e4f646148ddde"
+    "fileHash": "sha256-cac118530b81e9be042b20cfcb91f9bb04fd2e56d05e73962610545328eced18"
   },
   {
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkEgyWatch.cs3",
