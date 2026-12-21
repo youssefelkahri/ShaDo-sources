@@ -2,10 +2,10 @@
   "sources": {
     "anyonemanga": {
       "name": "Anyone Manga",
-      "status": "broken",
-      "note": "تفاصيل العمل: HTTP 403",
+      "status": "cloudflare",
+      "note": "HTTP 403",
       "fails": 6,
-      "checkedAt": 1797276997281,
+      "checkedAt": 1797850302090,
       "lastOk": 0
     },
     "areamanga": {
@@ -13,7 +13,7 @@
       "status": "cloudflare",
       "note": "HTTP 403",
       "fails": 0,
-      "checkedAt": 1797276997281,
+      "checkedAt": 1797850302090,
       "lastOk": 0
     },
     "ariatoon": {
@@ -21,23 +21,23 @@
       "status": "ok",
       "note": "20 عمل · 8 فصل · 10 صفحة",
       "fails": 0,
-      "checkedAt": 1797276997281,
-      "lastOk": 1797276997281
+      "checkedAt": 1797850302090,
+      "lastOk": 1797850302090
     },
     "asgardscans": {
       "name": "AsgardScans",
       "status": "broken",
       "note": "HTTP 404",
-      "fails": 6,
-      "checkedAt": 1797276997281,
+      "fails": 7,
+      "checkedAt": 1797850302090,
       "lastOk": 0
     },
     "azora": {
       "name": "Azora",
-      "status": "ok",
-      "note": "18 عمل · 5 فصل · 16 صفحة",
-      "fails": 0,
-      "checkedAt": 1797276997281,
+      "status": "broken",
+      "note": "تفاصيل العمل: لا فصول",
+      "fails": 1,
+      "checkedAt": 1797850302090,
       "lastOk": 1797276997281
     },
     "comicverse": {
@@ -45,23 +45,23 @@
       "status": "ok",
       "note": "20 عمل · 9 فصل · 23 صفحة",
       "fails": 0,
-      "checkedAt": 1797276997281,
-      "lastOk": 1797276997281
+      "checkedAt": 1797850302090,
+      "lastOk": 1797850302090
     },
     "despairmanga": {
       "name": "Despair Manga",
       "status": "ok",
       "note": "24 عمل · 216 فصل · 26 صفحة",
       "fails": 0,
-      "checkedAt": 1797276997281,
-      "lastOk": 1797276997281
+      "checkedAt": 1797850302090,
+      "lastOk": 1797850302090
     },
     "detectiveconanar": {
       "name": "شبكة كونان العربية",
       "status": "cloudflare",
       "note": "HTTP 403",
       "fails": 0,
-      "checkedAt": 1797276997281,
+      "checkedAt": 1797850302090,
       "lastOk": 0
     },
     "dilar": {
@@ -69,111 +69,111 @@
       "status": "cloudflare",
       "note": "HTTP 403",
       "fails": 0,
-      "checkedAt": 1797276997281,
+      "checkedAt": 1797850302090,
       "lastOk": 0
     },
     "eshadow": {
       "name": "EShadow",
       "status": "broken",
       "note": "تفاصيل العمل: لا فصول",
-      "fails": 6,
-      "checkedAt": 1797276997281,
+      "fails": 7,
+      "checkedAt": 1797850302090,
       "lastOk": 0
     },
     "hijala": {
       "name": "Hijala",
       "status": "broken",
       "note": "قائمة فارغة",
-      "fails": 1,
-      "checkedAt": 1797276997281,
+      "fails": 2,
+      "checkedAt": 1797850302090,
       "lastOk": 0
     },
     "kawaiimanga": {
       "name": "Kawii Manga",
       "status": "broken",
       "note": "صفحات الفصل: فارغة",
-      "fails": 4,
-      "checkedAt": 1797276997281,
+      "fails": 5,
+      "checkedAt": 1797850302090,
       "lastOk": 1794829241230
     },
     "lavascans": {
       "name": "Lava Scans",
       "status": "ok",
-      "note": "32 عمل · 107 فصل · 31 صفحة",
+      "note": "32 عمل · 140 فصل · 5 صفحة",
       "fails": 0,
-      "checkedAt": 1797276997281,
-      "lastOk": 1797276997281
+      "checkedAt": 1797850302090,
+      "lastOk": 1797850302090
     },
     "lonertranslations": {
       "name": "Loner Translations",
       "status": "ok",
       "note": "3 عمل · 98 فصل · 70 صفحة",
       "fails": 0,
-      "checkedAt": 1797276997281,
-      "lastOk": 1797276997281
+      "checkedAt": 1797850302090,
+      "lastOk": 1797850302090
     },
     "manga3asq": {
       "name": "3asq",
       "status": "ok",
-      "note": "21 عمل · 21 فصل · 76 صفحة",
+      "note": "21 عمل · 14 فصل · 67 صفحة",
       "fails": 0,
-      "checkedAt": 1797276997281,
-      "lastOk": 1797276997281
+      "checkedAt": 1797850302090,
+      "lastOk": 1797850302090
     },
     "mangaailand": {
       "name": "Manga Ai Land",
       "status": "ok",
       "note": "8 عمل · 158 فصل · 43 صفحة",
       "fails": 0,
-      "checkedAt": 1797276997281,
-      "lastOk": 1797276997281
+      "checkedAt": 1797850302090,
+      "lastOk": 1797850302090
     },
     "mangadar": {
       "name": "MangaDar",
       "status": "cloudflare",
       "note": "HTTP 403",
       "fails": 0,
-      "checkedAt": 1797276997281,
+      "checkedAt": 1797850302090,
       "lastOk": 0
     },
     "mangalek": {
       "name": "مانجا ليك",
-      "status": "ok",
-      "note": "10 عمل · 8 فصل · 74 صفحة",
-      "fails": 0,
-      "checkedAt": 1797276997281,
+      "status": "broken",
+      "note": "قائمة فارغة",
+      "fails": 1,
+      "checkedAt": 1797850302090,
       "lastOk": 1797276997281
     },
     "mangalink": {
       "name": "مانجا لينك",
-      "status": "ok",
-      "note": "10 عمل · 8 فصل · 74 صفحة",
-      "fails": 0,
-      "checkedAt": 1797276997281,
+      "status": "broken",
+      "note": "قائمة فارغة",
+      "fails": 1,
+      "checkedAt": 1797850302090,
       "lastOk": 1797276997281
     },
     "mangalionz": {
       "name": "MangaLionz",
       "status": "broken",
-      "note": "HTTP 404",
-      "fails": 1,
-      "checkedAt": 1797276997281,
+      "note": "قائمة فارغة",
+      "fails": 2,
+      "checkedAt": 1797850302090,
       "lastOk": 1796651271208
     },
     "mangaspark": {
       "name": "MangaSpark",
-      "status": "ok",
-      "note": "10 عمل · 8 فصل · 74 صفحة",
-      "fails": 0,
-      "checkedAt": 1797276997281,
+      "status": "broken",
+      "note": "قائمة فارغة",
+      "fails": 1,
+      "checkedAt": 1797850302090,
       "lastOk": 1797276997281
     },
     "mangastarz": {
       "name": "Manga Starz",
-      "status": "ok",
-      "note": "10 عمل · 8 فصل · 74 صفحة",
-      "fails": 0,
-      "checkedAt": 1797276997281,
+      "status": "broken",
+      "note": "قائمة فارغة",
+      "fails": 1,
+      "checkedAt": 1797850302090,
       "lastOk": 1797276997281
     },
     "mangaswat": {
@@ -181,119 +181,119 @@
       "status": "ok",
       "note": "20 عمل · 193 فصل · 24 صفحة",
       "fails": 0,
-      "checkedAt": 1797276997281,
-      "lastOk": 1797276997281
+      "checkedAt": 1797850302090,
+      "lastOk": 1797850302090
     },
     "mangatales": {
       "name": "Manga Tales",
       "status": "ok",
-      "note": "28 عمل · 11 فصل · 11 صفحة",
+      "note": "28 عمل · 1 فصل · 9 صفحة",
       "fails": 0,
-      "checkedAt": 1797276997281,
-      "lastOk": 1797276997281
+      "checkedAt": 1797850302090,
+      "lastOk": 1797850302090
     },
     "mangatik": {
       "name": "MangaTik",
       "status": "ok",
       "note": "24 عمل · 115 فصل · 15 صفحة",
       "fails": 0,
-      "checkedAt": 1797276997281,
-      "lastOk": 1797276997281
+      "checkedAt": 1797850302090,
+      "lastOk": 1797850302090
     },
     "mangatime": {
       "name": "MangaTime",
       "status": "ok",
       "note": "24 عمل · 380 فصل · 42 صفحة",
       "fails": 0,
-      "checkedAt": 1797276997281,
-      "lastOk": 1797276997281
+      "checkedAt": 1797850302090,
+      "lastOk": 1797850302090
     },
     "mangatuk": {
       "name": "MangaTuk",
       "status": "ok",
       "note": "30 عمل · 109 فصل · 11 صفحة",
       "fails": 0,
-      "checkedAt": 1797276997281,
-      "lastOk": 1797276997281
+      "checkedAt": 1797850302090,
+      "lastOk": 1797850302090
     },
     "manhatok": {
       "name": "Manhatok",
       "status": "ok",
       "note": "11 عمل · 7 فصل · 19 صفحة",
       "fails": 0,
-      "checkedAt": 1797276997281,
-      "lastOk": 1797276997281
+      "checkedAt": 1797850302090,
+      "lastOk": 1797850302090
     },
     "murim": {
       "name": "Murim",
       "status": "broken",
       "note": "صفحات الفصل: فارغة",
-      "fails": 6,
-      "checkedAt": 1797276997281,
+      "fails": 7,
+      "checkedAt": 1797850302090,
       "lastOk": 0
     },
     "oduto": {
       "name": "Oduto",
-      "status": "broken",
-      "note": "صفحات الفصل: HTTP 429",
-      "fails": 3,
-      "checkedAt": 1797276997281,
-      "lastOk": 1795439330127
+      "status": "ok",
+      "note": "1 عمل · 25 فصل · 58 صفحة",
+      "fails": 0,
+      "checkedAt": 1797850302090,
+      "lastOk": 1797850302090
     },
     "orcamanga": {
       "name": "Orca Manga",
       "status": "ok",
       "note": "20 عمل · 1 فصل · 5 صفحة",
       "fails": 0,
-      "checkedAt": 1797276997281,
-      "lastOk": 1797276997281
+      "checkedAt": 1797850302090,
+      "lastOk": 1797850302090
     },
     "procomic": {
       "name": "ProComic",
       "status": "cloudflare",
       "note": "HTTP 403",
       "fails": 0,
-      "checkedAt": 1797276997281,
+      "checkedAt": 1797850302090,
       "lastOk": 0
     },
     "rocksmanga": {
       "name": "Rocks Manga",
       "status": "ok",
-      "note": "24 عمل · 201 فصل · 73 صفحة",
+      "note": "24 عمل · 209 فصل · 73 صفحة",
       "fails": 0,
-      "checkedAt": 1797276997281,
-      "lastOk": 1797276997281
+      "checkedAt": 1797850302090,
+      "lastOk": 1797850302090
     },
     "stellarsaber": {
       "name": "StellarSaber",
       "status": "cloudflare",
       "note": "HTTP 403",
       "fails": 1,
-      "checkedAt": 1797276997281,
+      "checkedAt": 1797850302090,
       "lastOk": 0
     },
     "teamx": {
       "name": "Team X",
       "status": "ok",
-      "note": "40 عمل · 20 فصل · 13 صفحة",
+      "note": "40 عمل · 113 فصل · 16 صفحة",
       "fails": 0,
-      "checkedAt": 1797276997281,
-      "lastOk": 1797276997281
+      "checkedAt": 1797850302090,
+      "lastOk": 1797850302090
     },
     "xsanomanga": {
       "name": "XSano Manga",
-      "status": "ok",
-      "note": "8 عمل · 217 فصل · 61 صفحة",
-      "fails": 0,
-      "checkedAt": 1797276997281,
+      "status": "broken",
+      "note": "تفاصيل العمل: HTTP 429",
+      "fails": 1,
+      "checkedAt": 1797850302090,
       "lastOk": 1797276997281
     },
     "yokai": {
       "name": "Yokai",
       "status": "broken",
       "note": "تفاصيل العمل: HTTP 429",
-      "fails": 2,
-      "checkedAt": 1797276997281,
+      "fails": 3,
+      "checkedAt": 1797850302090,
       "lastOk": 1796047057091
     }
   },
@@ -301,16 +301,17 @@
     "anyonemanga",
     "eshadow",
     "murim",
-    "oduto"
+    "mangalionz"
   ],
-  "at": 1797276997281,
+  "at": 1797850302090,
   "report": [
-    "✅ Azora: عاد للعمل فأُعيد للجميع",
-    "✅ Comic Verse: عاد للعمل فأُعيد للجميع",
-    "⚠ Hijala: يحتاج إصلاحاً يدوياً (قائمة فارغة)",
-    "✅ Loner Translations: عاد للعمل فأُعيد للجميع",
-    "✅ Manga Ai Land: عاد للعمل فأُعيد للجميع",
-    "⚠ MangaLionz: يحتاج إصلاحاً يدوياً (HTTP 404)",
-    "✅ Orca Manga: عاد للعمل فأُعيد للجميع"
+    "⚠ Azora: يحتاج إصلاحاً يدوياً (تفاصيل العمل: لا فصول)",
+    "⚠ مانجا ليك: يحتاج إصلاحاً يدوياً (قائمة فارغة)",
+    "⚠ مانجا لينك: يحتاج إصلاحاً يدوياً (قائمة فارغة)",
+    "⛔ MangaLionz: معطّل أسبوعين فأُخفي (قائمة فارغة)",
+    "⚠ MangaSpark: يحتاج إصلاحاً يدوياً (قائمة فارغة)",
+    "⚠ Manga Starz: يحتاج إصلاحاً يدوياً (قائمة فارغة)",
+    "✅ Oduto: عاد للعمل فأُعيد للجميع",
+    "⚠ XSano Manga: يحتاج إصلاحاً يدوياً (تفاصيل العمل: HTTP 429)"
   ]
 }
