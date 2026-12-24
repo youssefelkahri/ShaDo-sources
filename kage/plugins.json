@@ -479,24 +479,25 @@
     "iconUrl": "https://alooy.skin/favicon.ico"
   },
   {
-    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MovieBoxProviderIN.cs3",
+    "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkMovieBox.cs3",
     "status": 1,
-    "version": 59,
-    "name": "MovieBoxIN",
-    "internalName": "MovieBoxProviderIN",
+    "version": 22,
+    "name": "MkMovieBox",
+    "internalName": "MkMovieBox",
     "authors": [
+      "Youssef",
       "NivinCNC"
     ],
-    "description": "MovieBox IN: أفلام ومسلسلات بلغات متعددة، الصفحة الرئيسية حسب المنطقة — ◇ ليس لنا (CNCVerse)",
+    "description": "MovieBox: أفلام ومسلسلات بترجمات متعددة (بمحرك MovieBoxIN من CNCVerse) — ◇ ليس لنا (CNCVerse)",
     "fileSize": 91776,
-    "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
-    "language": "ta",
+    "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
+    "language": "ar",
     "tvTypes": [
       "Movie",
-      "TvSeries"
+      "TvSeries",
+      "Anime"
     ],
     "apiVersion": 1,
-    "fileHash": "sha256-3a2c5f787b485f035c551e1deb40f0b04e22221c121783cb145ef5f967089217",
-    "iconUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/Logos/MovieBoxProviderIN/icon.png"
+    "fileHash": "sha256-3a2c5f787b485f035c551e1deb40f0b04e22221c121783cb145ef5f967089217"
   }
 ]
