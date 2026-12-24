@@ -481,15 +481,14 @@
   {
     "url": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/MkMovieBox.cs3",
     "status": 1,
-    "version": 22,
+    "version": 23,
     "name": "MkMovieBox",
     "internalName": "MkMovieBox",
     "authors": [
-      "Youssef",
-      "NivinCNC"
+      "Youssef"
     ],
-    "description": "MovieBox: أفلام ومسلسلات بترجمات متعددة (بمحرك MovieBoxIN من CNCVerse) — ◇ ليس لنا (CNCVerse)",
-    "fileSize": 91776,
+    "description": "MovieBox: أفلام ومسلسلات بترجمات متعددة (مصدر مكتبتي الخاص) — ◐ معدّل عن MovieBox (markinton)",
+    "fileSize": 124686,
     "repositoryUrl": "https://github.com/youssefelkahri/ShaDo-sources",
     "language": "ar",
     "tvTypes": [
@@ -498,6 +497,6 @@
       "Anime"
     ],
     "apiVersion": 1,
-    "fileHash": "sha256-3a2c5f787b485f035c551e1deb40f0b04e22221c121783cb145ef5f967089217"
+    "fileHash": "sha256-b8489f0baf7dc05e514f39719baa3d22a3ebd162cfe3c047ea10d4b456a2a4fd"
   }
 ]
