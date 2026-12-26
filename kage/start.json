@@ -1,0 +1,15 @@
+{
+  "repos": {
+    "mine": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/repo.json",
+    "abboud": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/refs/heads/main/repo.json"
+  },
+  "kinds": {
+    "anime": ["mine/MkAnime3rb", "mine/MkKageAnime", "abboud/Anime4up", "abboud/Animewitcher"],
+    "arabic": ["mine/MkArabSeed", "mine/MkAflaam", "mine/MkForja", "abboud/Akwam"],
+    "foreign": ["mine/MkMovieBox", "mine/MkSh4u", "mine/MkCimaCloud", "abboud/Faselhd"],
+    "asian": ["mine/MkShoofLive", "mine/MkAlooyTV", "abboud/3isk", "abboud/Aia2tv 2"],
+    "live": ["mine/MkXtream", "mine/MkArabicLiveTV", "abboud/Yacintv"],
+    "kids": ["mine/MkCarateen", "abboud/dima-toon"]
+  },
+  "languages": { "fr": ["mine/MkCoflix"] }
+}
