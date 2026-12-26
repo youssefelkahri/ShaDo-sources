@@ -3,6 +3,7 @@
     "mine": "https://raw.githubusercontent.com/youssefelkahri/ShaDo-sources/main/kage/repo.json",
     "abboud": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/refs/heads/main/repo.json"
   },
+  "whole": ["mine"],
   "kinds": {
     "anime": ["mine/MkAnime3rb", "mine/MkKageAnime", "abboud/Anime4up", "abboud/Animewitcher"],
     "arabic": ["mine/MkArabSeed", "mine/MkAflaam", "mine/MkForja", "abboud/Akwam"],
