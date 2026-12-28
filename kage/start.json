@@ -4,6 +4,17 @@
     "abboud": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/refs/heads/main/repo.json"
   },
   "whole": ["mine"],
+  "list": [
+    "mine/MkAnime3rb", "abboud/OscarTv", "mine/MkMovieBox", "mine/Mk5TV", "mine/MkShoofLive", "abboud/Anime4up",
+    "mine/MkKageAnime", "mine/MkCinemaPlus", "abboud/Krmzy", "mine/MkKageArabic", "mine/MkCimaCloud", "mine/MkForja",
+    "abboud/Akwam", "mine/MkEgyWatch", "mine/MkSh4u", "abboud/dungua", "mine/MkMovizland", "mine/MkWyn",
+    "abboud/dima-toon", "mine/MkDrama", "mine/MkShoofMax", "abboud/Faselhd", "abboud/Aia2tv 2", "mine/MkAlmstba",
+    "mine/MkCemafree", "mine/MkArabSeed", "abboud/Aflaam", "abboud/Anime-Phoenix", "abboud/Animerco", "abboud/Bristege",
+    "abboud/Lodynet", "abboud/CimaClub", "abboud/LarozaTv", "abboud/Cimalight", "abboud/Egydead", "abboud/Elif",
+    "abboud/eseek", "abboud/MyCimaProvider", "abboud/Shahid4u", "mine/MkCarateen", "abboud/Shahidwbas", "abboud/Topcinema",
+    "abboud/TukTukcima", "abboud/TuniflexBlog", "abboud/Tuniflix", "abboud/3isk", "abboud/Viu", "abboud/Wecima",
+    "abboud/Witanime", "mine/MkArabicLiveTV", "mine/MkXtream", "abboud/Yacintv", "abboud/AnimeRift", "abboud/Animewitcher"
+  ],
   "kinds": {
     "anime": ["mine/MkAnime3rb", "mine/MkKageAnime", "abboud/Anime4up", "abboud/Animewitcher"],
     "arabic": ["mine/MkArabSeed", "mine/MkAflaam", "mine/MkForja", "abboud/Akwam"],
